@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Bangalore A-khata homes under ₹95 lakh</title>
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--ink:#17202a;--mut:#5d6d7e;--line:#dde2e8;--ok:#146c43;--bad:#a12622;--warn:#fff4d6}
@@ -21,19 +22,22 @@ dt{color:var(--mut)}dd{margin:0}
 .ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
 .warn{background:var(--warn);border-radius:6px;padding:6px 8px}
 a{color:inherit}
+article img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:8px;background:var(--line)}
+.near{font-weight:600;margin:0}
 </style>
 </head>
 <body>
 <main>
 <h1>Bangalore A-khata homes under ₹95 lakh</h1>
 <p class="mut" id="meta">Loading…</p>
-<p class="warn">Khata, OC, age and price are <b>what the listing says</b>. We have not checked any document. Rents and yields are estimates. Before paying anything: get the e-Khata, occupancy certificate, encumbrance certificate and a lawyer's opinion. Builder names are not given in these listings; ask the seller and search the name on <a href="https://rera.karnataka.gov.in">K-RERA</a>.</p>
+<p class="warn">Khata, OC, age and price are <b>what the listing says</b>. We have not checked any document. Rents and yields are estimates. Before paying anything: get the e-Khata, occupancy certificate, encumbrance certificate and a lawyer's opinion. Builder names are mostly not given; ask the seller and search the name on <a href="https://rera.karnataka.gov.in">K-RERA</a>.</p>
 <div class="bar">
 <label><input type="checkbox" id="oc"> Only with occupancy certificate</label>
 <label><input type="checkbox" id="old"> Hide listings posted before 2024</label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option></select></label>
-<label>Sort <select id="sort"><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest</option></select></label>
+<label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest building</option></select></label>
 </div>
+<p class="mut" id="homebar"></p>
 <p class="mut" id="count"></p>
 <div id="list"></div>
 <p class="mut">No owner phone numbers are published. Open the listing to contact the seller. Not affiliated with any listing site, and not financial or legal advice.</p>
@@ -44,28 +48,59 @@ const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.te
 const inr=n=>'₹'+Number(n).toLocaleString('en-IN');
 const yld=(r,p)=>(r*12/(p*1e5)*100);
 let data;
+// The home location never leaves this browser. It arrives in the part of the link after #,
+// which browsers do not send to the server, and is then kept in localStorage.
+let home=null;
+const readHome=s=>{const m=/^(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)$/.exec(s||'');return m&&Math.abs(m[1])<=90&&Math.abs(m[2])<=180?[+m[1],+m[2]]:null};
+const store={get(){try{return localStorage.getItem('home')}catch{return null}},set(v){try{v?localStorage.setItem('home',v):localStorage.removeItem('home')}catch{}}};
+function loadHome(){
+  const m=/^#home=(.+)$/.exec(location.hash);
+  if(m){const v=decodeURIComponent(m[1]);if(readHome(v)){store.set(v);home=readHome(v)}history.replaceState(null,'',location.pathname+location.search)}
+  home=home||readHome(store.get());
+  $('#nearopt').hidden=$('#nearopt').disabled=!home;
+  if(home)$('#sort').value='near';else if($('#sort').value==='near'||!$('#sort').value)$('#sort').value='yield';
+  const bar=$('#homebar');bar.replaceChildren();
+  if(home){
+    const b=el('button','Forget home on this device');
+    b.onclick=()=>{store.set(null);home=null;loadHome();draw()};
+    bar.append('Distances are straight lines from your saved home, kept only on this device. ',b);
+  }else bar.append('Open your family link once to see distances from home.');
+}
+const km=h=>{if(!home||!h.geo)return null;const r=Math.PI/180,[a,b]=home,[c,d]=h.geo;
+  const x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
+const ageRank=h=>h.built?new Date().getFullYear()-h.built:({'Under construction':0,'Under 1 year':1,'1-3 years':2,'3-5 years':4,'5-10 years':8,'10-15 years':13,'Over 10 years':14,'15-20 years':18})[h.age_text]??99;
 function draw(){
   const bhk=$('#bhk').value, sort=$('#sort').value;
   const price=h=>h.latest?.price_lakh||h.price_lakh;
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
   const rows=data.homes.filter(h=>(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||h.bhk==bhk)).sort((a,b)=>
-    old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?(b.built||0)-(a.built||0):
+    old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
   $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.`+' Listings from 2022–2023 are shown last.';
   $('#list').replaceChildren(...rows.map(h=>{
     const c=el('article');
-    c.append(el('h2',`${h.bhk}BHK · ₹${price(h)}L · ${h.area}`));
+    if(h.image?.startsWith('https://')){
+      const i=el('img');i.loading='lazy';i.referrerPolicy='no-referrer';i.alt=`Listing photo, ${h.area}`;
+      i.onerror=()=>i.remove();i.src=h.image;c.append(i);
+    }
+    c.append(el('h2',`${h.bhk}BHK · ₹${price(h)}L · ${h.society?h.society+', ':''}${h.area}`));
+    const d=km(h);
+    if(d!=null){
+      const p=el('p',`${h.updated?'':'About '}${d.toFixed(1)} km from home${h.updated?'':' (to the locality centre)'} · `,'near');
+      const r=el('a','Route');r.target='_blank';r.rel='noopener noreferrer';
+      r.href=`https://www.google.com/maps/dir/?api=1&origin=${home}&destination=${h.geo}`;p.append(r);c.append(p);
+    }
     const dl=el('dl');
     const add=(k,v,cls)=>dl.append(el('dt',k),el('dd',v,cls));
-    add('Posted',h.listed||'Date not shown',old(h)?'bad':undefined);
+    h.updated?add('Updated',h.updated):add('Posted',h.listed||'Date not shown',old(h)?'bad':undefined);
     add('Khata',h.khata,h.khata.includes('not BBMP')?'bad':'ok');
     add('OC',h.oc,h.oc==='Yes'?'ok':'bad');
     add('Size',`${h.sqft} sq ft built-up`);
     add('Age',h.built?`${new Date().getFullYear()-h.built} years (built ${h.built})`:`${h.age_text} (listing)`);
-    if(h.rent_low)add('Rent',`${inr(h.rent_low)}–${inr(h.rent_high)} a month (${h.rent_basis})`);
-    if(h.rent_low)add('Yield',`${yld(h.rent_low,price(h)).toFixed(1)}–${yld(h.rent_high,price(h)).toFixed(1)}% a year, before costs`);
-    add('Metro',h.metro);add('Water',h.water);add('Flooding',h.flood);
+    if(h.rent_low)add('Rent',`${inr(h.rent_low)}${h.rent_high>h.rent_low?'–'+inr(h.rent_high):''} a month (${h.rent_basis})`);
+    if(h.rent_low)add('Yield',`${yld(h.rent_low,price(h)).toFixed(1)}${h.rent_high>h.rent_low?'–'+yld(h.rent_high,price(h)).toFixed(1):''}% a year, before costs`);
+    if(h.metro)add('Metro',h.metro);add('Water',h.water);add('Flooding',h.flood);
     add('Builder','Not named in listing');
     c.append(dl);
     if(h.warnings)c.append(el('p',h.warnings,'warn'));
@@ -80,9 +115,11 @@ function draw(){
 }
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;
+  loadHome();
   $('#meta').textContent=`Compiled ${d.compiled}. `+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
   draw();
 }).catch(()=>$('#meta').textContent='Could not load the data.');
+addEventListener('hashchange',()=>{if(data){loadHome();draw()}});
 document.querySelectorAll('input,select').forEach(e=>e.addEventListener('change',draw));
 </script>
 </body>

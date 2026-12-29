@@ -15,3 +15,11 @@ Checks count against your subscription's usage limits. If extra usage is switche
 Each run checks the 10 homes that have gone longest without a check.
 
 The check only records whether a listing is still up and its asking price. It does not find new homes.
+
+## Refreshing NoBroker homes
+
+`python nobroker.py` re-reads NoBroker's public search pages, adds new A-khata matches and drops expired ones. It uses no Claude quota and stops if the site refuses a request. Commit `data.json` afterwards.
+
+## Distance from home
+
+Open the page once with `#home=LATITUDE,LONGITUDE` at the end of the address. The location is stored only in that browser. Do not commit it here.
