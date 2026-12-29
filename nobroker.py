@@ -5,7 +5,7 @@ Copies listing facts only: never owner names, numbers, flat numbers or notes.
 Stops at once if the site refuses or rate-limits a request.
 
   python nobroker.py            run now
-  python nobroker.py --if-due   run only if the last attempt was over 23 hours ago
+  python nobroker.py --if-due   run only if not yet tried today (India time)
 """
 import json
 import re
@@ -28,6 +28,7 @@ rajajinagar rajarajeshwari_nagar ramamurthy_nagar sarjapur sarjapur_road singasa
 uttarahalli varthur vidyaranyapura vijayanagar whitefield yelahanka""".split()
 AGE = {-1: "Under construction", 0: "Under 1 year", 1: "1-3 years", 3: "3-5 years", 5: "5-10 years", 10: "Over 10 years"}
 WATER = {"CORP_BORE": "Corporation and borewell", "CORPORATION": "Corporation", "BOREWELL": "Borewell only"}
+IST = timezone(timedelta(hours=5, minutes=30))
 blocked = False
 
 
@@ -124,7 +125,7 @@ def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
     last = data.get("nobroker_attempt")
-    if "--if-due" in sys.argv and last and now - datetime.fromisoformat(last) < timedelta(hours=23):
+    if "--if-due" in sys.argv and last and datetime.fromisoformat(last).astimezone(IST).date() == now.astimezone(IST).date():
         print("NoBroker search not due yet; skipping.")
         return
     # Saved before searching, so a refusal is not retried until tomorrow.

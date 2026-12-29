@@ -5,7 +5,7 @@ answers 401, 403 or 429 is left alone until the next day. No owner names,
 phone numbers or email addresses are copied.
 
   python sites.py            search now
-  python sites.py --if-due   search only if the last attempt was over 23 hours ago
+  python sites.py --if-due   search only if not yet tried today (India time)
 """
 import html
 import json
@@ -21,6 +21,7 @@ from pathlib import Path
 DATA = Path(__file__).with_name("data.json")
 MIN_LAKH, MAX_LAKH, OLDEST = 45, 95, "2024-01-01"
 SETTLIN_PER_DAY = 40
+IST = timezone(timedelta(hours=5, minutes=30))
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}(?!\d)")
 HOME_SLUG = re.compile(r"(?<!\d)[23](?:-[23])?-?bhk", re.I)
 NOT_FLAT = re.compile(r"rent|lease|villa|independent|house|plot|building|duplex", re.I)
@@ -299,7 +300,7 @@ def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     state = data.setdefault("sites", {})
     now = datetime.now(timezone.utc)
-    if "--if-due" in sys.argv and state.get("attempt") and now - datetime.fromisoformat(state["attempt"]) < timedelta(hours=23):
+    if "--if-due" in sys.argv and state.get("attempt") and datetime.fromisoformat(state["attempt"]).astimezone(IST).date() == now.astimezone(IST).date():
         print("Site search not due yet; skipping.")
         return
     state["attempt"] = now.isoformat()
