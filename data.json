@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T06:59:12.828189+00:00",
+  "last_check": "2026-12-29T07:04:15.276714+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -4357,7 +4357,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-23-at-3.16.14-PM-2.jpeg",
       "added": "2026-12-29",
-      "listed": "2025-07-30"
+      "listed": "2025-07-30",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, price slightly negotiable. Page is a cached snapshot, so live status may differ."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-jm-residency-cv-raman-nagar",
@@ -4385,7 +4391,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/08/jm-re.jpg",
       "added": "2026-12-29",
-      "listed": "2026-08-29"
+      "listed": "2026-08-29",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 89,
+        "note": "Marked For Sale, no sold or removed marker. Price slightly negotiable. Cached snapshot."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-ksr-cordelia-hebbal",
@@ -4413,7 +4425,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/06/601d9c7d-18b3-4b95-8691-3a4d64f4746a-1.jpg",
       "added": "2026-12-29",
-      "listed": "2024-06-17"
+      "listed": "2024-06-17",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Marked For Sale, price negotiable. Cached snapshot, so confirm with the agent."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-victory-conrad-apartment-doddagubbi",
@@ -4438,7 +4456,13 @@
       "geo": null,
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-24-at-1.42.13-PM.jpeg",
       "added": "2026-12-29",
-      "listed": "2026-12-05"
+      "listed": "2026-12-05",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 80,
+        "note": "Marked For Sale, price negotiable. Cached snapshot, so confirm with the agent."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-uttarahalli-bangalore",
@@ -4466,7 +4490,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-15-at-4.50.43-PM-2.jpeg",
       "added": "2026-12-29",
-      "listed": "2025-01-21"
+      "listed": "2025-01-21",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 87,
+        "note": "Marked For Sale, price slightly negotiable. SOLD tag is on a different listing."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-rt-nagar-bangalore-2",
@@ -4494,7 +4524,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-01-at-4.28.01-PM-1.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-04-05"
+      "listed": "2024-04-05",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Marked For Sale, price negotiable. Title says 3 BHK but details say 2 BHK; confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-charles-campbell-road",
@@ -4522,7 +4558,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/07/24347078-69ce-4a64-9769-e4df1bde2ee1.jpg",
       "added": "2026-12-29",
-      "listed": "2024-08-08"
+      "listed": "2024-08-08",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 65,
+        "note": "Marked For Sale, price slightly negotiable. Status given as under construction (Dec 2024)."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-sultanpalya-rt-nagar",
@@ -4550,7 +4592,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-16-at-10.38.27-AM.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-01-18"
+      "listed": "2024-01-18",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 48,
+        "note": "Marked For Sale, price slightly negotiable. Photos dated Jan 2024, so page may be outdated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-horamavu-banjara-layout",
@@ -4578,7 +4626,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/05/Gopi-Horamavu-Banjara.jpg",
       "added": "2026-12-29",
-      "listed": "2024-06-04"
+      "listed": "2024-06-04",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 47,
+        "note": "Marked For Sale, price negotiable. SOLD tag belongs to a different Whitefield listing."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-sajwah-enclave-lingarajapuram",
@@ -4603,7 +4657,13 @@
       "geo": null,
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/11/saj-9.jpg",
       "added": "2026-12-29",
-      "listed": "2026-11-06"
+      "listed": "2026-11-06",
+      "latest": {
+        "checked": "2026-12-29T07:04:15.276714+00:00",
+        "status": "still listed",
+        "price_lakh": 50,
+        "note": "Marked For Sale, ready to move, price slightly negotiable. Cached snapshot."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-kanakanagar-sultan-palya-bangalore",
