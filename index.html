@@ -106,8 +106,9 @@ article{position:relative}
 <label>Type <select id="type"><option value="">Any</option><option value="flat">Apartment</option><option value="house">Individual house</option></select></label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option><option value="4">4 or more</option></select></label>
 <label>Price <select id="max"><option value="">Any</option><option value="70">Up to ₹70 lakh</option><option value="95">Up to ₹95 lakh</option></select></label>
+<label>Size <select id="size"><option value="">Any</option><option value="0-799">Under 800 sq ft</option><option value="800-999">800–999 sq ft</option><option value="1000-1199">1,000–1,199 sq ft</option><option value="1200-1499">1,200–1,499 sq ft</option><option value="1500-">1,500 sq ft or more</option></select></label>
 <label>Place <select id="place"><option value="">Any</option><option value="rishi">★ Rishi's suggested areas (all 8)</option><option value="jj">Jayanagar or JP Nagar</option></select></label>
-<label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest building</option></select></label>
+<label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="size">Largest size</option><option value="built">Newest building</option></select></label>
 </div>
 <p class="mut" id="homebar"></p>
 <p class="mut" id="count"></p>
@@ -201,13 +202,13 @@ function gallery(h){
 }
 const isHouse=h=>/house/i.test(h.type||'');
 function draw(){
-  const bhk=$('#bhk').value, type=$('#type').value, place=$('#place').value, max=$('#max').value, sort=$('#sort').value;
+  const bhk=$('#bhk').value, type=$('#type').value, place=$('#place').value, max=$('#max').value, [low,high]=$('#size').value.split('-'), sort=$('#sort').value;
   const price=cost;
   showFavs();
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
-  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!max||price(h)<=+max)).sort((a,b)=>
-    old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
+  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!max||price(h)<=+max)&&(!low||(h.sqft>=+low&&(!high||h.sqft<=+high)))).sort((a,b)=>
+    old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='size'?b.sqft-a.sqft:sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
   $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 2–3 km of the place, or listed under its name.':''} Listings from 2022–2023 are shown last.`;
   $('#list').replaceChildren(...rows.map(h=>{
