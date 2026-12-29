@@ -33,6 +33,7 @@ a{color:inherit}
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option></select></label>
 <label>Sort <select id="sort"><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest</option></select></label>
 </div>
+<p class="mut" id="count"></p>
 <div id="list"></div>
 <p class="mut">No owner phone numbers are published. Open the listing to contact the seller. Not affiliated with any listing site, and not financial or legal advice.</p>
 </main>
@@ -46,8 +47,9 @@ function draw(){
   const bhk=$('#bhk').value, sort=$('#sort').value;
   const price=h=>h.latest?.price_lakh||h.price_lakh;
   const rows=data.homes.filter(h=>(!$('#oc').checked||h.oc==='Yes')&&(!bhk||h.bhk==bhk)).sort((a,b)=>
-    sort==='price'?price(a)-price(b):sort==='built'?b.built-a.built:
+    sort==='price'?price(a)-price(b):sort==='built'?(b.built||0)-(a.built||0):
     yld((b.rent_low+b.rent_high)/2,price(b))-yld((a.rent_low+a.rent_high)/2,price(a)));
+  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.`+($('#oc').checked?' Untick the box to see homes whose listings do not confirm an occupancy certificate.':'');
   $('#list').replaceChildren(...rows.map(h=>{
     const c=el('article');
     c.append(el('h2',`${h.bhk}BHK · ₹${price(h)}L · ${h.area}`));
@@ -56,7 +58,7 @@ function draw(){
     add('Khata',h.khata,h.khata.includes('not BBMP')?'bad':'ok');
     add('OC',h.oc,h.oc==='Yes'?'ok':'bad');
     add('Size',`${h.sqft} sq ft built-up`);
-    add('Age',`${new Date().getFullYear()-h.built} years (built ${h.built})`);
+    add('Age',h.built?`${new Date().getFullYear()-h.built} years (built ${h.built})`:`${h.age_text} (listing)`);
     add('Rent',`${inr(h.rent_low)}–${inr(h.rent_high)} a month (${h.rent_basis})`);
     add('Yield',`${yld(h.rent_low,price(h)).toFixed(1)}–${yld(h.rent_high,price(h)).toFixed(1)}% a year, before costs`);
     add('Metro',h.metro);add('Water',h.water);add('Flooding',h.flood);

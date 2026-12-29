@@ -61,9 +61,9 @@ def ask_claude(prompt):
             tools=[{
                 "type": "web_fetch_20260318",
                 "name": "web_fetch",
-                "max_uses": 12,
+                "max_uses": 20,
                 "max_content_tokens": 6000,
-                "allowed_domains": ["ebangaloreproperty.com"],
+                "allowed_domains": ["ebangaloreproperty.com", "perealtors.com"],
                 "use_cache": False,
             }],
             messages=messages,
