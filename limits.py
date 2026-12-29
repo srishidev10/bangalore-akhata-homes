@@ -2,7 +2,7 @@
 import math
 import re
 
-LOW, HIGH = 45, 95
+LOW, HIGH = 45, 150
 HOUSE_HIGH = 170  # individual houses in or near Jayanagar and JP Nagar only
 CENTRES = ((12.93, 77.583), (12.907, 77.585))
 NAMED = re.compile(r"\bjaya ?nagar\b|\bj\W*p\W*nagar\b", re.I)

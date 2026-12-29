@@ -353,7 +353,7 @@ EXTRA_AREAS = {
     "ombr layout": [13.0082, 77.6528], "rt nagar": [13.0227, 77.5957], "r t nagar": [13.0227, 77.5957], "kanaka nagar": [13.0374, 77.6082],
     "kanakanagar": [13.0374, 77.6082], "frazer town": [12.9975, 77.6136], "kogilu": [13.1067, 77.6173], "budigere": [13.1351, 77.7471],
     "kalkere": [13.031, 77.6684], "uttarahalli": [12.9055, 77.5455], "kadugondanahalli": [13.0207, 77.6215], "cox town": [12.9935, 77.6251],
-    "kammanahalli": [13.0149, 77.6382], "banaswadi": [13.0142, 77.6519], "kalyan nagar": [13.0221, 77.6403], "thanisandra": [13.0522, 77.6316],
+    "kammanahalli": [13.0149, 77.6382], "banaswadi": [13.0142, 77.6519], "kalyan nagar": [13.0221, 77.6403], "thanisandra": [13.0522, 77.6316], "thanissandra": [13.0522, 77.6316],
     "talaghattapura": [12.8698, 77.5357], "sarjapur": [12.8601, 77.7861], "hoskote": [13.073, 77.7921], "devanahalli": [13.2484, 77.7134],
     "anjanapura": [12.8582, 77.5573], "jp nagar": [12.907, 77.585], "halehalli": [12.736, 77.753], "kodathi": [12.8905, 77.7133], "kammasandra": [12.8608, 77.7415],
     "sarjapura": [12.8601, 77.7861], "chandapura": [12.8009, 77.7115],

@@ -1,7 +1,7 @@
 """Refresh the NoBroker homes in data.json from its public search pages.
 
 Keeps active 2/3BHK apartments and 2BHK or larger independent houses at
-45-95 lakh that NoBroker records as A-Khata. Houses near Jayanagar and
+45 lakh to 1.5 crore that NoBroker records as A-Khata. Houses near Jayanagar and
 JP Nagar can cost more; see limits.py.
 Copies listing facts only: never owner names, numbers, flat numbers or notes.
 Stops at once if the site refuses or rate-limits a request.
@@ -29,12 +29,20 @@ harlur hebbal hennur hongasandra hoodi horamavu hosa_road hsr_layout hulimavu ja
 kadubeesanahalli kadugodi kaggadasapura kaikondrahalli kalyan_nagar kanakapura_road kasavanahalli kengeri koramangala kr_puram kudlu
 kudlu_gate mahadevapura malleshwaram marathahalli munnekollal nagarbhavi panathur parappana_agrahara
 rajajinagar rajarajeshwari_nagar ramamurthy_nagar sarjapur sarjapur_road singasandra thanisandra
-uttarahalli varthur vidyaranyapura vijayanagar whitefield yelahanka""".split()
+uttarahalli varthur vidyaranyapura vijayanagar whitefield yelahanka
+rt_nagar sanjay_nagar sahakara_nagar kothanur nagavara hbr_layout hrbr_layout kammanahalli indiranagar domlur ulsoor frazer_town
+cooke_town murugeshpalya old_airport_road new_thippasandra doddanekundi itpl hope_farm_junction budigere_cross old_madras_road
+hoskote chandapura attibele bommasandra jigani anekal hosur_road begur_road haralur_road akshayanagar kothnur_dinne
+jp_nagar_7th_phase jp_nagar_8th_phase kumaraswamy_layout padmanabhanagar girinagar chikkalasandra subramanyapura talaghattapura
+mysore_road magadi_road basaveshwara_nagar nagarbhavi_2nd_stage yeshwanthpur mathikere jalahalli peenya dasarahalli
+bagalur devanahalli kogilu hegde_nagar kalkere tc_palya battarahalli medahalli seegehalli kumbalgodu
+wilson_garden shanti_nagar richmond_town ejipura tavarekere madiwala bilekahalli jp_nagar_1st_phase""".split()
+PAGES, DEEP_PAGES = 8, 12  # result pages read per search
 DEEP = {"jayanagar", "j_p_nagar", "banashankari", "btm_layout", "bannerghatta_road", "basavanagudi", "kasavanahalli",
         "kaikondrahalli", "bellandur", "kadubeesanahalli", "harlur", "hsr_layout", "koramangala"}
 HOUSE_PAGES = {"rajarajeshwari_nagar": "rr_nagar", "uttarahalli": "uttarahalli_hobli", "cv_raman_nagar": "c_v_raman_nagar", "malleshwaram": "malleswaram"}
 # Listings whose society field looks like a person's name.
-NO_SOCIETY = {"8a9fcf8284c759750184c7687bd40843"}
+NO_SOCIETY = {"8a9fcf8284c759750184c7687bd40843", "8aa9b04ba240003e01a2408bfd153117"}
 MAX_PHOTOS = 10
 KINDS = ("2bhk-flats", "3bhk-flats", "independent-house")
 SIZES = {"BHK2": 2, "BHK3": 3, "BHK4": 4, "BHK4PLUS": "4+"}
@@ -71,7 +79,7 @@ def crawl(job):
         area = HOUSE_PAGES.get(area, area)
     path = f"/{kind}-for-sale-in-{area.replace('_', '-')}-bangalore"
     found, pages = {}, 0
-    for page in range(1, (6 if area in DEEP else 3) + 1):
+    for page in range(1, (DEEP_PAGES if area in DEEP else PAGES) + 1):
         listings = fetch(path + (f"-page-{page}" if page > 1 else ""))
         if listings is None:
             break
@@ -139,7 +147,7 @@ def convert(e):
     society = re.sub(r"\s+", " ", str(e.get("society") or "")).strip()
     # Owners type this field themselves and sometimes put their own name in it.
     owner = set(re.findall(r"[a-z]{4,}", str(e.get("ownerName") or "").lower()))
-    if (e["id"] in NO_SOCIETY or re.search(r"\d{7,}|^(?:independent|individual|own|private)?\s*(?:house|villa|building|home)$|confidential|stand ?alone|^n/?a$", society, re.I)
+    if (e["id"] in NO_SOCIETY or re.search(r"\d{7,}|^(?:independent|individual|own|private)?\s*(?:house|villa|building|home)$|confidential|stand ?alone|^n/?a$|^(?:app?art?a?ments?|apatment|flat|ap|\d ?bhk|\W*)$", society, re.I)
             or owner & set(re.findall(r"[a-z]{4,}", society.lower()))):
         society = ""
     return {

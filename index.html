@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Bangalore A-khata homes under ₹95 lakh</title>
+<title>Bangalore A-khata homes, ₹45 lakh to ₹1.5 crore</title>
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--ink:#17202a;--mut:#5d6d7e;--line:#dde2e8;--ok:#146c43;--bad:#a12622;--warn:#fff4d6}
 @media(prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1f25;--ink:#e8ecf1;--mut:#9aa7b5;--line:#2c333c;--ok:#6fd3a2;--bad:#ff8f8a;--warn:#3a3114}}
@@ -49,8 +49,8 @@ article{position:relative}
 </head>
 <body>
 <main>
-<h1>Bangalore A-khata homes under ₹95 lakh</h1>
-<p class="mut">Individual houses in or near Jayanagar and JP Nagar are shown up to ₹1.7 crore.</p>
+<h1>Bangalore A-khata homes, ₹45 lakh to ₹1.5 crore</h1>
+<p class="mut">Individual houses in or near Jayanagar and JP Nagar are shown up to ₹1.7 crore. Use the Cost filter to stay within your budget.</p>
 <p class="mut" id="meta">Loading…</p>
 <p class="warn">Khata, OC, age and price are <b>what the listing says</b>. We have not checked any document. Rents and yields are estimates. Before paying anything: get the e-Khata, occupancy certificate, encumbrance certificate and a lawyer's opinion. Builder names are mostly not given; ask the seller and search the name on <a href="https://rera.karnataka.gov.in">K-RERA</a>.</p>
 <details id="ask">
@@ -112,7 +112,7 @@ article{position:relative}
 <label><input type="checkbox" id="kav"> Kaveri water</label>
 <label>Type <select id="type"><option value="">Any</option><option value="flat">Apartment</option><option value="house">Individual house</option></select></label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option><option value="4">4 or more</option></select></label>
-<label>Price <select id="max"><option value="">Any</option><option value="70">Up to ₹70 lakh</option><option value="95">Up to ₹95 lakh</option></select></label>
+<label>Cost <select id="cost"><option value="">Any</option><optgroup label="Up to"><option value="0-60">Up to ₹60 lakh</option><option value="0-75">Up to ₹75 lakh</option><option value="0-90">Up to ₹90 lakh</option><option value="0-95">Up to ₹95 lakh</option><option value="0-120">Up to ₹1.2 crore</option></optgroup><optgroup label="Between"><option value="60-75">₹60–75 lakh</option><option value="75-90">₹75–90 lakh</option><option value="90-100">₹90 lakh–₹1 crore</option><option value="100-120">₹1–1.2 crore</option><option value="120-150">₹1.2–1.5 crore</option></optgroup><option value="150-">Over ₹1.5 crore (houses)</option></select></label>
 <label>Size <select id="size"><option value="">Any</option><option value="0-799">Under 800 sq ft</option><option value="800-999">800–999 sq ft</option><option value="1000-1199">1,000–1,199 sq ft</option><option value="1200-1499">1,200–1,499 sq ft</option><option value="1500-">1,500 sq ft or more</option></select></label>
 <label>Place <select id="place"><option value="">Any</option><option value="rishi">★ Rishi's suggested areas (all 8)</option><option value="jj">Jayanagar or JP Nagar</option></select></label>
 <label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="size">Largest size</option><option value="built">Newest building</option></select></label>
@@ -120,6 +120,7 @@ article{position:relative}
 <p class="mut" id="homebar"></p>
 <p class="mut" id="count"></p>
 <div id="list"></div>
+<button id="more" class="chk" hidden></button>
 <p class="mut">No owner phone numbers are published. Open the listing to contact the seller. Not affiliated with any listing site, and not financial or legal advice.</p>
 </main>
 <script>
@@ -207,18 +208,20 @@ function gallery(h){
     if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))go(dx<0?1:-1)});
   box.append(prev,next,label);show();return box;
 }
+const BATCH=60;
+new IntersectionObserver(e=>{if(e[0].isIntersecting&&!$('#more').hidden)$('#more').click()},{rootMargin:'800px'}).observe($('#more'));
 const isHouse=h=>/house/i.test(h.type||'');
 function draw(){
-  const bhk=$('#bhk').value, type=$('#type').value, place=$('#place').value, max=$('#max').value, [low,high]=$('#size').value.split('-'), sort=$('#sort').value;
+  const bhk=$('#bhk').value, type=$('#type').value, place=$('#place').value, [least,most]=$('#cost').value.split('-').map(Number), [low,high]=$('#size').value.split('-'), sort=$('#sort').value;
   const price=cost;
   showFavs();
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
-  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!max||price(h)<=+max)&&(!low||(h.sqft>=+low&&(!high||h.sqft<=+high)))).sort((a,b)=>
+  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!least||(least===150?price(h)>150:price(h)>=least))&&(!most||price(h)<=most)&&(!low||(h.sqft>=+low&&(!high||h.sqft<=+high)))).sort((a,b)=>
     old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='size'?b.sqft-a.sqft:sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
   $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 2–3 km of the place, or listed under its name.':''} Listings from 2022–2023 are shown last.`;
-  $('#list').replaceChildren(...rows.map(h=>{
+  const card=h=>{
     const c=el('article');
     const pics=gallery(h);if(pics)c.append(pics);
     const f=el('button',null,'fav');f.type='button';
@@ -256,7 +259,11 @@ function draw(){
     c.append(a);
     const k=el('button','Check this home'+checkProgress(h.id),'chk');k.type='button';k.onclick=()=>openCheck(h);c.append(k);
     return c;
-  }));
+  };
+  // Cards are added in batches as you scroll, so a long list stays quick on a phone.
+  let shown=0;const list=$('#list'),more=$('#more');
+  const add=()=>{list.append(...rows.slice(shown,shown+BATCH).map(card));shown=Math.min(shown+BATCH,rows.length);more.hidden=shown>=rows.length;more.textContent=`Show more (${rows.length-shown} left)`};
+  list.replaceChildren();add();more.onclick=add;
   if(!rows.length)$('#list').append(el('p',$('#favonly').checked&&!fav.size?'No favourites yet. Tap the heart on a home to save it.':'No homes match these filters.'));
 }
 // Auction homes come from auctions.json. They are kept apart from the A-khata list and its filters.
