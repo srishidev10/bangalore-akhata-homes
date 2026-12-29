@@ -39,3 +39,7 @@ The daily NoBroker search also reads independent houses (2BHK and larger), and u
 ## Photos
 
 Up to 10 photo links per home are stored, and cards show them one at a time with previous/next buttons or a swipe. The photos themselves stay on the listing sites.
+
+## Suggested places
+
+The eight suggested places, their centres and distances are in `PICKS` in `index.html`. They set the Place filter and the star tag on each card.

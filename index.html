@@ -36,6 +36,7 @@ details h3{font-size:1rem;margin:14px 0 4px}
 details ul{margin:0;padding-left:20px}
 details li{margin:4px 0}
 article{position:relative}
+.pick{margin:0 0 6px;color:var(--ok);font-weight:600}
 .pics{position:relative;touch-action:pan-y;margin-bottom:8px}.pics img{margin:0;display:block}
 .pics button{position:absolute;bottom:8px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;line-height:1}
 .pics .prev{left:8px}.pics .next{right:8px}
@@ -105,7 +106,7 @@ article{position:relative}
 <label>Type <select id="type"><option value="">Any</option><option value="flat">Apartment</option><option value="house">Individual house</option></select></label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option><option value="4">4 or more</option></select></label>
 <label>Price <select id="max"><option value="">Any</option><option value="70">Up to ₹70 lakh</option><option value="95">Up to ₹95 lakh</option></select></label>
-<label>Place <select id="place"><option value="">Any</option><option value="jj">Jayanagar or JP Nagar</option><option value="j">Jayanagar</option><option value="p">JP Nagar</option></select></label>
+<label>Place <select id="place"><option value="">Any</option><option value="rishi">★ Rishi's suggested areas (all 8)</option><option value="jj">Jayanagar or JP Nagar</option></select></label>
 <label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest building</option></select></label>
 </div>
 <p class="mut" id="homebar"></p>
@@ -154,10 +155,27 @@ const kaveri=h=>{const w=h.water||'';
 const km=h=>{if(!home||!h.geo)return null;const r=Math.PI/180,[a,b]=home,[c,d]=h.geo;
   const x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
 const ageRank=h=>h.built?new Date().getFullYear()-h.built:({'Under construction':0,'Under 1 year':1,'1-3 years':2,'3-5 years':4,'5-10 years':8,'10-15 years':13,'Over 10 years':14,'15-20 years':18})[h.age_text]??99;
-// Within 3 km of the centre, so neighbouring localities count too.
-const PLACES={j:[[12.93,77.583]],p:[[12.907,77.585]],jj:[[12.93,77.583],[12.907,77.585]]};
-const near=(h,p)=>h.geo&&PLACES[p].some(([a,b])=>Math.hypot((h.geo[0]-a)*111.2,(h.geo[1]-b)*108.4)<=3);
-const named=(h,p)=>(p!=='p'&&/\bjaya ?nagar\b/i.test(h.area))||(p!=='j'&&/\bj\W*p\W*nagar\b/i.test(h.area));
+// Rishi's suggested places. A home counts when it is within `km` of the centre or listed under the name.
+const PICKS={
+  kasavanahalli:{label:'Kasavanahalli',at:[12.905,77.677],km:2,name:/kasavanahalli/i},
+  kaikondrahalli:{label:'Kaikondrahalli',at:[12.914,77.678],km:2,name:/kaikondrahalli/i},
+  bellandur:{label:'Bellandur',at:[12.932,77.684],km:2,name:/bellandur/i},
+  cessna:{label:'Cessna Business Park',at:[12.935,77.695],km:2,name:/cessna/i},
+  hsr:{label:'HSR Layout',at:[12.912,77.639],km:2,name:/\bhsr\b/i},
+  koramangala:{label:'Koramangala',at:[12.936,77.624],km:2,name:/koramangala/i},
+  p:{label:'JP Nagar',at:[12.907,77.585],km:3,name:/\bj\W*p\W*nagar\b/i},
+  j:{label:'Jayanagar',at:[12.93,77.583],km:3,name:/\bjaya ?nagar\b/i},
+};
+const away=(h,p)=>h.geo?Math.hypot((h.geo[0]-p.at[0])*111.2,(h.geo[1]-p.at[1])*108.4):Infinity;
+const inPick=(h,k)=>away(h,PICKS[k])<=PICKS[k].km||PICKS[k].name.test(h.area);
+const GROUPS={rishi:Object.keys(PICKS),jj:['j','p']};
+const inPlace=(h,v)=>(GROUPS[v]||[v]).some(k=>inPick(h,k));
+// The suggested place a home belongs to: its own name first, then the closest centre.
+function pickOf(h){
+  const keys=Object.keys(PICKS).filter(k=>inPick(h,k));
+  return PICKS[keys.find(k=>PICKS[k].name.test(h.area))||keys.sort((a,b)=>away(h,PICKS[a])-away(h,PICKS[b]))[0]];
+}
+{const g=el('optgroup');g.label='One place';for(const [k,p] of Object.entries(PICKS)){const o=el('option',p.label);o.value=k;g.append(o)}$('#place').append(g)}
 const cost=h=>h.latest?.price_lakh||h.price_lakh;
 const money=h=>cost(h)>=100?`₹${+(cost(h)/100).toFixed(2)} crore`:`₹${cost(h)}L`;
 // One photo is loaded at a time, so a long list stays light on mobile data.
@@ -188,10 +206,10 @@ function draw(){
   showFavs();
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
-  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||near(h,place)||named(h,place))&&(!max||price(h)<=+max)).sort((a,b)=>
+  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!max||price(h)<=+max)).sort((a,b)=>
     old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
-  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 3 km of the place you picked, or listed under its name.':''} Listings from 2022–2023 are shown last.`;
+  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 2–3 km of the place, or listed under its name.':''} Listings from 2022–2023 are shown last.`;
   $('#list').replaceChildren(...rows.map(h=>{
     const c=el('article');
     const pics=gallery(h);if(pics)c.append(pics);
@@ -201,6 +219,7 @@ function draw(){
     paint();if(!h.image)c.className='noimg';
     c.append(f);
     c.append(el('h2',`${h.bhk}BHK · ${money(h)} · ${h.society?h.society+', ':''}${h.area}`));
+    const pick=pickOf(h);if(pick)c.append(el('p',`★ Rishi's area: ${pick.label}`,'pick'));
     const d=km(h);
     if(d!=null){
       const p=el('p',`${h.updated?'':'About '}${d.toFixed(1)} km from home${h.updated?'':' (to the locality centre)'} · `,'near');

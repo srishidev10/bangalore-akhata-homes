@@ -26,11 +26,12 @@ BASE = "https://www.nobroker.in"
 AREAS = """arekere banashankari banaswadi bannerghatta_road basavanagudi begur bellandur bommanahalli
 brookefield btm_layout carmelaram cv_raman_nagar electronic_city electronic_city_phase_1 gottigere gunjur
 harlur hebbal hennur hongasandra hoodi horamavu hosa_road hsr_layout hulimavu jakkur jayanagar j_p_nagar
-kadubeesanahalli kadugodi kaggadasapura kalyan_nagar kanakapura_road kasavanahalli kengeri kr_puram kudlu
+kadubeesanahalli kadugodi kaggadasapura kaikondrahalli kalyan_nagar kanakapura_road kasavanahalli kengeri koramangala kr_puram kudlu
 kudlu_gate mahadevapura malleshwaram marathahalli munnekollal nagarbhavi panathur parappana_agrahara
 rajajinagar rajarajeshwari_nagar ramamurthy_nagar sarjapur sarjapur_road singasandra thanisandra
 uttarahalli varthur vidyaranyapura vijayanagar whitefield yelahanka""".split()
-DEEP = {"jayanagar", "j_p_nagar", "banashankari", "btm_layout", "bannerghatta_road", "basavanagudi", "kasavanahalli"}
+DEEP = {"jayanagar", "j_p_nagar", "banashankari", "btm_layout", "bannerghatta_road", "basavanagudi", "kasavanahalli",
+        "kaikondrahalli", "bellandur", "kadubeesanahalli", "harlur", "hsr_layout", "koramangala"}
 HOUSE_PAGES = {"rajarajeshwari_nagar": "rr_nagar", "uttarahalli": "uttarahalli_hobli", "cv_raman_nagar": "c_v_raman_nagar", "malleshwaram": "malleswaram"}
 # Listings whose society field looks like a person's name.
 NO_SOCIETY = {"8a9fcf8284c759750184c7687bd40843"}
