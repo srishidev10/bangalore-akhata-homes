@@ -24,7 +24,9 @@ SETTLIN_PER_DAY = 40
 IST = timezone(timedelta(hours=5, minutes=30))
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}(?!\d)")
 HOME_SLUG = re.compile(r"(?<!\d)[23](?:-[23])?-?bhk", re.I)
+HOUSE = re.compile(r"villa|independent-(?!floor)|house|duplex|triplex", re.I)
 NOT_FLAT = re.compile(r"rent|lease|villa|independent|house|plot|building|duplex", re.I)
+NOT_HOME = re.compile(r"rent|lease|plot|building", re.I)
 
 
 class Refused(Exception):
@@ -128,7 +130,7 @@ def pe(url, page):
 def ppc_urls(state, since):
     index = get("https://ppc-realestate.com/sitemap.xml")
     urls = [u for m in re.findall(r"<loc>(\S+?/property-sitemap\d*\.xml)</loc>", index) for u in sitemap(m, max(since, OLDEST))]
-    return [u for u in urls if HOME_SLUG.search(slug(u)) and "sale" in slug(u) and not NOT_FLAT.search(slug(u))]
+    return [u for u in urls if HOME_SLUG.search(slug(u)) and "sale" in slug(u) and not NOT_HOME.search(slug(u))]
 
 
 PPC_LABELS = (r"PROJECT NAME|LOCATION|SOCIETY|TOTAL|FLOOR S?|FLAT ON FLOOR|BUIL[TD] ?UP AREA|SBA|CARPET AREA|BHK|BATHROOM|FACING|"
@@ -163,7 +165,7 @@ def ppc(url, page):
     named = tidy_area(re.split(r"-(?:sale|resale)-(?:in-|at-)?", slug(url))[-1].replace("-", " "))
     location = tidy_area(ppc_field("LOCATION", details))
     return {
-        "area": location or named, "society": society,
+        "area": location or named, "society": society, "type": "Independent house" if HOUSE.search(slug(url)) else "Apartment",
         "bhk": number(find(r"(?<!\d)([23])-?bhk", slug(url))),
         "price_lakh": number(head.group(2)) * (100 if head.group(3).lower() == "cr" else 1),
         "sqft": number(find(r"^.{0,200}?Area ([\d,]+) ?s", details)),

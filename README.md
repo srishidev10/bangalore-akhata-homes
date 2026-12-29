@@ -31,3 +31,7 @@ Open the page once with `#home=LATITUDE,LONGITUDE` at the end of the address. Th
 ## Check this home
 
 Each card has a **Check this home** button (`check.js`): the 26 checks, notes, and a place to keep papers. Answers are kept in localStorage and papers in IndexedDB, in that browser only. Nothing is uploaded, and no paper is checked automatically. **Copy summary for Claude** copies the answers to paste into a Claude chat.
+
+## Individual houses
+
+The daily NoBroker search also reads independent houses (2BHK and larger), and up to 3 result pages per area (6 around Jayanagar, JP Nagar and their neighbours). PPC Real Estate houses are included too. The same A-khata and 45-95 lakh limits apply. eBangaloreProperty houses are not read: none was under 1.2 crore in December 2026.
