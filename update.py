@@ -3,21 +3,27 @@
 Only the "latest" field of each home is written. Khata, OC and other facts
 are never changed automatically.
 
-  python update.py            run if due and ANTHROPIC_API_KEY is set
+  python update.py            run if due and CLAUDE_CODE_OAUTH_TOKEN is set
   python update.py --dry-run  show the prompt, call nothing, change nothing
 """
 import json
 import os
 import re
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 DATA = Path(__file__).with_name("data.json")
-MODEL = os.environ.get("CLAUDE_MODEL") or "claude-opus-5-6"
+MODEL = os.environ.get("CLAUDE_MODEL") or "haiku"
+DOMAINS = ("ebangaloreproperty.com", "perealtors.com")
 STATUSES = {"still listed", "sold or removed", "could not check"}
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9](?:[\s-]?\d){9}(?!\d)")
 EMAIL = re.compile(r"\S+@\S+\.\w+")
+
+
+class UsageLimit(RuntimeError):
+    pass
 
 
 def clean(text):
@@ -47,36 +53,28 @@ def build_prompt(data):
 
 
 def ask_claude(prompt):
-    import anthropic
+    """Run Claude Code headless, signed in with a subscription token.
 
-    client = anthropic.Anthropic()
-    messages = [{"role": "user", "content": prompt}]
-    for _ in range(5):
-        with client.beta.messages.stream(
-            model=MODEL,
-            max_tokens=32000,
-            output_config={"effort": "low"},
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
-            tools=[{
-                "type": "web_fetch_20260318",
-                "name": "web_fetch",
-                "max_uses": 20,
-                "max_content_tokens": 6000,
-                "allowed_domains": ["ebangaloreproperty.com", "perealtors.com"],
-                "use_cache": False,
-            }],
-            messages=messages,
-        ) as stream:
-            response = stream.get_final_message()
-        if response.stop_reason != "pause_turn":
-            break
-        messages.append({"role": "assistant", "content": response.content})
-    if response.stop_reason != "end_turn":
-        raise RuntimeError(f"Unexpected stop reason: {response.stop_reason}")
-    u = response.usage
-    print(f"Tokens in/out: {u.input_tokens}/{u.output_tokens}")
-    return "".join(b.text for b in response.content if b.type == "text")
+    WebFetch is the only tool it gets, limited to the two listing sites, so
+    text on a listing page cannot make it run commands or read files.
+    """
+    result = subprocess.run(
+        [
+            "claude", "-p",
+            "--model", MODEL,
+            "--tools", "WebFetch",
+            "--allowedTools", ",".join(f"WebFetch(domain:{d})" for d in DOMAINS),
+            "--strict-mcp-config",
+            "--max-turns", "30",
+        ],
+        input=prompt, capture_output=True, text=True, encoding="utf-8", timeout=600,
+    )
+    if result.returncode != 0:
+        detail = (result.stdout + result.stderr)[-500:]
+        if re.search(r"usage limit|rate limit|hit your limit", detail, re.I):
+            raise UsageLimit(detail)
+        raise RuntimeError(f"claude failed ({result.returncode}): {detail}")
+    return result.stdout
 
 
 def apply_results(data, reply, now):
@@ -112,13 +110,18 @@ def main():
     if "--dry-run" in sys.argv:
         print(build_prompt(data))
         return
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print("ANTHROPIC_API_KEY not set; skipping.")
+    if not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
+        print("CLAUDE_CODE_OAUTH_TOKEN not set; skipping.")
         return
     if not due(data, now):
         print("Not due yet; skipping.")
         return
-    count = apply_results(data, ask_claude(build_prompt(data)), now)
+    try:
+        reply = ask_claude(build_prompt(data))
+    except UsageLimit:
+        print("::warning::Claude usage limit reached; will try again later.")
+        return
+    count = apply_results(data, reply, now)
     DATA.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Updated {count} homes.")
 

@@ -26,10 +26,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install "anthropic>=1,<2"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: CLI supports the flags update.py uses
+        run: |
+          claude --version
+          for f in --tools --allowedTools --strict-mcp-config --model; do
+            claude --help | grep -q -- "$f" || { echo "missing $f"; exit 1; }
+          done
       - run: python update.py
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           REFRESH_EVERY_MINUTES: ${{ vars.REFRESH_EVERY_MINUTES }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
       - id: commit
