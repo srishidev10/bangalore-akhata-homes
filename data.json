@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T09:47:43.864327+00:00",
+  "last_check": "2026-12-29T10:00:19.446387+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -3776,7 +3776,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-02-14"
+      "listed": "2024-02-14",
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, price negotiable. No sold or removed marker."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-shriram-107-southeast-attibele",
@@ -3813,7 +3819,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-17-at-4.12.01-PM-1240x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-17-at-4.12.10-PM-720x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-17-at-4.12.12-PM-1240x720.jpeg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 48,
+        "note": "Marked For Sale, price negotiable. The SOLD tag belongs to a different property."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-godrej-ananda-bagalur-kidb-park-2",
@@ -3850,7 +3862,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-17-at-6.22.16-PM-2-960x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-17-at-6.22.11-PM-1-1240x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-17-at-6.22.13-PM-1240x720.jpeg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 82,
+        "note": "Marked For Sale, price negotiable. No sold or removed marker."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-adarsh-greens-prakruthi-nagar",
@@ -3878,7 +3896,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-04-25"
+      "listed": "2024-04-25",
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, slightly negotiable. No sold or removed marker."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-svs-wind-gates-horamavu",
@@ -3913,7 +3937,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2026/04/svs-1200x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2026/04/svs-2-1200x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2026/04/svs-1-1200x720.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, slightly negotiable. No sold or removed marker."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-highrise-fort-horamavu-agara",
@@ -3941,7 +3971,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-07-13"
+      "listed": "2024-07-13",
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, slightly negotiable. SOLD appears only in filter menu."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-varthur-whitefield-cherry-blossom",
@@ -3969,7 +4005,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-08-20"
+      "listed": "2024-08-20",
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 75,
+        "note": "Marked For Sale, negotiable. Photos dated Aug 2024, so price may be stale."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-adarsh-greens-kogilu-bangalore-2",
@@ -3997,7 +4039,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-09-17"
+      "listed": "2024-09-17",
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Marked For Sale, negotiable. SOLD appears only in navigation filter."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-ramky-one-north-avalahalli-yelahanka",
@@ -4037,7 +4085,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-04-at-1.21.13-PM-1-960x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-04-at-1.21.13-PM-2-960x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-04-at-1.21.13-PM-960x720.jpeg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, slightly negotiable. Status says Ready to Move but location says under construction."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-sarwari-glitz-lingarajapuram",
@@ -4070,7 +4124,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2026/08/sar-3-1240x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2026/08/sar-4-720x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2026/08/sar-5-720x720.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:00:19.446387+00:00",
+        "status": "still listed",
+        "price_lakh": 82,
+        "note": "Marked For Sale, slightly negotiable. SOLD tag belongs to a different property."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-brigade-parkside-north-jalahalli",
