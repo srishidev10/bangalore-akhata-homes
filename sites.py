@@ -13,13 +13,17 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import limits
+
 DATA = Path(__file__).with_name("data.json")
-MIN_LAKH, MAX_LAKH, OLDEST = 45, 95, "2024-01-01"
+OLDEST = "2024-01-01"
+MAX_PHOTOS = 10
 SETTLIN_PER_DAY = 40
 IST = timezone(timedelta(hours=5, minutes=30))
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}(?!\d)")
@@ -27,6 +31,9 @@ HOME_SLUG = re.compile(r"(?<!\d)[23](?:-[23])?-?bhk", re.I)
 HOUSE = re.compile(r"villa|independent-(?!floor)|house|duplex|triplex", re.I)
 NOT_FLAT = re.compile(r"rent|lease|villa|independent|house|plot|building|duplex", re.I)
 NOT_HOME = re.compile(r"rent|lease|plot|building", re.I)
+
+
+LOGO = re.compile(r"logo|cropped|favicon|banner|E-Bangalore-Property\.png", re.I)
 
 
 class Refused(Exception):
@@ -64,7 +71,53 @@ def number(value):
 def meta_image(page):
     tag = find(r"(<meta[^>]+og:image[\"'][^>]*>)", page)
     url = html.unescape(find(r"content=[\"']([^\"']+)", tag))
-    return url if url.startswith("https://") else None
+    return url if url.startswith("https://") and not LOGO.search(url) else None
+
+
+def is_live(url):
+    request = urllib.request.Request(urllib.parse.quote(url, safe=":/%"), method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; listing-preview/1.0)"})
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            return response.status == 200
+    except OSError:
+        return False
+
+
+def ppc_photos(page, main):
+    """PPC has deleted many files its pages still link to, so keep the first copy of each photo that exists."""
+    gallery = re.findall(r'<a href="(https://[^"]+)" data-fancybox="gallery"(.*?)</a>', page, re.S)
+    out = []
+    for link, inside in gallery[:15]:
+        for url in dict.fromkeys(re.findall(r'data-src="(https://[^"]+)"', inside)[:1] + [link]):
+            if is_live(html.unescape(url)):
+                out.append(html.unescape(url))
+                break
+        if len(out) == MAX_PHOTOS:
+            break
+    return out or ([main] if is_live(main) else [])
+
+
+def photos(page, main=None):
+    """Up to MAX_PHOTOS photos of this home only: never logos or related listings."""
+    main = main or meta_image(page)
+    if not main:
+        return []
+    found = [html.unescape(u) for u in re.findall(r"https://[^\"' )\\<>,]+?\.(?:jpe?g|png|webp)", page, re.I)]
+    if "res.cloudinary.com" in main:
+        folder = main.rsplit("/", 1)[0].split("/properties/")[-1]
+        names = [u.split("/upload/")[-1].split("/", 1)[1] for u in [main] + found if f"/properties/{folder}/" in u]
+        names = list({n.rsplit("/", 1)[-1].rsplit(".", 1)[0]: n for n in reversed(names)}.values())[::-1]
+        return ["https://res.cloudinary.com/dyfo7vtj0/image/upload/w_768,q_80,f_auto,c_limit/" + n for n in names][:MAX_PHOTOS]
+    if "media.settlin.in/units/" in main:
+        unit = main.split("/units/")[1].split("/")[0]
+        found = [u for u in found if f"media.settlin.in/units/{unit}/" in u]
+    elif "ppc-realestate.com" in main:
+        return ppc_photos(page, main)
+    else:
+        # WordPress: full-size uploads from the month of the main photo. Related listings use resized copies.
+        folder = main.rsplit("/", 1)[0] + "/"
+        found = [u for u in found if u.startswith(folder) and not re.search(r"-\d+x\d+\.\w+$", u) and not LOGO.search(u)]
+    return list(dict.fromkeys([main] + found))[:MAX_PHOTOS]
 
 
 def sitemap(url, since):
@@ -84,25 +137,36 @@ def slug(url):
 
 def ebangalore_urls(state, since):
     urls = sitemap("https://ebangaloreproperty.com/property-sitemap.xml", since)
-    return [u for u in urls if HOME_SLUG.search(slug(u)) and not NOT_FLAT.search(slug(u))]
+    flats = [u for u in urls if HOME_SLUG.search(slug(u)) and not NOT_FLAT.search(slug(u))]
+    # Houses here start at 1.2 crore, so only the areas with the higher limit matter.
+    return flats + [u for u in urls if re.match(r"(?:jp-nagar|jayanagar)-.*\dbhk", slug(u)) and HOUSE.search(slug(u)) and not NOT_HOME.search(slug(u))]
+
+
+def plot_size(text):
+    """Site size in sq ft. The dimensions win when the two disagree, as the size field has typing errors."""
+    size, sides = number(find(r"Site Size ([\d,]+)", text)), re.search(r"(\d\d) ?[×x] ?(\d\d)\b", text)
+    area = int(sides.group(1)) * int(sides.group(2)) if sides else 0
+    return area if area and not 0.7 <= size / area <= 1.4 else size
 
 
 def ebangalore(url, page):
     text = re.split(r"Similar (?:Listings|Propert)|Related Propert", text_of(page))[0]
-    if not re.search(r"Flat (?:now |also )*(?:has|have) (?:BBMP |BDA |GBA )?A[ -]?Khata", text, re.I):
+    house = bool(HOUSE.search(slug(url))) and "penthouse" not in slug(url)
+    if not re.search(rf"{'(?:Property|Site|House)' if house else 'Flat'} (?:now |also )*(?:has|have) (?:BBMP |BDA |GBA )?A[ -]?Khata", text, re.I):
         return None
     oc = find(r"OC ?[/&] ?CC ?:? ?(Not Available|Available)", text)
     return {
-        "area": find(r"For Sale Apartment (.{5,60}?)(?: ?[-–] ?[23] ?BHK)", text) or find(r"<title>(.{5,60}?)(?:- |–|\|)", page),
-        "bhk": number(find(r"Bedrooms (\d)", text)), "price_lakh": number(find(r"₹ ?([\d,]{7,})", text)) / 1e5,
+        "area": find(r"For Sale (?:Apartment|Independent House|Villa) (.{5,60}?)(?: ?[-–] ?\d ?BHK)", text) or find(r"<title>(.{5,60}?)(?:- |–|\|)", page),
+        "bhk": number(find(r"(\d)bhk", slug(url)) if house else find(r"Bedrooms (\d)", text)), "price_lakh": number(find(r"₹ ?([\d,]{7,})", text)) / 1e5,
         "sqft": number(find(r"Built-up Area ([\d,]+)", text)), "built": int(number(find(r"Year Built (\d{4})", text))) or None,
-        "khata": "Land and flat: A-khata", "oc": {"available": "Yes", "not available": "No"}.get(oc.lower(), "Not stated"),
+        "khata": "A-khata" if house else "Land and flat: A-khata", "plot": plot_size(text) if house else 0,
+        "oc": {"available": "Yes", "not available": "No"}.get(oc.lower(), "Not stated"),
         "water": "Cauvery (listing)" if re.search(r"(?:cauvery|kaveri)", text, re.I) else "",
-        "type": "Apartment (builder floor)" if re.search(r"builder floor", text, re.I) else "Apartment",
-        "listed": find(r'"datePublished":"(\d{4}-\d\d-\d\d)', page), "place": slug(url) + " " + text[:400],
+        "type": "Independent house" if house else "Apartment (builder floor)" if re.search(r"builder floor", text, re.I) else "Apartment",
+        "listed": find(r'"datePublished":"(\d{4}-\d\d-\d\d)', page), "place": [find(r"₹ ?[\d,]{7,} (.{5,120}?) \d+ Photos", text), slug(url) + " " + text[:400]],
         "image": meta_image(page) or next((u for u in re.findall(
             r"https://ebangaloreproperty\.com/wp-content/uploads/202\d/[^\"' )]+?\.(?:jpg|jpeg|png|webp)", page)
-            if not re.search("logo|cropped", u, re.I)), None),
+            if not LOGO.search(u) and not re.search(r"-\d+x\d+\.", u)), None),
     }
 
 
@@ -130,7 +194,8 @@ def pe(url, page):
 def ppc_urls(state, since):
     index = get("https://ppc-realestate.com/sitemap.xml")
     urls = [u for m in re.findall(r"<loc>(\S+?/property-sitemap\d*\.xml)</loc>", index) for u in sitemap(m, max(since, OLDEST))]
-    return [u for u in urls if HOME_SLUG.search(slug(u)) and "sale" in slug(u) and not NOT_HOME.search(slug(u))]
+    homes = [u for u in urls if HOME_SLUG.search(slug(u)) or HOUSE.search(slug(u)) and re.search(r"\d-?bhk", slug(u))]
+    return [u for u in homes if "sale" in slug(u) and not NOT_HOME.search(slug(u))]
 
 
 PPC_LABELS = (r"PROJECT NAME|LOCATION|SOCIETY|TOTAL|FLOOR S?|FLAT ON FLOOR|BUIL[TD] ?UP AREA|SBA|CARPET AREA|BHK|BATHROOM|FACING|"
@@ -166,7 +231,7 @@ def ppc(url, page):
     location = tidy_area(ppc_field("LOCATION", details))
     return {
         "area": location or named, "society": society, "type": "Independent house" if HOUSE.search(slug(url)) else "Apartment",
-        "bhk": number(find(r"(?<!\d)([23])-?bhk", slug(url))),
+        "bhk": number(find(r"(?<!\d)(\d)-?bhk", slug(url))),
         "price_lakh": number(head.group(2)) * (100 if head.group(3).lower() == "cr" else 1),
         "sqft": number(find(r"^.{0,200}?Area ([\d,]+) ?s", details)),
         "age_text": find(r"^(\d+ ?y(?:ea)?rs?|New)", ppc_field("PROPERTY AGE|BUILDING AGE|AGE", details)).lower().replace("new", "New when posted"),
@@ -221,7 +286,7 @@ EXTRA_AREAS = {
     "kalkere": [13.031, 77.6684], "uttarahalli": [12.9055, 77.5455], "kadugondanahalli": [13.0207, 77.6215], "cox town": [12.9935, 77.6251],
     "kammanahalli": [13.0149, 77.6382], "banaswadi": [13.0142, 77.6519], "kalyan nagar": [13.0221, 77.6403], "thanisandra": [13.0522, 77.6316],
     "talaghattapura": [12.8698, 77.5357], "sarjapur": [12.8601, 77.7861], "hoskote": [13.073, 77.7921], "devanahalli": [13.2484, 77.7134],
-    "bagalur": [13.1331, 77.6687], "gummanahalli": [13.1331, 77.6687], "basapura": [12.8686, 77.6441], "subbayanapalya": [13.0065, 77.6396],
+    "anjanapura": [12.8582, 77.5573], "jp nagar": [12.907, 77.585], "bagalur": [13.1331, 77.6687], "gummanahalli": [13.1331, 77.6687], "basapura": [12.8686, 77.6441], "subbayanapalya": [13.0065, 77.6396],
 }
 
 
@@ -236,7 +301,12 @@ def locate(place, areas):
 
 
 def finish(url, prefix, raw, areas):
-    if not raw or raw["bhk"] not in (2, 3) or not MIN_LAKH <= raw["price_lakh"] <= MAX_LAKH or not raw["sqft"]:
+    if not raw or not raw["sqft"]:
+        return None
+    house, geo = raw.get("type") == "Independent house", locate(raw["place"], areas)
+    if not (raw["bhk"] >= 2 if house else raw["bhk"] in (2, 3)):
+        return None
+    if not limits.LOW <= raw["price_lakh"] <= limits.highest(house, geo, raw["area"]):
         return None
     if raw.get("listed") and raw["listed"] < OLDEST:
         return None
@@ -249,15 +319,19 @@ def finish(url, prefix, raw, areas):
     if raw.get("listed") and raw["listed"] < "2026":
         warnings.append(f"Posted in {raw['listed'][:4]}, so it may be sold.")
     home = {
-        "id": prefix + slug(url)[-70:], "area": raw["area"][:60], "society": (raw.get("society") or "")[:60], "bhk": int(raw["bhk"]), "type": raw.get("type", "Apartment"),
+        "id": prefix + slug(url)[-70:], "area": raw["area"][:60], "society": (raw.get("society") or "")[:60], "bhk": int(raw["bhk"]) if raw["bhk"] <= 4 else "4+", "type": raw.get("type", "Apartment"),
         "price_lakh": int(price) if price % 1 == 0 else price, "sqft": int(raw["sqft"]), "built": raw.get("built"),
         "age_text": raw.get("age_text") or "Not stated", "khata": raw["khata"], "oc": oc, "metro": None,
         "water": raw.get("water") or "Not stated", "rent_low": rent, "rent_high": rent, "rent_basis": raw.get("rent_basis", "No estimate"),
-        "flood": "Not checked", "warnings": " ".join(warnings), "url": url, "geo": locate(raw["place"], areas), "image": raw.get("image"),
+        "flood": "Not checked", "warnings": " ".join(warnings), "url": url, "geo": geo, "image": raw.get("image"),
         "added": datetime.now(timezone.utc).date().isoformat(),
     }
     if raw.get("listed"):
         home["listed"] = raw["listed"]
+    if raw.get("plot"):
+        home["plot"] = int(raw["plot"])
+    if len(raw.get("images") or []) > 1:
+        home["images"] = raw["images"]
     return home
 
 
@@ -273,7 +347,8 @@ def search(name, data, state, known, areas):
             return None
         page = get(url)
         time.sleep(pause)
-        return read(url, page) if page else {}
+        raw = read(url, page) if page else {}
+        return {**raw, "images": photos(page, raw["image"])} if raw else raw
 
     try:
         urls = find_urls(state, since)

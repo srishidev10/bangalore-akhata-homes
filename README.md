@@ -34,4 +34,8 @@ Each card has a **Check this home** button (`check.js`): the 26 checks, notes, a
 
 ## Individual houses
 
-The daily NoBroker search also reads independent houses (2BHK and larger), and up to 3 result pages per area (6 around Jayanagar, JP Nagar and their neighbours). PPC Real Estate houses are included too. The same A-khata and 45-95 lakh limits apply. eBangaloreProperty houses are not read: none was under 1.2 crore in December 2026.
+The daily NoBroker search also reads independent houses (2BHK and larger), and up to 3 result pages per area (6 around Jayanagar, JP Nagar and their neighbours). PPC Real Estate houses are included too. The same A-khata rule and 45-95 lakh limits apply, except that houses within 3 km of Jayanagar or JP Nagar, or listed under either name, can cost up to 1.7 crore (`limits.py`). eBangaloreProperty houses are read only for those two names.
+
+## Photos
+
+Up to 10 photo links per home are stored, and cards show them one at a time with previous/next buttons or a swipe. The photos themselves stay on the listing sites.

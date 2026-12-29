@@ -36,6 +36,10 @@ details h3{font-size:1rem;margin:14px 0 4px}
 details ul{margin:0;padding-left:20px}
 details li{margin:4px 0}
 article{position:relative}
+.pics{position:relative;touch-action:pan-y;margin-bottom:8px}.pics img{margin:0;display:block}
+.pics button{position:absolute;bottom:8px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;line-height:1}
+.pics .prev{left:8px}.pics .next{right:8px}
+.pics span{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#000a;color:#fff;border-radius:10px;padding:2px 10px;font-size:.85rem}
 .fav{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--bad);font-size:22px;line-height:1;cursor:pointer}
 .noimg h2{padding-right:52px}
 .near{font-weight:600;margin:0}
@@ -44,6 +48,7 @@ article{position:relative}
 <body>
 <main>
 <h1>Bangalore A-khata homes under ₹95 lakh</h1>
+<p class="mut">Individual houses in or near Jayanagar and JP Nagar are shown up to ₹1.7 crore.</p>
 <p class="mut" id="meta">Loading…</p>
 <p class="warn">Khata, OC, age and price are <b>what the listing says</b>. We have not checked any document. Rents and yields are estimates. Before paying anything: get the e-Khata, occupancy certificate, encumbrance certificate and a lawyer's opinion. Builder names are mostly not given; ask the seller and search the name on <a href="https://rera.karnataka.gov.in">K-RERA</a>.</p>
 <details id="ask">
@@ -99,6 +104,7 @@ article{position:relative}
 <label><input type="checkbox" id="kav"> Kaveri water</label>
 <label>Type <select id="type"><option value="">Any</option><option value="flat">Apartment</option><option value="house">Individual house</option></select></label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option><option value="4">4 or more</option></select></label>
+<label>Price <select id="max"><option value="">Any</option><option value="70">Up to ₹70 lakh</option><option value="95">Up to ₹95 lakh</option></select></label>
 <label>Place <select id="place"><option value="">Any</option><option value="jj">Jayanagar or JP Nagar</option><option value="j">Jayanagar</option><option value="p">JP Nagar</option></select></label>
 <label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest building</option></select></label>
 </div>
@@ -151,29 +157,50 @@ const ageRank=h=>h.built?new Date().getFullYear()-h.built:({'Under construction'
 // Within 3 km of the centre, so neighbouring localities count too.
 const PLACES={j:[[12.93,77.583]],p:[[12.907,77.585]],jj:[[12.93,77.583],[12.907,77.585]]};
 const near=(h,p)=>h.geo&&PLACES[p].some(([a,b])=>Math.hypot((h.geo[0]-a)*111.2,(h.geo[1]-b)*108.4)<=3);
+const named=(h,p)=>(p!=='p'&&/\bjaya ?nagar\b/i.test(h.area))||(p!=='j'&&/\bj\W*p\W*nagar\b/i.test(h.area));
+const cost=h=>h.latest?.price_lakh||h.price_lakh;
+const money=h=>cost(h)>=100?`₹${+(cost(h)/100).toFixed(2)} crore`:`₹${cost(h)}L`;
+// One photo is loaded at a time, so a long list stays light on mobile data.
+function gallery(h){
+  const urls=(h.images||[h.image]).filter(u=>u?.startsWith('https://'));
+  if(!urls.length)return null;
+  const box=el('div',null,'pics'),i=el('img');let n=0;
+  i.loading='lazy';i.referrerPolicy='no-referrer';box.append(i);
+  const label=el('span');label.setAttribute('aria-live','polite');
+  const prev=el('button','‹','prev'),next=el('button','›','next');
+  const show=()=>{i.src=urls[n];i.alt=`Listing photo ${n+1} of ${urls.length}, ${h.area}`;label.textContent=`${n+1} / ${urls.length}`;
+    prev.hidden=next.hidden=label.hidden=urls.length<2};
+  const go=d=>{if(urls.length>1){n=(n+d+urls.length)%urls.length;show()}};
+  // A photo that no longer loads is dropped from the set.
+  i.onerror=()=>{urls.splice(n,1);if(!urls.length)return box.remove();n%=urls.length;show()};
+  prev.type=next.type='button';prev.setAttribute('aria-label','Previous photo');next.setAttribute('aria-label','Next photo');
+  prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+  let x=null,y=0;
+  box.addEventListener('touchstart',e=>{x=e.touches.length===1?e.touches[0].clientX:null;y=e.touches[0].clientY},{passive:true});
+  box.addEventListener('touchend',e=>{if(x===null)return;const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;x=null;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))go(dx<0?1:-1)});
+  box.append(prev,next,label);show();return box;
+}
 const isHouse=h=>/house/i.test(h.type||'');
 function draw(){
-  const bhk=$('#bhk').value, type=$('#type').value, place=$('#place').value, sort=$('#sort').value;
-  const price=h=>h.latest?.price_lakh||h.price_lakh;
+  const bhk=$('#bhk').value, type=$('#type').value, place=$('#place').value, max=$('#max').value, sort=$('#sort').value;
+  const price=cost;
   showFavs();
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
-  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||near(h,place))).sort((a,b)=>
+  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||near(h,place)||named(h,place))&&(!max||price(h)<=+max)).sort((a,b)=>
     old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
-  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 3 km of the place you picked.':''} Listings from 2022–2023 are shown last.`;
+  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 3 km of the place you picked, or listed under its name.':''} Listings from 2022–2023 are shown last.`;
   $('#list').replaceChildren(...rows.map(h=>{
     const c=el('article');
-    if(h.image?.startsWith('https://')){
-      const i=el('img');i.loading='lazy';i.referrerPolicy='no-referrer';i.alt=`Listing photo, ${h.area}`;
-      i.onerror=()=>i.remove();i.src=h.image;c.append(i);
-    }
+    const pics=gallery(h);if(pics)c.append(pics);
     const f=el('button',null,'fav');f.type='button';
     const paint=()=>{const on=fav.has(h.id);f.textContent=on?'♥':'♡';f.setAttribute('aria-pressed',on);f.title=on?'Remove from favourites':'Add to favourites';f.setAttribute('aria-label',f.title)};
     f.onclick=()=>{const s=favs.read();fav.has(h.id)?s.delete(h.id):s.add(h.id);saveFavs(s);paint();if($('#favonly').checked)draw()};
     paint();if(!h.image)c.className='noimg';
     c.append(f);
-    c.append(el('h2',`${h.bhk}BHK · ₹${price(h)}L · ${h.society?h.society+', ':''}${h.area}`));
+    c.append(el('h2',`${h.bhk}BHK · ${money(h)} · ${h.society?h.society+', ':''}${h.area}`));
     const d=km(h);
     if(d!=null){
       const p=el('p',`${h.updated?'':'About '}${d.toFixed(1)} km from home${h.updated?'':' (to the locality centre)'} · `,'near');

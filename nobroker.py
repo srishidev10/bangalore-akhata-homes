@@ -1,7 +1,8 @@
 """Refresh the NoBroker homes in data.json from its public search pages.
 
 Keeps active 2/3BHK apartments and 2BHK or larger independent houses at
-45-95 lakh that NoBroker records as A-Khata.
+45-95 lakh that NoBroker records as A-Khata. Houses near Jayanagar and
+JP Nagar can cost more; see limits.py.
 Copies listing facts only: never owner names, numbers, flat numbers or notes.
 Stops at once if the site refuses or rate-limits a request.
 
@@ -18,6 +19,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import limits
+
 DATA = Path(__file__).with_name("data.json")
 BASE = "https://www.nobroker.in"
 AREAS = """arekere banashankari banaswadi bannerghatta_road basavanagudi begur bellandur bommanahalli
@@ -31,6 +34,7 @@ DEEP = {"jayanagar", "j_p_nagar", "banashankari", "btm_layout", "bannerghatta_ro
 HOUSE_PAGES = {"rajarajeshwari_nagar": "rr_nagar", "uttarahalli": "uttarahalli_hobli", "cv_raman_nagar": "c_v_raman_nagar", "malleshwaram": "malleswaram"}
 # Listings whose society field looks like a person's name.
 NO_SOCIETY = {"8a9fcf8284c759750184c7687bd40843"}
+MAX_PHOTOS = 10
 KINDS = ("2bhk-flats", "3bhk-flats", "independent-house")
 SIZES = {"BHK2": 2, "BHK3": 3, "BHK4": 4, "BHK4PLUS": "4+"}
 AGE = {-1: "Under construction", 0: "Under 1 year", 1: "1-3 years", 3: "3-5 years", 5: "5-10 years", 10: "Over 10 years"}
@@ -97,7 +101,11 @@ def convert(e):
     price = (e.get("price") or 0) / 1e5
     house = e.get("propType") == "IH"
     bhk = SIZES.get(e.get("type"))
-    if not e.get("active") or not bhk or not 45 <= price <= 95:
+    if not e.get("active") or not bhk or not e.get("latitude"):
+        return None
+    geo = [round(float(e["latitude"]), 3), round(float(e["longitude"]), 3)]
+    area = e.get("nbLocality") or e.get("locality") or ""
+    if not limits.LOW <= price <= limits.highest(house, geo, area):
         return None
     if not house and (e.get("propType") != "AP" or bhk not in (2, 3)):
         return None
@@ -123,6 +131,10 @@ def convert(e):
     if house and re.search(r"revenue (?:site|land|property)|panchayat|gramatana|\bGPA\b", notes, re.I):
         warnings.append("Listing mentions revenue or panchayat land or a power of attorney; have a lawyer check the title.")
     image = e.get("thumbnailImage") or ""
+    image = image if image.startswith("https://assets.nobroker.in/") and "/static/" not in image and e.get("photoAvailable") else None
+    files = [(p.get("imagesMap") or {}).get("medium") or "" for p in e.get("photos") or [] if p.get("state") == "APPROVED" and not p.get("duplicate")]
+    images = [f"https://assets.nobroker.in/images/{e['id']}/{f}" for f in files if re.fullmatch(r"[\w-]+\.(?:jpe?g|png|webp)", f)]
+    images = list(dict.fromkeys(([image] if image else []) + images))[:MAX_PHOTOS] if image else []
     society = re.sub(r"\s+", " ", str(e.get("society") or "")).strip()
     # Owners type this field themselves and sometimes put their own name in it.
     owner = set(re.findall(r"[a-z]{4,}", str(e.get("ownerName") or "").lower()))
@@ -131,7 +143,7 @@ def convert(e):
         society = ""
     return {
         "id": "nb-" + e["id"],
-        "area": e.get("nbLocality") or e.get("locality"),
+        "area": area,
         "society": society[:60],
         "type": "Independent house" if house else "Apartment",
         "bhk": bhk,
@@ -151,8 +163,9 @@ def convert(e):
         "warnings": " ".join(warnings),
         "url": BASE + e["detailUrl"],
         "updated": datetime.fromtimestamp(e["lastUpdateDate"] / 1000, timezone.utc).date().isoformat(),
-        "geo": [round(float(e["latitude"]), 3), round(float(e["longitude"]), 3)],
-        "image": image if image.startswith("https://assets.nobroker.in/") and e.get("photoAvailable") else None,
+        "geo": geo,
+        "image": image,
+        **({"images": images} if len(images) > 1 else {}),
     }
 
 

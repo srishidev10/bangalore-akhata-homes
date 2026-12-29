@@ -36,7 +36,7 @@
 
   const shut = () => { box.close(); draw(); };
   const button = (label, fn) => { const b = el('button', label); b.type = 'button'; b.onclick = fn; return b; };
-  const title = h => `${h.bhk}BHK · ₹${h.latest?.price_lakh || h.price_lakh}L · ${h.society ? h.society + ', ' : ''}${h.area}`;
+  const title = h => `${h.bhk}BHK · ${money(h)} · ${h.society ? h.society + ', ' : ''}${h.area}`;
 
   function verdict(a) {
     const bad = items.filter(i => a[i.key]?.s === 'bad'), ok = items.filter(i => a[i.key]?.s === 'ok');
