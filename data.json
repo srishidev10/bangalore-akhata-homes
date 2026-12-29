@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T06:34:15.731320+00:00",
+  "last_check": "2026-12-29T06:59:12.828189+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -4020,7 +4020,13 @@
       ],
       "image": "https://media.settlin.in/units/4oRzPCNdYD5Ean5Ji/halls-YoirHGsqR35rpNSnx/halls-ozes.jpg",
       "added": "2026-12-29",
-      "type": "Apartment"
+      "type": "Apartment",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 73,
+        "note": "Marked ready to move in, with Request Visit option. No sold or removed label. Cached page, so unconfirmed live."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-godrej-ananda-bagalur-2",
@@ -4048,7 +4054,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-18-at-11.32.05-AM-Copy.jpeg",
       "added": "2026-12-29",
-      "listed": "2025-07-29"
+      "listed": "2025-07-29",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, price negotiable. No sold or removed label. Cached page, undated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-sarovar-mansion-dodda-banaswadi",
@@ -4076,7 +4088,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/10/sarovar.jpg",
       "added": "2026-12-29",
-      "listed": "2026-10-23"
+      "listed": "2026-10-23",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 80,
+        "note": "Marked For Sale, ready to move, price negotiable. Description conflicts with listed bedroom count and floor."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-prestige-finsbury-park-hyde-bagalur-2",
@@ -4104,7 +4122,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/07/0cd3f1c4-097e-4bad-82fa-ab168b2f4dc0.jpg",
       "added": "2026-12-29",
-      "listed": "2024-07-27"
+      "listed": "2024-07-27",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, price negotiable. Status conflicts: spec says under construction, details say ready to move."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-asn-galaxy-horamavu",
@@ -4132,7 +4156,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/01/Sold-out-1.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-01-23"
+      "listed": "2024-01-23",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 66,
+        "note": "Marked For Sale, ready to move. Main image filename suggests sold-out, so verify availability."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-resale-in-ds-max-silver-bell-in-bedarahalli",
@@ -4157,7 +4187,13 @@
       "geo": null,
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-23-at-4.11.31-PM.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-01-24"
+      "listed": "2024-01-24",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 67,
+        "note": "Marked For Sale, ready to move, slightly negotiable. No sold or removed label. Cached page, undated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-kadugodi-mukund-brundavan",
@@ -4185,7 +4221,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-08-20-at-12.57.02-1.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-08-28"
+      "listed": "2024-08-28",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 88,
+        "note": "Marked For Sale, ready to move, negotiable. No sold or removed label. Cached page, undated."
+      }
     },
     {
       "id": "ppc-3-bhk-apartment-for-sale-in-ds-max-spring-horamavu",
@@ -4213,7 +4255,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/07/b219bb21-7693-4125-a7c3-86eb303181ea.jpg",
       "added": "2026-12-29",
-      "listed": "2024-07-09"
+      "listed": "2024-07-09",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 65,
+        "note": "Marked For Sale, slightly negotiable. No sold or removed label. Cached page, undated."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-smr-vinay-horamavu",
@@ -4241,7 +4289,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/06/d788c331-fa32-47eb-8ac2-775d559fd669.jpg",
       "added": "2026-12-29",
-      "listed": "2024-06-17"
+      "listed": "2024-06-17",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, slightly negotiable. Only SOLD tag on page belongs to another property."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-horamavu-bangalore-2",
@@ -4269,7 +4323,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/05/VEIW-01-1.jpg",
       "added": "2026-12-29",
-      "listed": "2024-06-04"
+      "listed": "2024-06-04",
+      "latest": {
+        "checked": "2026-12-29T06:59:12.828189+00:00",
+        "status": "still listed",
+        "price_lakh": 52,
+        "note": "Marked For Sale, ready to move, negotiable. No sold or removed label. Cached page, undated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-shrishti-enclave-jakkur",
