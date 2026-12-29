@@ -27,3 +27,7 @@ The workflow does this about once a day. To run it by hand: `python nobroker.py`
 ## Distance from home
 
 Open the page once with `#home=LATITUDE,LONGITUDE` at the end of the address. The location is stored only in that browser. Do not commit it here.
+
+## Check this home
+
+Each card has a **Check this home** button (`check.js`): the 26 checks, notes, and a place to keep papers. Answers are kept in localStorage and papers in IndexedDB, in that browser only. Nothing is uploaded, and no paper is checked automatically. **Copy summary for Claude** copies the answers to paste into a Claude chat.

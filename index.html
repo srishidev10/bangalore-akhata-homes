@@ -25,6 +25,13 @@ a{color:inherit}
 article img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:8px;background:var(--line)}
 details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
 summary{cursor:pointer;font-weight:600;font-size:1.05rem}
+#check{width:min(720px,94vw);max-height:92vh;box-sizing:border-box;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:16px}
+#check::backdrop{background:#0008}
+#check h2{font-size:1.15rem;margin:0 0 8px}#check h3{font-size:1rem;margin:16px 0 4px}
+.ck{display:grid;grid-template-columns:130px 1fr;gap:6px;border-left:4px solid var(--line);padding:6px 0 6px 10px;margin:8px 0}
+.ck p{grid-column:1/-1;margin:0}.ck[data-s=ok]{border-color:var(--ok)}.ck[data-s=bad]{border-color:var(--bad)}
+.ck input,#check textarea{min-width:0;width:100%;box-sizing:border-box;font:inherit}
+button{font:inherit;cursor:pointer}.acts{display:flex;flex-wrap:wrap;gap:8px}.chk{display:block;margin-top:10px;padding:6px 12px}
 details h3{font-size:1rem;margin:14px 0 4px}
 details ul{margin:0;padding-left:20px}
 details li{margin:4px 0}
@@ -43,44 +50,44 @@ article{position:relative}
 <summary>What to ask before buying in Bangalore (26 checks)</summary>
 <h3>Ask the seller first</h3>
 <ul>
-<li>Is the final e-Khata in your name, and is it A-khata for the flat itself, not only the land?</li>
-<li>Can I see the occupancy certificate? “Applied for” does not count.</li>
-<li>Is there a loan on the flat? If yes, get the bank's letter with the amount due and how the original papers will be released.</li>
-<li>Are you a resident Indian or an NRI? The tax you must deduct is different.</li>
-<li>Why are you selling, how long has it been listed, and is a tenant living there?</li>
-<li>What exactly is included: parking slot, fittings, and is the parking in the sale deed?</li>
+<li data-k="khata">Is the final e-Khata in your name, and is it A-khata for the flat itself, not only the land?</li>
+<li data-k="oc">Can I see the occupancy certificate? “Applied for” does not count.</li>
+<li data-k="loan">Is there a loan on the flat? If yes, get the bank's letter with the amount due and how the original papers will be released.</li>
+<li data-k="nri">Are you a resident Indian or an NRI? The tax you must deduct is different.</li>
+<li data-k="why">Why are you selling, how long has it been listed, and is a tenant living there?</li>
+<li data-k="included">What exactly is included: parking slot, fittings, and is the parking in the sale deed?</li>
 </ul>
 <h3>Papers for your lawyer</h3>
 <ul>
-<li>Every sale deed back to the mother deed, with no gaps. Be careful if a power of attorney was used or an owner has died.</li>
-<li>Encumbrance certificate from the Kaveri portal: 13 years at least, 30 is safer. Look for loans never marked as closed.</li>
-<li>Approved building plan. Is this floor and this flat on it?</li>
-<li>Deed of declaration showing the flat's share of the land (UDS).</li>
-<li>Property tax receipts up to this year, and electricity and water bills.</li>
-<li>For newer projects, the K-RERA page: complaints, delays and the builder's other projects.</li>
+<li data-k="deeds">Every sale deed back to the mother deed, with no gaps. Be careful if a power of attorney was used or an owner has died.</li>
+<li data-k="ec">Encumbrance certificate from the Kaveri portal: 13 years at least, 30 is safer. Look for loans never marked as closed.</li>
+<li data-k="plan">Approved building plan. Is this floor and this flat on it?</li>
+<li data-k="uds">Deed of declaration showing the flat's share of the land (UDS).</li>
+<li data-k="tax">Property tax receipts up to this year, and electricity and water bills.</li>
+<li data-k="rera">For newer projects, the K-RERA page: complaints, delays and the builder's other projects.</li>
 </ul>
 <h3>Ask the apartment association</h3>
 <ul>
-<li>No-dues letter for this flat.</li>
-<li>Monthly maintenance, how much is in the reserve fund, and any big repair or one-time payment coming up.</li>
-<li>Recent meeting minutes: leaks, lift problems, court cases, disputes with the builder.</li>
+<li data-k="dues">No-dues letter for this flat.</li>
+<li data-k="maintenance">Monthly maintenance, how much is in the reserve fund, and any big repair or one-time payment coming up.</li>
+<li data-k="minutes">Recent meeting minutes: leaks, lift problems, court cases, disputes with the builder.</li>
 </ul>
 <h3>Water and flooding</h3>
 <ul>
-<li>Is Kaveri water connected and reaching the taps now, or only “applied for”?</li>
-<li>How many tankers came last April and May, and who paid? Ask to see the bills.</li>
-<li>Are the borewells working, and is there a sewage connection or treatment plant?</li>
-<li>Did the road, basement or parking flood in the last heavy rain? Ask a neighbour or the guard, not the broker.</li>
-<li>Is there a lake or storm drain (rajakaluve) nearby? Check the map: homes have been demolished over drains even where owners said they had a valid khata and approved plan.</li>
+<li data-k="kaveri">Is Kaveri water connected and reaching the taps now, or only “applied for”?</li>
+<li data-k="tankers">How many tankers came last April and May, and who paid? Ask to see the bills.</li>
+<li data-k="borewell">Are the borewells working, and is there a sewage connection or treatment plant?</li>
+<li data-k="flood">Did the road, basement or parking flood in the last heavy rain? Ask a neighbour or the guard, not the broker.</li>
+<li data-k="drain">Is there a lake or storm drain (rajakaluve) nearby? Check the map: homes have been demolished over drains even where owners said they had a valid khata and approved plan.</li>
 </ul>
 <h3>Visit and money</h3>
 <ul>
-<li>Visit once at rush hour and once after rain. Check taps, damp patches, phone signal, noise and the lift.</li>
-<li>For a building over 10 years old, pay a civil engineer to inspect it.</li>
-<li>Ask your bank before signing: will it lend on this building, and at what value?</li>
-<li>Budget about 7.6% extra for stamp duty and registration, plus lawyer, brokerage, repairs and association transfer fee.</li>
-<li>At ₹50 lakh or more, the buyer deducts 1% tax (TDS) for a resident seller. For an NRI seller it is much higher; ask a tax adviser.</li>
-<li>Pay nothing in cash, and no large token before the lawyer has read the papers. Write refund terms into the agreement.</li>
+<li data-k="visit">Visit once at rush hour and once after rain. Check taps, damp patches, phone signal, noise and the lift.</li>
+<li data-k="engineer">For a building over 10 years old, pay a civil engineer to inspect it.</li>
+<li data-k="bank">Ask your bank before signing: will it lend on this building, and at what value?</li>
+<li data-k="cost">Budget about 7.6% extra for stamp duty and registration, plus lawyer, brokerage, repairs and association transfer fee.</li>
+<li data-k="tds">At ₹50 lakh or more, the buyer deducts 1% tax (TDS) for a resident seller. For an NRI seller it is much higher; ask a tax adviser.</li>
+<li data-k="cash">Pay nothing in cash, and no large token before the lawyer has read the papers. Write refund terms into the agreement.</li>
 </ul>
 <p class="mut">General guidance, not legal or tax advice. Our own list, based partly on: <a href="https://www.propnewz.com/blog/resale-flat-purchase-checklist-bengaluru-buyer-2026-06-11" target="_blank" rel="noopener noreferrer">Propnewz: resale checklist</a>, <a href="https://www.bookahome.in/blog/buying-older-resale-flat-bangalore-age-checks" target="_blank" rel="noopener noreferrer">Bookahome: older flats</a>, <a href="https://citizenmatters.in/bbmp-demolished-properties-encroaching-lakes-and-swds-and-then-what/" target="_blank" rel="noopener noreferrer">Citizen Matters: drains and demolitions</a>, <a href="https://www.taxaj.com/learn/karnataka-stamp-duty-registration-fee-2026-bengaluru/" target="_blank" rel="noopener noreferrer">Taxaj: Karnataka stamp duty</a>, <a href="https://www.incometaxindia.gov.in/w/tds-purchase-of-immovable-property" target="_blank" rel="noopener noreferrer">Income Tax Department: TDS</a>.</p>
 </details>
@@ -186,10 +193,14 @@ function draw(){
     if(h.url.startsWith('https://'))a.href=h.url;
     a.target='_blank';a.rel='noopener';
     c.append(a);
+    const k=el('button','Check this home'+checkProgress(h.id),'chk');k.type='button';k.onclick=()=>openCheck(h);c.append(k);
     return c;
   }));
   if(!rows.length)$('#list').append(el('p',$('#favonly').checked&&!fav.size?'No favourites yet. Tap the heart on a home to save it.':'No homes match these filters.'));
 }
+</script>
+<script src="check.js"></script>
+<script>
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;
   loadHome();
