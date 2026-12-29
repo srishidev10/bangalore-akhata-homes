@@ -912,13 +912,7 @@
         12.981,
         77.666
       ],
-      "image": "https://assets.nobroker.in/images/8a9f078287367c03018736d7a21338ab/8a9f078287367c03018736d7a21338ab_70821_34242_medium.jpg",
-      "latest": {
-        "checked": "2026-12-29T06:17:40.237143+00:00",
-        "status": "could not check",
-        "price_lakh": 92,
-        "note": "Shows 'Sold Out' text, but it appears as an action label, so status is unclear."
-      }
+      "image": "https://assets.nobroker.in/images/8a9f078287367c03018736d7a21338ab/8a9f078287367c03018736d7a21338ab_70821_34242_medium.jpg"
     },
     {
       "id": "nb-8a9f08838737cfa4018738091bb51b98",
@@ -944,13 +938,7 @@
         12.907,
         77.609
       ],
-      "image": "https://assets.nobroker.in/images/8a9f08838737cfa4018738091bb51b98/8a9f08838737cfa4018738091bb51b98_32089_584273_medium.jpg",
-      "latest": {
-        "checked": "2026-12-29T06:17:40.237143+00:00",
-        "status": "could not check",
-        "price_lakh": 65,
-        "note": "Shows 'Sold Out' text, but it appears as an action label, so status is unclear."
-      }
+      "image": "https://assets.nobroker.in/images/8a9f08838737cfa4018738091bb51b98/8a9f08838737cfa4018738091bb51b98_32089_584273_medium.jpg"
     },
     {
       "id": "nb-8a9f80c06f675635016f67753469026a",
@@ -976,13 +964,7 @@
         13.115,
         77.607
       ],
-      "image": "https://assets.nobroker.in/images/8a9f80c06f675635016f67753469026a/8a9f80c06f675635016f67753469026a_25963_986636_medium.jpg",
-      "latest": {
-        "checked": "2026-12-29T06:17:40.237143+00:00",
-        "status": "could not check",
-        "price_lakh": 85,
-        "note": "Shows READY status beside 'Sold Out' text, which is ambiguous. Status unclear."
-      }
+      "image": "https://assets.nobroker.in/images/8a9f80c06f675635016f67753469026a/8a9f80c06f675635016f67753469026a_25963_986636_medium.jpg"
     },
     {
       "id": "nb-8a9f84038cbef04f018cbf176855182c",
@@ -1008,13 +990,7 @@
         12.858,
         77.592
       ],
-      "image": "https://assets.nobroker.in/images/8a9f84038cbef04f018cbf176855182c/8a9f84038cbef04f018cbf176855182c_235101_278139_medium.jpg",
-      "latest": {
-        "checked": "2026-12-29T06:17:40.237143+00:00",
-        "status": "could not check",
-        "price_lakh": 80,
-        "note": "'Sold Out' appears only as a report option, so availability is not confirmed."
-      }
+      "image": "https://assets.nobroker.in/images/8a9f84038cbef04f018cbf176855182c/8a9f84038cbef04f018cbf176855182c_235101_278139_medium.jpg"
     },
     {
       "id": "nb-8a9f85438e1b972c018e1c2293391c0c",

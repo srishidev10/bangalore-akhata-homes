@@ -16,7 +16,7 @@ from pathlib import Path
 
 DATA = Path(__file__).with_name("data.json")
 MODEL = os.environ.get("CLAUDE_MODEL") or "haiku"
-DOMAINS = ("ebangaloreproperty.com", "www.perealtors.com", "ppc-realestate.com", "www.nobroker.in")
+DOMAINS = ("ebangaloreproperty.com", "www.perealtors.com", "ppc-realestate.com")
 BATCH = 10  # homes checked per run, the longest-unchecked first
 STATUSES = {"still listed", "sold or removed", "could not check"}
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9](?:[\s-]?\d){9}(?!\d)")
@@ -41,7 +41,9 @@ def due(data, now):
 
 
 def next_batch(data):
-    return sorted(data["homes"], key=lambda h: h.get("latest", {}).get("checked", ""))[:BATCH]
+    # NoBroker homes ("nb-") are refreshed by nobroker.py instead.
+    homes = [h for h in data["homes"] if not h["id"].startswith("nb-")]
+    return sorted(homes, key=lambda h: h.get("latest", {}).get("checked", ""))[:BATCH]
 
 
 def build_prompt(data):
