@@ -23,6 +23,8 @@ jobs:
       deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name != 'schedule' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # not the commit that queued this run, which may be out of date
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
