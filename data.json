@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T05:28:04.698689+00:00",
+  "last_check": "2026-12-29T06:17:40.237143+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -725,7 +725,13 @@
         13.0142,
         77.6341
       ],
-      "image": "https://ppc-realestate.com/wp-content/uploads/2023/04/scp.jpg"
+      "image": "https://ppc-realestate.com/wp-content/uploads/2023/04/scp.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "still listed",
+        "price_lakh": 75,
+        "note": "Marked For Sale with no sold or removed notice. Cached page, so confirm with the agent."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-yd-homes-banaswadi",
@@ -750,7 +756,13 @@
         13.0142,
         77.6519
       ],
-      "image": "https://ppc-realestate.com/wp-content/uploads/2023/04/yd-8.jpeg"
+      "image": "https://ppc-realestate.com/wp-content/uploads/2023/04/yd-8.jpeg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "still listed",
+        "price_lakh": 60,
+        "note": "Marked For Sale, but latest activity shown is from February 2024. Confirm before relying on it."
+      }
     },
     {
       "id": "ppc-2bhk-flat-for-resale-in-maruthiseva-nagar-bangalore",
@@ -775,7 +787,13 @@
         13.0032,
         77.6326
       ],
-      "image": "https://ppc-realestate.com/wp-content/uploads/2023/05/ms.jpg"
+      "image": "https://ppc-realestate.com/wp-content/uploads/2023/05/ms.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Marked For Sale with no sold marker. Page has no date, so confirm with the agent."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-resale-in-ozone-urbana-devanahalli-bangalore",
@@ -800,7 +818,13 @@
         13.2063,
         77.6679
       ],
-      "image": "https://ppc-realestate.com/wp-content/uploads/2023/05/anu-1.jpg"
+      "image": "https://ppc-realestate.com/wp-content/uploads/2023/05/anu-1.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "still listed",
+        "price_lakh": 70,
+        "note": "Marked For Sale with no sold marker. Cached snapshot, so confirm availability."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-resale-in-hrbr-layout-bangalore",
@@ -825,7 +849,13 @@
         13.0142,
         77.6341
       ],
-      "image": "https://ppc-realestate.com/wp-content/uploads/2023/06/nsr.jpg"
+      "image": "https://ppc-realestate.com/wp-content/uploads/2023/06/nsr.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale with no sold or removed notice. Cached snapshot, so confirm availability."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-resale-in-asset-placid-sarjapura",
@@ -850,7 +880,13 @@
         12.8601,
         77.7861
       ],
-      "image": "https://ppc-realestate.com/wp-content/uploads/2023/07/AP.jpg"
+      "image": "https://ppc-realestate.com/wp-content/uploads/2023/07/AP.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "still listed",
+        "price_lakh": 72,
+        "note": "Marked For Sale with no sold marker. Cached snapshot, so confirm availability."
+      }
     },
     {
       "id": "nb-8a9f078287367c03018736d7a21338ab",
@@ -876,7 +912,13 @@
         12.981,
         77.666
       ],
-      "image": "https://assets.nobroker.in/images/8a9f078287367c03018736d7a21338ab/8a9f078287367c03018736d7a21338ab_70821_34242_medium.jpg"
+      "image": "https://assets.nobroker.in/images/8a9f078287367c03018736d7a21338ab/8a9f078287367c03018736d7a21338ab_70821_34242_medium.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "could not check",
+        "price_lakh": 92,
+        "note": "Shows 'Sold Out' text, but it appears as an action label, so status is unclear."
+      }
     },
     {
       "id": "nb-8a9f08838737cfa4018738091bb51b98",
@@ -902,7 +944,13 @@
         12.907,
         77.609
       ],
-      "image": "https://assets.nobroker.in/images/8a9f08838737cfa4018738091bb51b98/8a9f08838737cfa4018738091bb51b98_32089_584273_medium.jpg"
+      "image": "https://assets.nobroker.in/images/8a9f08838737cfa4018738091bb51b98/8a9f08838737cfa4018738091bb51b98_32089_584273_medium.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "could not check",
+        "price_lakh": 65,
+        "note": "Shows 'Sold Out' text, but it appears as an action label, so status is unclear."
+      }
     },
     {
       "id": "nb-8a9f80c06f675635016f67753469026a",
@@ -928,7 +976,13 @@
         13.115,
         77.607
       ],
-      "image": "https://assets.nobroker.in/images/8a9f80c06f675635016f67753469026a/8a9f80c06f675635016f67753469026a_25963_986636_medium.jpg"
+      "image": "https://assets.nobroker.in/images/8a9f80c06f675635016f67753469026a/8a9f80c06f675635016f67753469026a_25963_986636_medium.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "could not check",
+        "price_lakh": 85,
+        "note": "Shows READY status beside 'Sold Out' text, which is ambiguous. Status unclear."
+      }
     },
     {
       "id": "nb-8a9f84038cbef04f018cbf176855182c",
@@ -954,7 +1008,13 @@
         12.858,
         77.592
       ],
-      "image": "https://assets.nobroker.in/images/8a9f84038cbef04f018cbf176855182c/8a9f84038cbef04f018cbf176855182c_235101_278139_medium.jpg"
+      "image": "https://assets.nobroker.in/images/8a9f84038cbef04f018cbf176855182c/8a9f84038cbef04f018cbf176855182c_235101_278139_medium.jpg",
+      "latest": {
+        "checked": "2026-12-29T06:17:40.237143+00:00",
+        "status": "could not check",
+        "price_lakh": 80,
+        "note": "'Sold Out' appears only as a report option, so availability is not confirmed."
+      }
     },
     {
       "id": "nb-8a9f85438e1b972c018e1c2293391c0c",
