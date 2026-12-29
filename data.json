@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T07:07:28.530275+00:00",
+  "last_check": "2026-12-29T07:43:14.313484+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -1953,7 +1953,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-23-at-1.45.12-PM.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-04-24"
+      "listed": "2024-04-24",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 70,
+        "note": "Marked For Sale, slightly negotiable. Cached snapshot, no date shown."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-charles-chambell-road",
@@ -1981,7 +1987,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/07/24347078-69ce-4a64-9769-e4df1bde2ee1-1.jpg",
       "added": "2026-12-29",
-      "listed": "2024-08-08"
+      "listed": "2024-08-08",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 75,
+        "note": "Marked For Sale, slightly negotiable. Completion date in description may be outdated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-provident-neora-thanisandra",
@@ -2009,7 +2021,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/01/142c6662-22a4-4d46-b09c-6b0779e7a91e.jpg",
       "added": "2026-12-29",
-      "listed": "2026-01-23"
+      "listed": "2026-01-23",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Marked For Sale and negotiable. Cached snapshot, no date shown."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-resale-in-provident-welworth-city-bisuvanahalli",
@@ -2034,7 +2052,13 @@
       "geo": null,
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/04/72484026-a833-4dc9-a2a5-fa9e9598f8ae.jpg",
       "added": "2026-12-29",
-      "listed": "2026-04-09"
+      "listed": "2026-04-09",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 69,
+        "note": "Marked For Sale, slightly negotiable. Cached snapshot, no date shown."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-mora-blossom-in-kadugondanahalli",
@@ -2062,7 +2086,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-23-at-11.41.50-AM.jpeg",
       "added": "2026-12-29",
-      "listed": "2025-07-29"
+      "listed": "2025-07-29",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 79,
+        "note": "Marked For Sale, Ready to Move. Cached snapshot, no date shown."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-kalyan-nagar-sahasra-grand",
@@ -2090,7 +2120,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/08/WhatsApp-Image-2024-06-28-at-11.05.55-PM.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-08-13"
+      "listed": "2024-08-13",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, negotiable. Page has no date, may be old."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-hbr-layout-bangalore-3",
@@ -2118,7 +2154,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/05/WhatsApp-Image-2024-05-09-at-1.34.26-PM-1.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-05-10"
+      "listed": "2024-05-10",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, Ready to Move. Page has no date, may be old."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-resale-in-meticulous-habitat-hrbr-layout",
@@ -2146,7 +2188,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-22-at-6.19.10-PM.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-01-23"
+      "listed": "2024-01-23",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale. Description mentions 93 lakh, so the price is inconsistent."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-shanthiniketan-nagawara-main-road",
@@ -2171,7 +2219,13 @@
       "geo": null,
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/11/Shanthinikethan-Cover-Page-Image-1.jpg",
       "added": "2026-12-29",
-      "listed": "2024-11-13"
+      "listed": "2024-11-13",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 62,
+        "note": "No sold or removed marker, slightly negotiable. Page has no date."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-vaibhav-apartment-hormavu",
@@ -2199,7 +2253,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-25-at-11.09.38-AM.jpeg",
       "added": "2026-12-29",
-      "listed": "2025-10-31"
+      "listed": "2025-10-31",
+      "latest": {
+        "checked": "2026-12-29T07:43:14.313484+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, slightly negotiable. Carpet area differs between specs and description."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-bagalur-kidb-park-godrej-ananda",
