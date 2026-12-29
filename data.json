@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T07:43:14.313484+00:00",
+  "last_check": "2026-12-29T09:12:56.219093+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -2687,7 +2687,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2025/02/IMG_5864.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2025/02/IMG_20221114_195042-2.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2025/02/IMG_5863-1.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale with no sold or removed notice. Page has no date, so currency is unconfirmed."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-ombr-layout-bangalore-4",
@@ -2715,7 +2721,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-10-28"
+      "listed": "2024-10-28",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale and Ready to Move, slightly negotiable. Page has no date."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-visag-emerald-rt-nagar",
@@ -2743,7 +2755,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-07-28"
+      "listed": "2024-07-28",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 65,
+        "note": "Marked For Sale and Ready to Move, no sold notice. Page has no date."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-prestige-finsbury-park-hyde-bagalur",
@@ -2771,7 +2789,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-05-04"
+      "listed": "2024-05-04",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 82,
+        "note": "Marked For Sale. Additional Details says 95L, conflicting with the 82 headline price."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-godrej-ananda-2-gummanahalli-bagalur",
@@ -2799,7 +2823,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-11-23"
+      "listed": "2024-11-23",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 80,
+        "note": "Marked For Sale. Description and Additional Details cite 95 lakh, conflicting with the 80 headline price."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-rachel-residency-ombr-layout",
@@ -2827,7 +2857,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-07-28"
+      "listed": "2024-07-28",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, slightly negotiable. Additional Details says 85L, conflicting with the 95 headline price."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-kousar-nagar-rt-nagar",
@@ -2855,7 +2891,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-04-04"
+      "listed": "2024-04-04",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Marked For Sale with no sold notice. Page has no date, so currency is unconfirmed."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-banaswadi-bangalore-2",
@@ -2892,7 +2934,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-05-at-12.48.21-PM-2-519x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-05-at-12.48.22-PM-1.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-05-at-12.48.22-PM-2.jpeg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, negotiable, no sold notice. Page has no date."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-silver-oak-ii-kanaka-nagar",
@@ -2920,7 +2968,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-02-02"
+      "listed": "2024-02-02",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 55,
+        "note": "Marked For Sale with no SOLD tag. Page has no date."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-shriram-greenfield-budigere",
@@ -2948,7 +3002,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-03-27"
+      "listed": "2024-03-27",
+      "latest": {
+        "checked": "2026-12-29T09:12:56.219093+00:00",
+        "status": "still listed",
+        "price_lakh": 72,
+        "note": "Marked For Sale. Page has no date, so currency is unconfirmed."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-resale-in-century-paradise-bannerghata-road",
