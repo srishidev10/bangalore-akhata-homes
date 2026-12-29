@@ -18,7 +18,7 @@ The check only records whether a listing is still up and its asking price. It do
 
 ## Refreshing NoBroker homes
 
-`python nobroker.py` re-reads NoBroker's public search pages, adds new A-khata matches and drops expired ones. It uses no Claude quota and stops if the site refuses a request. Commit `data.json` afterwards.
+The workflow does this about once a day. To run it by hand: `python nobroker.py` re-reads NoBroker's public search pages, adds new A-khata matches and drops expired ones. It uses no Claude quota and stops if the site refuses a request. Commit `data.json` afterwards.
 
 ## Distance from home
 

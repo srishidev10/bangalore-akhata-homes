@@ -36,6 +36,8 @@ jobs:
           for f in --tools --allowedTools --strict-mcp-config --model; do
             claude --help | grep -q -- "$f" || { echo "missing $f"; exit 1; }
           done
+      - run: python nobroker.py --if-due
+        continue-on-error: true
       - run: python update.py
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

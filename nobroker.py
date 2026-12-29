@@ -4,15 +4,17 @@ Keeps active 2/3BHK apartments at 45-95 lakh that NoBroker records as A-Khata.
 Copies listing facts only: never owner names, numbers, flat numbers or notes.
 Stops at once if the site refuses or rate-limits a request.
 
-  python nobroker.py
+  python nobroker.py            run now
+  python nobroker.py --if-due   run only if the last attempt was over 23 hours ago
 """
 import json
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 DATA = Path(__file__).with_name("data.json")
@@ -113,7 +115,20 @@ def convert(e):
     }
 
 
+def save(data):
+    DATA.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def main():
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    now = datetime.now(timezone.utc)
+    last = data.get("nobroker_attempt")
+    if "--if-due" in sys.argv and last and now - datetime.fromisoformat(last) < timedelta(hours=23):
+        print("NoBroker search not due yet; skipping.")
+        return
+    # Saved before searching, so a refusal is not retried until tomorrow.
+    data["nobroker_attempt"] = now.isoformat()
+    save(data)
     paths = [f"/{bhk}bhk-flats-for-sale-in-{area}_bangalore" for area in AREAS for bhk in (2, 3)]
     homes, seen, pages = {}, set(), 0
     with ThreadPoolExecutor(3) as pool:
@@ -126,15 +141,16 @@ def main():
                     homes[home["id"]] = home
     print(f"{pages} of {len(paths)} pages, {len(seen)} listings, {len(homes)} A-khata matches, blocked: {blocked}")
     if blocked or pages < len(paths) / 2:
-        raise SystemExit("Incomplete crawl; data.json left as it was.")
-    data = json.loads(DATA.read_text(encoding="utf-8"))
+        print("::warning::Incomplete NoBroker search; kept the existing homes.")
+        return
     before = {h["id"]: h for h in data["homes"]}
     for key, home in homes.items():
         if "latest" in before.get(key, {}):
             home["latest"] = before[key]["latest"]
     data["homes"] = [h for h in data["homes"] if not h["id"].startswith("nb-")] + sorted(homes.values(), key=lambda h: h["id"])
-    data["compiled"] = datetime.now(timezone.utc).date().isoformat()
-    DATA.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{len(homes.keys() - before.keys())} new homes added")
+    data["compiled"] = data["nobroker_search"] = now.date().isoformat()
+    save(data)
 
 
 if __name__ == "__main__":

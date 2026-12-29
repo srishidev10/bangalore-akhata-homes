@@ -23,6 +23,9 @@ dt{color:var(--mut)}dd{margin:0}
 .warn{background:var(--warn);border-radius:6px;padding:6px 8px}
 a{color:inherit}
 article img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:8px;background:var(--line)}
+article{position:relative}
+.fav{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--bad);font-size:22px;line-height:1;cursor:pointer}
+.noimg h2{padding-right:52px}
 .near{font-weight:600;margin:0}
 </style>
 </head>
@@ -34,6 +37,8 @@ article img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bo
 <div class="bar">
 <label><input type="checkbox" id="oc"> Only with occupancy certificate</label>
 <label><input type="checkbox" id="old"> Hide listings posted before 2024</label>
+<label><input type="checkbox" id="favonly"> Only favourites (<span id="favn">0</span>)</label>
+<button id="favclear" hidden>Clear favourites</button>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option></select></label>
 <label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest building</option></select></label>
 </div>
@@ -66,15 +71,24 @@ function loadHome(){
     bar.append('Distances are straight lines from your saved home, kept only on this device. ',b);
   }else bar.append('Open your family link once to see distances from home.');
 }
+// Favourites are listing ids kept in this browser only.
+const favs={
+  read(){try{const v=JSON.parse(localStorage.getItem('favs'));return new Set(Array.isArray(v)?v:[])}catch{return new Set()}},
+  write(f){try{localStorage.setItem('favs',JSON.stringify([...f]));return true}catch{return false}},
+};
+let fav=favs.read();
+function saveFavs(f){fav=f;if(!favs.write(f))alert('This browser is blocking storage, so favourites will be lost when you close the page.');showFavs()}
+function showFavs(){const n=data.homes.filter(h=>fav.has(h.id)).length;$('#favn').textContent=n;$('#favclear').hidden=!fav.size}
 const km=h=>{if(!home||!h.geo)return null;const r=Math.PI/180,[a,b]=home,[c,d]=h.geo;
   const x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
 const ageRank=h=>h.built?new Date().getFullYear()-h.built:({'Under construction':0,'Under 1 year':1,'1-3 years':2,'3-5 years':4,'5-10 years':8,'10-15 years':13,'Over 10 years':14,'15-20 years':18})[h.age_text]??99;
 function draw(){
   const bhk=$('#bhk').value, sort=$('#sort').value;
   const price=h=>h.latest?.price_lakh||h.price_lakh;
+  showFavs();
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
-  const rows=data.homes.filter(h=>(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||h.bhk==bhk)).sort((a,b)=>
+  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||h.bhk==bhk)).sort((a,b)=>
     old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
   $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.`+' Listings from 2022–2023 are shown last.';
@@ -84,6 +98,11 @@ function draw(){
       const i=el('img');i.loading='lazy';i.referrerPolicy='no-referrer';i.alt=`Listing photo, ${h.area}`;
       i.onerror=()=>i.remove();i.src=h.image;c.append(i);
     }
+    const f=el('button',null,'fav');f.type='button';
+    const paint=()=>{const on=fav.has(h.id);f.textContent=on?'♥':'♡';f.setAttribute('aria-pressed',on);f.title=on?'Remove from favourites':'Add to favourites';f.setAttribute('aria-label',f.title)};
+    f.onclick=()=>{const s=favs.read();fav.has(h.id)?s.delete(h.id):s.add(h.id);saveFavs(s);paint();if($('#favonly').checked)draw()};
+    paint();if(!h.image)c.className='noimg';
+    c.append(f);
     c.append(el('h2',`${h.bhk}BHK · ₹${price(h)}L · ${h.society?h.society+', ':''}${h.area}`));
     const d=km(h);
     if(d!=null){
@@ -111,14 +130,16 @@ function draw(){
     c.append(a);
     return c;
   }));
-  if(!rows.length)$('#list').append(el('p','No homes match these filters.'));
+  if(!rows.length)$('#list').append(el('p',$('#favonly').checked&&!fav.size?'No favourites yet. Tap the heart on a home to save it.':'No homes match these filters.'));
 }
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;
   loadHome();
-  $('#meta').textContent=`Compiled ${d.compiled}. `+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
+  $('#meta').textContent=(d.nobroker_search?`Last search for new NoBroker homes ${d.nobroker_search}. `:`Compiled ${d.compiled}. `)+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
   draw();
 }).catch(()=>$('#meta').textContent='Could not load the data.');
+$('#favclear').onclick=()=>{if(confirm('Remove all favourites on this device?')){saveFavs(new Set());draw()}};
+addEventListener('storage',e=>{if(e.key==='favs'&&data){fav=favs.read();draw()}});
 addEventListener('hashchange',()=>{if(data){loadHome();draw()}});
 document.querySelectorAll('input,select').forEach(e=>e.addEventListener('change',draw));
 </script>
