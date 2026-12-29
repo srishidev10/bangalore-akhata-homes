@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T05:18:15.618762+00:00",
+  "last_check": "2026-12-29T05:28:04.698689+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -345,7 +345,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2022: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2-3-bhk-flat-for-sale-in-hrbr-layout/",
-      "listed": "2022-07-18"
+      "listed": "2022-07-18",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 70,
+        "note": "Listed For Sale, Ready to Move; slightly negotiable. No sold marker."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-kalyananagar",
@@ -365,7 +371,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2022: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2-bhk-flat-for-sale-in-kalyananagar/",
-      "listed": "2022-08-08"
+      "listed": "2022-08-08",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 80,
+        "note": "Listed For Sale, Ready to Move; no date on page. Built-up area figures conflict."
+      }
     },
     {
       "id": "ppc-2-bhk-resale-flat-in-legacy-davis",
@@ -385,7 +397,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2-bhk-resale-flat-in-legacy-davis/",
-      "listed": "2023-02-03"
+      "listed": "2023-02-03",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Listed For Sale, Ready to Move; no sold marker. Cached page snapshot."
+      }
     },
     {
       "id": "ppc-2bhk-flat-for-sale-in-kammanahalli",
@@ -405,7 +423,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2bhk-flat-for-sale-in-kammanahalli/",
-      "listed": "2023-01-09"
+      "listed": "2023-01-09",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 75,
+        "note": "Listed For Sale; description also mentions 73 lakhs, so price may differ."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-ombr-layout",
@@ -425,7 +449,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2-bhk-flat-for-sale-in-ombr-layout/",
-      "listed": "2023-03-17"
+      "listed": "2023-03-17",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 75,
+        "note": "Listed For Sale; no sold or removed marker. Cached page snapshot."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-hbr-layout",
@@ -445,7 +475,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/3-bhk-flat-for-sale-in-hbr-layout/",
-      "listed": "2023-03-23"
+      "listed": "2023-03-23",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Listed For Sale, Ready to Move; no date on page."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-svs-windgate-horamavu",
@@ -465,7 +501,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2-bhk-flat-for-sale-in-svs-windgate-horamavu/",
-      "listed": "2023-04-03"
+      "listed": "2023-04-03",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 58,
+        "note": "Listed For Sale; no sold marker. No date on page."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-global-pinnacle-channasandra",
@@ -485,7 +527,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2-bhk-flat-for-sale-in-global-pinnacle-channasandra/",
-      "listed": "2023-03-29"
+      "listed": "2023-03-29",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 60,
+        "note": "Listed For Sale; no sold or removed marker. No date on page."
+      }
     },
     {
       "id": "ppc-2bhk-resale-flat-in-navanami-platina",
@@ -505,7 +553,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/2bhk-resale-flat-in-navanami-platina/",
-      "listed": "2023-04-20"
+      "listed": "2023-04-20",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 67,
+        "note": "Listed For Sale; no sold marker. Cached snapshot, availability unconfirmed."
+      }
     },
     {
       "id": "ppc-3bhk-resale-flat-in-soumya-sarovar",
@@ -525,7 +579,13 @@
       "flood": "Not checked",
       "warnings": "Posted 2023: probably sold, and the price is out of date.",
       "url": "https://ppc-realestate.com/property/3bhk-resale-flat-in-soumya-sarovar/",
-      "listed": "2023-04-20"
+      "listed": "2023-04-20",
+      "latest": {
+        "checked": "2026-12-29T05:28:04.698689+00:00",
+        "status": "still listed",
+        "price_lakh": 80,
+        "note": "Listed For Sale, Resale; no sold or removed marker. Cached snapshot."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-hrbr-layout-2",
