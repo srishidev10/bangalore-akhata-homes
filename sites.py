@@ -401,7 +401,7 @@ def finish(url, prefix, raw, areas):
     if raw.get("note"):
         warnings.append(raw["note"])
     home = {
-        "id": prefix + slug(url)[-70:], "area": raw["area"][:60], "society": (raw.get("society") or "")[:60], "bhk": int(raw["bhk"]) if raw["bhk"] <= 4 else "4+", "type": raw.get("type", "Apartment"),
+        "id": prefix + slug(url)[-70:], "area": re.sub(r"\s+A[ -]?Khata$", "", raw["area"], flags=re.I)[:60], "society": (raw.get("society") or "")[:60], "bhk": int(raw["bhk"]) if raw["bhk"] <= 4 else "4+", "type": raw.get("type", "Apartment"),
         "price_lakh": int(price) if price % 1 == 0 else price, "sqft": int(raw["sqft"]), "built": raw.get("built"),
         "age_text": raw.get("age_text") or "Not stated", "khata": raw["khata"], "oc": oc, "metro": None,
         "water": raw.get("water") or "Not stated", "rent_low": rent, "rent_high": rent, "rent_basis": raw.get("rent_basis", "No estimate"),
