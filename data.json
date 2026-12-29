@@ -1,0 +1,102 @@
+{
+  "compiled": "2026-12-29",
+  "last_check": null,
+  "homes": [
+    {
+      "id": "jp-nagar-2bhk",
+      "area": "JP Nagar Extension (Vajarahalli, Kanakapura Road)",
+      "bhk": 2, "price_lakh": 87, "sqft": 1074, "built": 2012,
+      "khata": "Land and flat: BBMP A-khata", "oc": "Yes",
+      "metro": "Vajarahalli, 2.1 km (listing)",
+      "water": "24-hour supply (listing)",
+      "rent_low": 24000, "rent_high": 30000, "rent_basis": "Nearby Vajarahalli listings",
+      "flood": "No specific report found in our search",
+      "warnings": "Listing also mentions E-Swathu, which is normally a panchayat record. Ask a lawyer which authority issued the khata.",
+      "url": "https://ebangaloreproperty.com/property/jp-nagar-2bhk-semifurnished-flat-for-resale/"
+    },
+    {
+      "id": "nagavara-3bhk",
+      "area": "Nagavara / RT Nagar Extension (near Manyata Tech Park)",
+      "bhk": 3, "price_lakh": 70, "sqft": 1305, "built": 2009,
+      "khata": "Land and flat: A-khata", "oc": "Yes",
+      "metro": "Not stated",
+      "water": "24-hour supply (listing)",
+      "rent_low": 28000, "rent_high": 35000, "rent_basis": "Rough estimate, weak data",
+      "flood": "No specific report found in our search",
+      "warnings": "Price looks unusually low for this area. Confirm it is current and check the address before visiting.",
+      "url": "https://ebangaloreproperty.com/property/nagavara-3bhk-flat-for-resale/"
+    },
+    {
+      "id": "kengeri-3bhk-1350",
+      "area": "Kengeri Satellite Town (Mysore Road)",
+      "bhk": 3, "price_lakh": 81, "sqft": 1350, "built": 2016,
+      "khata": "Land and flat: A-khata", "oc": "Yes",
+      "metro": "Kengeri, 2.8 km (listing)",
+      "water": "Cauvery and borewell (listing)",
+      "rent_low": 28000, "rent_high": 32000, "rent_basis": "Area renter guide, lower end",
+      "flood": "No specific report found in our search",
+      "warnings": "",
+      "url": "https://ebangaloreproperty.com/property/kengeri-3bhk-apartment-for-sale/"
+    },
+    {
+      "id": "kengeri-3bhk-1450",
+      "area": "Kengeri Satellite Town (Mysore Road)",
+      "bhk": 3, "price_lakh": 81, "sqft": 1450, "built": 2016,
+      "khata": "Land and flat: A-khata", "oc": "Yes",
+      "metro": "Kengeri, 2.8 km (listing)",
+      "water": "Cauvery and borewell (listing)",
+      "rent_low": 28000, "rent_high": 32000, "rent_basis": "Area renter guide, lower end",
+      "flood": "No specific report found in our search",
+      "warnings": "Same project and price as the 1,350 sq ft flat. Confirm both are still available.",
+      "url": "https://ebangaloreproperty.com/property/kengeri-3bhk-apartment-for-resale/"
+    },
+    {
+      "id": "hoskote-2bhk",
+      "area": "Hoskote (Old Madras Road)",
+      "bhk": 2, "price_lakh": 79, "sqft": 1037, "built": 2026,
+      "khata": "Town council e-Khata (not BBMP A-khata)", "oc": "Yes",
+      "metro": "None",
+      "water": "24-hour supply (listing)",
+      "rent_low": 15000, "rent_high": 25000, "rent_basis": "Hoskote area guides",
+      "flood": "Waterlogging reported on the Whitefield-Hoskote road, May 2026",
+      "warnings": "Listing headline says A-khata but details say town council e-Khata. Have a lawyer confirm it is equivalent.",
+      "url": "https://ebangaloreproperty.com/property/hoskote-2bhk-brand-apartment-for-sale/"
+    },
+    {
+      "id": "banashankari-3bhk",
+      "area": "Banashankari (near Vajarahalli metro)",
+      "bhk": 3, "price_lakh": 89, "sqft": 1350, "built": 2024,
+      "khata": "Land and flat: A-khata", "oc": "No",
+      "metro": "Vajarahalli, 800 m (listing)",
+      "water": "Cauvery and borewell (listing)",
+      "rent_low": 30000, "rent_high": 38000, "rent_basis": "Rough estimate, no 3BHK data",
+      "flood": "No specific report found in our search",
+      "warnings": "No occupancy certificate. Risk of legal and utility problems.",
+      "url": "https://ebangaloreproperty.com/property/banashankari-a-khata-3bhk-apartment-for-sale/"
+    },
+    {
+      "id": "malleshwaram-2bhk",
+      "area": "Malleshwaram (near Sampige Road metro)",
+      "bhk": 2, "price_lakh": 88, "sqft": 1040, "built": 2007,
+      "khata": "Land and flat: A-khata", "oc": "No",
+      "metro": "Sampige Road, 1 km (listing)",
+      "water": "Cauvery and borewell (listing)",
+      "rent_low": 25000, "rent_high": 30000, "rent_basis": "Area rent index (median 27,150)",
+      "flood": "No specific report found in our search",
+      "warnings": "No occupancy certificate.",
+      "url": "https://ebangaloreproperty.com/property/malleshwaram-a-khata-2bhk-east-facing-apartment-for-sale/"
+    },
+    {
+      "id": "btm-2bhk",
+      "area": "BTM Layout (near Bannerghatta Road)",
+      "bhk": 2, "price_lakh": 95, "sqft": 960, "built": 2009,
+      "khata": "Land and flat: BBMP A-khata", "oc": "No",
+      "metro": "Close to IIMB station (listing)",
+      "water": "24-hour supply (listing)",
+      "rent_low": 25000, "rent_high": 35000, "rent_basis": "Area rent reports",
+      "flood": "Nearby junctions (Madiwala, Hulimavu) are on a city waterlogging list",
+      "warnings": "No occupancy certificate. About 1.02 crore with duty and registration.",
+      "url": "https://ebangaloreproperty.com/property/btm-layout-2bhk-semifurnished-apartment-for-resale-2/"
+    }
+  ]
+}
