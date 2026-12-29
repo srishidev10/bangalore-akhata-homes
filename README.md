@@ -12,4 +12,6 @@ The workflow wakes every 5 minutes (GitHub may delay or skip runs) and runs Clau
 
 Checks count against your subscription's usage limits. If extra usage is switched on for your account, turn it off to avoid charges beyond the plan. When the limit is reached, checks are skipped until it resets.
 
+Each run checks the 10 homes that have gone longest without a check.
+
 The check only records whether a listing is still up and its asking price. It does not find new homes.

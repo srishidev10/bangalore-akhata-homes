@@ -29,7 +29,8 @@ a{color:inherit}
 <p class="mut" id="meta">Loading…</p>
 <p class="warn">Khata, OC, age and price are <b>what the listing says</b>. We have not checked any document. Rents and yields are estimates. Before paying anything: get the e-Khata, occupancy certificate, encumbrance certificate and a lawyer's opinion. Builder names are not given in these listings; ask the seller and search the name on <a href="https://rera.karnataka.gov.in">K-RERA</a>.</p>
 <div class="bar">
-<label><input type="checkbox" id="oc" checked> Only with occupancy certificate</label>
+<label><input type="checkbox" id="oc"> Only with occupancy certificate</label>
+<label><input type="checkbox" id="old"> Hide listings posted before 2024</label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option></select></label>
 <label>Sort <select id="sort"><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest</option></select></label>
 </div>
@@ -46,21 +47,24 @@ let data;
 function draw(){
   const bhk=$('#bhk').value, sort=$('#sort').value;
   const price=h=>h.latest?.price_lakh||h.price_lakh;
-  const rows=data.homes.filter(h=>(!$('#oc').checked||h.oc==='Yes')&&(!bhk||h.bhk==bhk)).sort((a,b)=>
-    sort==='price'?price(a)-price(b):sort==='built'?(b.built||0)-(a.built||0):
-    yld((b.rent_low+b.rent_high)/2,price(b))-yld((a.rent_low+a.rent_high)/2,price(a)));
-  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.`+($('#oc').checked?' Untick the box to see homes whose listings do not confirm an occupancy certificate.':'');
+  const old=h=>(h.listed||'9')<'2024';
+  const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
+  const rows=data.homes.filter(h=>(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||h.bhk==bhk)).sort((a,b)=>
+    old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?(b.built||0)-(a.built||0):
+    mid(b)-mid(a)));
+  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.`+' Listings from 2022–2023 are shown last.';
   $('#list').replaceChildren(...rows.map(h=>{
     const c=el('article');
     c.append(el('h2',`${h.bhk}BHK · ₹${price(h)}L · ${h.area}`));
     const dl=el('dl');
     const add=(k,v,cls)=>dl.append(el('dt',k),el('dd',v,cls));
+    add('Posted',h.listed||'Date not shown',old(h)?'bad':undefined);
     add('Khata',h.khata,h.khata.includes('not BBMP')?'bad':'ok');
     add('OC',h.oc,h.oc==='Yes'?'ok':'bad');
     add('Size',`${h.sqft} sq ft built-up`);
     add('Age',h.built?`${new Date().getFullYear()-h.built} years (built ${h.built})`:`${h.age_text} (listing)`);
-    add('Rent',`${inr(h.rent_low)}–${inr(h.rent_high)} a month (${h.rent_basis})`);
-    add('Yield',`${yld(h.rent_low,price(h)).toFixed(1)}–${yld(h.rent_high,price(h)).toFixed(1)}% a year, before costs`);
+    if(h.rent_low)add('Rent',`${inr(h.rent_low)}–${inr(h.rent_high)} a month (${h.rent_basis})`);
+    if(h.rent_low)add('Yield',`${yld(h.rent_low,price(h)).toFixed(1)}–${yld(h.rent_high,price(h)).toFixed(1)}% a year, before costs`);
     add('Metro',h.metro);add('Water',h.water);add('Flooding',h.flood);
     add('Builder','Not named in listing');
     c.append(dl);
