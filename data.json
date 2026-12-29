@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T07:04:15.276714+00:00",
+  "last_check": "2026-12-29T07:07:28.530275+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -4691,7 +4691,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/03/hm-2.png",
       "added": "2026-12-29",
-      "listed": "2026-03-14"
+      "listed": "2026-03-14",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, no sold or removed tag; price slightly negotiable. Page undated, so confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-svp-sri-sai-brindavan-banjara-layout",
@@ -4719,7 +4725,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/11/brind.jpg",
       "added": "2026-12-29",
-      "listed": "2026-11-07"
+      "listed": "2026-11-07",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 69,
+        "note": "Marked For Sale, no sold or removed notice; slightly negotiable. Page undated, so confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-anu-plaza-vidyaranyapura",
@@ -4747,7 +4759,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/03/WhatsApp-Image-2024-02-22-at-3.12.04-PM-2.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-03-07"
+      "listed": "2024-03-07",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 51,
+        "note": "Marked For Sale, no sold or removed label; slightly negotiable. Page undated, so confirm."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-horamavu-banjara-layout",
@@ -4775,7 +4793,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/05/Gopi-Horamavu-Banjara-1.jpg",
       "added": "2026-12-29",
-      "listed": "2024-06-04"
+      "listed": "2024-06-04",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 57,
+        "note": "Marked For Sale, no SOLD label; negotiable. Possibly cached, so confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-apartment-for-sale-in-willow-park-kalkere",
@@ -4803,7 +4827,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/07/15cc8bdb-be21-4f92-8941-09468e888f26.jpg",
       "added": "2026-12-29",
-      "listed": "2024-07-25"
+      "listed": "2024-07-25",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 73,
+        "note": "Marked For Sale, no sold or removed marker; slightly negotiable. Page undated, so confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-slv-uniworth-classic-hbr-layout",
@@ -4831,7 +4861,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/02/slv-uni.jpg",
       "added": "2026-12-29",
-      "listed": "2026-02-21"
+      "listed": "2026-02-21",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, no sold or removed notice; negotiable. Live status unconfirmed, so verify."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-ncn-swasthi-hbr-layout",
@@ -4859,7 +4895,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-09-at-1.12.02-PM.jpeg",
       "added": "2026-12-29",
-      "listed": "2024-10-25"
+      "listed": "2024-10-25",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 64,
+        "note": "Marked For Sale, Ready to Move, no sold or removed label; negotiable. Undated, so confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-rs-pride-vidyaranyapura",
@@ -4887,7 +4929,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/03/2.jpg",
       "added": "2026-12-29",
-      "listed": "2024-03-09"
+      "listed": "2024-03-09",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 56,
+        "note": "Marked For Sale, no sold or removed notice; slightly negotiable. Last-updated date not shown, so confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-sahasra-grand-kalyan-nagar-3",
@@ -4915,7 +4963,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2024/04/4bc62d85-2c1c-49b5-9bde-55e7024ed887.jpg",
       "added": "2026-12-29",
-      "listed": "2024-04-04"
+      "listed": "2024-04-04",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 78,
+        "note": "Marked For Sale, Ready to Move, no sold or removed label; slightly negotiable. Confirm live status."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-prestige-finsbury-park-gummanahalli",
@@ -4943,7 +4997,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/01/park.png",
       "added": "2026-12-29",
-      "listed": "2026-01-17"
+      "listed": "2026-01-17",
+      "latest": {
+        "checked": "2026-12-29T07:07:28.530275+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Marked For Sale, no sold or removed notice; negotiable. Page undated, so confirm."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-prestige-finsbury-park-bagalur-2",
