@@ -23,6 +23,11 @@ dt{color:var(--mut)}dd{margin:0}
 .warn{background:var(--warn);border-radius:6px;padding:6px 8px}
 a{color:inherit}
 article img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:8px;background:var(--line)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+summary{cursor:pointer;font-weight:600;font-size:1.05rem}
+details h3{font-size:1rem;margin:14px 0 4px}
+details ul{margin:0;padding-left:20px}
+details li{margin:4px 0}
 article{position:relative}
 .fav{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--bad);font-size:22px;line-height:1;cursor:pointer}
 .noimg h2{padding-right:52px}
@@ -34,11 +39,57 @@ article{position:relative}
 <h1>Bangalore A-khata homes under ₹95 lakh</h1>
 <p class="mut" id="meta">Loading…</p>
 <p class="warn">Khata, OC, age and price are <b>what the listing says</b>. We have not checked any document. Rents and yields are estimates. Before paying anything: get the e-Khata, occupancy certificate, encumbrance certificate and a lawyer's opinion. Builder names are mostly not given; ask the seller and search the name on <a href="https://rera.karnataka.gov.in">K-RERA</a>.</p>
+<details id="ask">
+<summary>What to ask before buying in Bangalore (26 checks)</summary>
+<h3>Ask the seller first</h3>
+<ul>
+<li>Is the final e-Khata in your name, and is it A-khata for the flat itself, not only the land?</li>
+<li>Can I see the occupancy certificate? “Applied for” does not count.</li>
+<li>Is there a loan on the flat? If yes, get the bank's letter with the amount due and how the original papers will be released.</li>
+<li>Are you a resident Indian or an NRI? The tax you must deduct is different.</li>
+<li>Why are you selling, how long has it been listed, and is a tenant living there?</li>
+<li>What exactly is included: parking slot, fittings, and is the parking in the sale deed?</li>
+</ul>
+<h3>Papers for your lawyer</h3>
+<ul>
+<li>Every sale deed back to the mother deed, with no gaps. Be careful if a power of attorney was used or an owner has died.</li>
+<li>Encumbrance certificate from the Kaveri portal: 13 years at least, 30 is safer. Look for loans never marked as closed.</li>
+<li>Approved building plan. Is this floor and this flat on it?</li>
+<li>Deed of declaration showing the flat's share of the land (UDS).</li>
+<li>Property tax receipts up to this year, and electricity and water bills.</li>
+<li>For newer projects, the K-RERA page: complaints, delays and the builder's other projects.</li>
+</ul>
+<h3>Ask the apartment association</h3>
+<ul>
+<li>No-dues letter for this flat.</li>
+<li>Monthly maintenance, how much is in the reserve fund, and any big repair or one-time payment coming up.</li>
+<li>Recent meeting minutes: leaks, lift problems, court cases, disputes with the builder.</li>
+</ul>
+<h3>Water and flooding</h3>
+<ul>
+<li>Is Kaveri water connected and reaching the taps now, or only “applied for”?</li>
+<li>How many tankers came last April and May, and who paid? Ask to see the bills.</li>
+<li>Are the borewells working, and is there a sewage connection or treatment plant?</li>
+<li>Did the road, basement or parking flood in the last heavy rain? Ask a neighbour or the guard, not the broker.</li>
+<li>Is there a lake or storm drain (rajakaluve) nearby? Check the map: homes have been demolished over drains even where owners said they had a valid khata and approved plan.</li>
+</ul>
+<h3>Visit and money</h3>
+<ul>
+<li>Visit once at rush hour and once after rain. Check taps, damp patches, phone signal, noise and the lift.</li>
+<li>For a building over 10 years old, pay a civil engineer to inspect it.</li>
+<li>Ask your bank before signing: will it lend on this building, and at what value?</li>
+<li>Budget about 7.6% extra for stamp duty and registration, plus lawyer, brokerage, repairs and association transfer fee.</li>
+<li>At ₹50 lakh or more, the buyer deducts 1% tax (TDS) for a resident seller. For an NRI seller it is much higher; ask a tax adviser.</li>
+<li>Pay nothing in cash, and no large token before the lawyer has read the papers. Write refund terms into the agreement.</li>
+</ul>
+<p class="mut">General guidance, not legal or tax advice. Our own list, based partly on: <a href="https://www.propnewz.com/blog/resale-flat-purchase-checklist-bengaluru-buyer-2026-06-11" target="_blank" rel="noopener noreferrer">Propnewz: resale checklist</a>, <a href="https://www.bookahome.in/blog/buying-older-resale-flat-bangalore-age-checks" target="_blank" rel="noopener noreferrer">Bookahome: older flats</a>, <a href="https://citizenmatters.in/bbmp-demolished-properties-encroaching-lakes-and-swds-and-then-what/" target="_blank" rel="noopener noreferrer">Citizen Matters: drains and demolitions</a>, <a href="https://www.taxaj.com/learn/karnataka-stamp-duty-registration-fee-2026-bengaluru/" target="_blank" rel="noopener noreferrer">Taxaj: Karnataka stamp duty</a>, <a href="https://www.incometaxindia.gov.in/w/tds-purchase-of-immovable-property" target="_blank" rel="noopener noreferrer">Income Tax Department: TDS</a>.</p>
+</details>
 <div class="bar">
 <label><input type="checkbox" id="oc"> Only with occupancy certificate</label>
 <label><input type="checkbox" id="old"> Hide listings posted before 2024</label>
 <label><input type="checkbox" id="favonly"> Only favourites (<span id="favn">0</span>)</label>
 <button id="favclear" hidden>Clear favourites</button>
+<label><input type="checkbox" id="kav"> Kaveri water</label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option></select></label>
 <label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="built">Newest building</option></select></label>
 </div>
@@ -79,6 +130,12 @@ const favs={
 let fav=favs.read();
 function saveFavs(f){fav=f;if(!favs.write(f))alert('This browser is blocking storage, so favourites will be lost when you close the page.');showFavs()}
 function showFavs(){const n=data.homes.filter(h=>fav.has(h.id)).length;$('#favn').textContent=n;$('#favclear').hidden=!fav.size}
+// Corporation supply in Bangalore is Kaveri water.
+const kaveri=h=>{const w=h.water||'';
+  if(/cauvery|kaveri/i.test(w))return['Yes','ok'];
+  if(/corporation/i.test(w))return['Yes (corporation supply)','ok'];
+  if(/bore|ground ?water|tanker/i.test(w))return['Not listed as a source','bad'];
+  return['Not stated'];};
 const km=h=>{if(!home||!h.geo)return null;const r=Math.PI/180,[a,b]=home,[c,d]=h.geo;
   const x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
 const ageRank=h=>h.built?new Date().getFullYear()-h.built:({'Under construction':0,'Under 1 year':1,'1-3 years':2,'3-5 years':4,'5-10 years':8,'10-15 years':13,'Over 10 years':14,'15-20 years':18})[h.age_text]??99;
@@ -88,7 +145,7 @@ function draw(){
   showFavs();
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
-  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||h.bhk==bhk)).sort((a,b)=>
+  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||h.bhk==bhk)).sort((a,b)=>
     old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
   $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.`+' Listings from 2022–2023 are shown last.';
@@ -112,6 +169,7 @@ function draw(){
     }
     const dl=el('dl');
     const add=(k,v,cls)=>dl.append(el('dt',k),el('dd',v,cls));
+    add('Type',h.type||'Apartment');
     h.updated?add('Updated',h.updated):add('Posted',h.listed||'Date not shown',old(h)?'bad':undefined);
     add('Khata',h.khata,h.khata.includes('not BBMP')?'bad':'ok');
     add('OC',h.oc,h.oc==='Yes'?'ok':'bad');
@@ -119,7 +177,7 @@ function draw(){
     add('Age',h.built?`${new Date().getFullYear()-h.built} years (built ${h.built})`:`${h.age_text} (listing)`);
     if(h.rent_low)add('Rent',`${inr(h.rent_low)}${h.rent_high>h.rent_low?'–'+inr(h.rent_high):''} a month (${h.rent_basis})`);
     if(h.rent_low)add('Yield',`${yld(h.rent_low,price(h)).toFixed(1)}${h.rent_high>h.rent_low?'–'+yld(h.rent_high,price(h)).toFixed(1):''}% a year, before costs`);
-    if(h.metro)add('Metro',h.metro);add('Water',h.water);add('Flooding',h.flood);
+    if(h.metro)add('Metro',h.metro);add('Kaveri water',...kaveri(h));add('Water',h.water);add('Flooding',h.flood);
     add('Builder','Not named in listing');
     c.append(dl);
     if(h.warnings)c.append(el('p',h.warnings,'warn'));
@@ -135,7 +193,7 @@ function draw(){
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;
   loadHome();
-  $('#meta').textContent=(d.nobroker_search?`Last search for new NoBroker homes ${d.nobroker_search}. `:`Compiled ${d.compiled}. `)+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
+  $('#meta').textContent=(d.nobroker_search?`Last search for new homes: NoBroker ${d.nobroker_search}, other sites ${d.sites?.last||'not yet'}. `:`Compiled ${d.compiled}. `)+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
   draw();
 }).catch(()=>$('#meta').textContent='Could not load the data.');
 $('#favclear').onclick=()=>{if(confirm('Remove all favourites on this device?')){saveFavs(new Set());draw()}};

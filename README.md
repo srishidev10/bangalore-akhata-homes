@@ -20,6 +20,10 @@ The check only records whether a listing is still up and its asking price. It do
 
 The workflow does this about once a day. To run it by hand: `python nobroker.py` re-reads NoBroker's public search pages, adds new A-khata matches and drops expired ones. It uses no Claude quota and stops if the site refuses a request. Commit `data.json` afterwards.
 
+## Searching the other sites
+
+`python sites.py` looks for new homes on eBangaloreProperty, PE Realtors, PPC Real Estate and Settlin. The workflow does this about once a day. Settlin limits requests, so only 40 of its pages are read per day. 99acres and MagicBricks refuse automated access and are not searched.
+
 ## Distance from home
 
 Open the page once with `#home=LATITUDE,LONGITUDE` at the end of the address. The location is stored only in that browser. Do not commit it here.

@@ -94,6 +94,7 @@ def convert(e):
         "id": "nb-" + e["id"],
         "area": e.get("nbLocality") or e.get("locality"),
         "society": society[:60],
+        "type": "Apartment",
         "bhk": int(e["type"][-1]),
         "price_lakh": round(price, 2) if price % 1 else int(price),
         "sqft": size,
