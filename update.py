@@ -16,7 +16,7 @@ from pathlib import Path
 
 DATA = Path(__file__).with_name("data.json")
 MODEL = os.environ.get("CLAUDE_MODEL") or "haiku"
-DOMAINS = ("ebangaloreproperty.com", "perealtors.com")
+DOMAINS = ("ebangaloreproperty.com", "www.perealtors.com")
 STATUSES = {"still listed", "sold or removed", "could not check"}
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9](?:[\s-]?\d){9}(?!\d)")
 EMAIL = re.compile(r"\S+@\S+\.\w+")
