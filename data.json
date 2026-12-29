@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T10:00:19.446387+00:00",
+  "last_check": "2026-12-29T10:19:27.299778+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -4164,7 +4164,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-01-05"
+      "listed": "2024-01-05",
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 85,
+        "note": "Marked For Sale; asking 85 lakh. Page undated, so confirm availability with the agent."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-ds-max-sky-shubham-kr-puram-2",
@@ -4192,7 +4198,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-04-29"
+      "listed": "2024-04-29",
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 68,
+        "note": "Marked For Sale; asking 68 lakh, negotiable."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-jayanth-heights-subbayianiah-palyam",
@@ -4217,7 +4229,13 @@
       "geo": null,
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/04/jayanth-banaswadi-flat.png",
       "added": "2026-12-29",
-      "listed": "2025-04-18"
+      "listed": "2025-04-18",
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 70,
+        "note": "Marked For Sale, no SOLD label; asking 70 lakh, negotiable. Page undated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-resale-in-prestige-primrose-in-kanakapura-road",
@@ -4245,7 +4263,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-09-11"
+      "listed": "2024-09-11",
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 92,
+        "note": "Marked For Sale; asking 92 lakh, slightly negotiable."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-venus-hydra-ashwath-nagar-hbr-layout",
@@ -4285,7 +4309,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2026/08/naya-8-1205x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2026/08/naya-9-968x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2026/08/naya-10-1240x720.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 78,
+        "note": "Marked For Sale; asking 78 lakh, slightly negotiable."
+      }
     },
     {
       "id": "ppc-3-bhk-independent-house-for-sale-in-maruthi-sevanagar",
@@ -4310,7 +4340,13 @@
       "geo": null,
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-02-07"
+      "listed": "2024-02-07",
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 80,
+        "note": "Marked For Sale; asking 80 lakh, slightly negotiable. Page undated."
+      }
     },
     {
       "id": "ppc-3-bhk-independent-house-for-sale-in-marathahalli",
@@ -4338,7 +4374,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-10-15"
+      "listed": "2024-10-15",
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 89,
+        "note": "Marked For Sale; asking 89 lakh, slightly negotiable. Page undated."
+      }
     },
     {
       "id": "ppc-3-bhk-indepedent-house-for-sale-in-lr-bande-bangalore",
@@ -4363,7 +4405,13 @@
       "geo": null,
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-12-at-11.35.22-AM.jpeg",
       "added": "2026-12-29",
-      "listed": "2025-06-18"
+      "listed": "2025-06-18",
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 68,
+        "note": "Marked For Sale; asking 68 lakh, negotiable. Page undated."
+      }
     },
     {
       "id": "eb-jp-nagar-3bhk-triplex-independent-house-for-sale-18",
@@ -4404,7 +4452,13 @@
         "https://ebangaloreproperty.com/wp-content/uploads/2026/11/IMG20261103094840_batch-1.jpg",
         "https://ebangaloreproperty.com/wp-content/uploads/2026/11/IMG20261103094745_batch-1.jpg",
         "https://ebangaloreproperty.com/wp-content/uploads/2026/11/IMG20261103094727_batch-1.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 170,
+        "note": "Marked For Sale; asking 170 lakh. No date shown, so confirm with agent."
+      }
     },
     {
       "id": "eb-jp-nagar-anjanapura-bda-3bhk-triplex-house-for-sale-2",
@@ -4445,7 +4499,13 @@
         "https://ebangaloreproperty.com/wp-content/uploads/2024/11/IMG20241127115437_batch.jpg",
         "https://ebangaloreproperty.com/wp-content/uploads/2024/11/IMG20241127115717_batch.jpg",
         "https://ebangaloreproperty.com/wp-content/uploads/2024/11/IMG20241127115316_batch.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T10:19:27.299778+00:00",
+        "status": "still listed",
+        "price_lakh": 165,
+        "note": "Marked For Sale; asking 165 lakh. No date shown, so confirm with agent."
+      }
     },
     {
       "id": "eb-jp-nagar-3bhk-triplex-house-for-sale-10",
