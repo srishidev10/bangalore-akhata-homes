@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-29T09:24:53.485928+00:00",
+  "last_check": "2026-12-29T09:47:43.864327+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -3420,7 +3420,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2025/02/IMG_1797-1240x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2025/02/IMG_1798-1240x720.jpg",
         "https://ppc-realestate.com/wp-content/uploads/2025/02/IMG_1802-1240x720.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 82,
+        "note": "Marked For Sale, no sold or removed tag. Page is undated; confirm with agent."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-sumuk-square-yelahanka",
@@ -3448,7 +3454,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-02-02"
+      "listed": "2024-02-02",
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 73,
+        "note": "Marked For Sale, no sold or removed tag. Under construction; page undated."
+      }
     },
     {
       "id": "ppc-2-bhk-resale-flat-in-green-india-daisy-hrbr-layout",
@@ -3476,7 +3488,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2026/08/green-india.jpg",
       "added": "2026-12-29",
-      "listed": "2026-08-21"
+      "listed": "2026-08-21",
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 90,
+        "note": "Marked For Sale, no sold or removed tag. Page undated; confirm with agent."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-united-crossandra-horamavu-agara",
@@ -3504,7 +3522,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-07-10"
+      "listed": "2024-07-10",
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 70,
+        "note": "Marked For Sale and Ready to Move. No sold tag; page undated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-frazer-town-3",
@@ -3532,7 +3556,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-06-13"
+      "listed": "2024-06-13",
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 77,
+        "note": "Marked For Sale, Ready to Move. No sold or removed tag; page undated."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-godrej-ananda-bagalur-kidb-park",
@@ -3564,7 +3594,13 @@
       "images": [
         "https://ppc-realestate.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-11-04-at-10.21.08-AM-739x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-11-04-at-10.21.09-AM-739x720.jpeg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 75,
+        "note": "Marked For Sale, Ready to Move. Page may be a cached snapshot."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-adarsh-greens-kogilu-bangalore",
@@ -3592,7 +3628,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-07-19"
+      "listed": "2024-07-19",
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 83,
+        "note": "Marked For Sale, no sold tag. Possession date Sept 2024 suggests the page may be stale."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-sk-tulip-apartment-hrbr-layout",
@@ -3620,7 +3662,13 @@
       ],
       "image": null,
       "added": "2026-12-29",
-      "listed": "2024-11-29"
+      "listed": "2024-11-29",
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 80,
+        "note": "Marked For Sale, no sold or removed tag. Page undated; confirm with agent."
+      }
     },
     {
       "id": "ppc-2-bhk-flat-for-sale-in-prestige-finsbury-bagalur",
@@ -3648,7 +3696,13 @@
       ],
       "image": "https://ppc-realestate.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-19-at-10.52.58-AM.jpeg",
       "added": "2026-12-29",
-      "listed": "2025-07-29"
+      "listed": "2025-07-29",
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 93,
+        "note": "Marked For Sale, no sold or removed tag. Page undated; confirm with agent."
+      }
     },
     {
       "id": "ppc-2-bhk-resale-flat-in-shriram-yuva-budigere",
@@ -3688,7 +3742,13 @@
         "https://ppc-realestate.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-26-at-3.32.04-PM-1-1240x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-26-at-3.32.04-PM-960x720.jpeg",
         "https://ppc-realestate.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-26-at-3.32.03-PM-3-960x720.jpeg"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-29T09:47:43.864327+00:00",
+        "status": "still listed",
+        "price_lakh": 71,
+        "note": "Marked For Sale, Resale, Ready to Move. No sold tag; page undated."
+      }
     },
     {
       "id": "ppc-3-bhk-flat-for-sale-in-sri-balaji-homes-horamavu",
