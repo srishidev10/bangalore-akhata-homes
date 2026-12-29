@@ -16,7 +16,7 @@ from pathlib import Path
 
 DATA = Path(__file__).with_name("data.json")
 MODEL = os.environ.get("CLAUDE_MODEL") or "haiku"
-DOMAINS = ("ebangaloreproperty.com", "www.perealtors.com", "ppc-realestate.com", "settlin.in")
+DOMAINS = ("ebangaloreproperty.com", "www.perealtors.com", "ppc-realestate.com", "settlin.in", "jumbohomes.in", "www.onecityproperty.com")
 BATCH = 10  # homes checked per run, the longest-unchecked first
 STATUSES = {"still listed", "sold or removed", "could not check"}
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9](?:[\s-]?\d){9}(?!\d)")

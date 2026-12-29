@@ -22,7 +22,11 @@ The workflow does this about once a day. To run it by hand: `python nobroker.py`
 
 ## Searching the other sites
 
-`python sites.py` looks for new homes on eBangaloreProperty, PE Realtors, PPC Real Estate and Settlin. The workflow does this about once a day. Settlin limits requests, so only 40 of its pages are read per day. 99acres and MagicBricks refuse automated access and are not searched.
+`python sites.py` looks for new homes on eBangaloreProperty, PE Realtors, PPC Real Estate, Settlin, Jumbo Homes and OneCityProperty. The workflow does this about once a day. Settlin limits requests, so only 40 of its pages are read per day. Jumbo Homes is read 150 pages per day, and its homes are removed when they leave its sitemap. 99acres and MagicBricks refuse automated access and are not searched.
+
+## Bank auctions
+
+`python auctions.py` rewrites `auctions.json` about once a day from ForeclosureIndia's public pages: Bangalore flats and houses with a reserve price of 15-95 lakh. The page shows them in their own group because khata is almost never stated. Sale notices name borrowers and bank officers; never store those.
 
 ## Distance from home
 

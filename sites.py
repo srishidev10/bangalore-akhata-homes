@@ -1,12 +1,14 @@
-"""Search eBangaloreProperty, PE Realtors, PPC Real Estate and Settlin for new A-khata homes.
+"""Search eBangaloreProperty, PE Realtors, PPC Real Estate, Settlin, Jumbo Homes and OneCityProperty.
 
-Adds new homes to data.json and never changes existing ones. A site that
+Adds new A-khata homes to data.json and does not change existing ones, except that
+Jumbo Homes listings the site has taken down are removed. A site that
 answers 401, 403 or 429 is left alone until the next day. No owner names,
 phone numbers or email addresses are copied.
 
   python sites.py            search now
   python sites.py --if-due   search only if not yet tried today (India time)
 """
+import gzip
 import html
 import json
 import re
@@ -25,6 +27,7 @@ DATA = Path(__file__).with_name("data.json")
 OLDEST = "2024-01-01"
 MAX_PHOTOS = 10
 SETTLIN_PER_DAY = 40
+JUMBO_PER_DAY = 150
 IST = timezone(timedelta(hours=5, minutes=30))
 PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}(?!\d)")
 HOME_SLUG = re.compile(r"(?<!\d)[23](?:-[23])?-?bhk", re.I)
@@ -41,10 +44,12 @@ class Refused(Exception):
 
 
 def get(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; listing-preview/1.0)"})
+    request = urllib.request.Request(urllib.parse.quote(url, safe=":/%?=&"), headers={
+        "User-Agent": "Mozilla/5.0 (compatible; listing-preview/1.0)", "Accept-Encoding": "gzip"})
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
-            return response.read().decode("utf-8", "replace")
+            body = response.read()
+            return (gzip.decompress(body) if body[:2] == b"\x1f\x8b" else body).decode("utf-8", "replace")
     except urllib.error.HTTPError as error:
         if error.code in (401, 403, 429):
             raise Refused(f"HTTP {error.code}") from None
@@ -103,6 +108,12 @@ def photos(page, main=None):
     if not main:
         return []
     found = [html.unescape(u) for u in re.findall(r"https://[^\"' )\\<>,]+?\.(?:jpe?g|png|webp)", page, re.I)]
+    if "/jumbo_media/" in main:
+        folder = re.search(r"/jumbo_media/(.+)/", main).group(1)
+        names = [u.split("/upload/")[1] for u in found if f"/jumbo_media/{folder}/" in u and re.search(r"/upload/v\d+/", u)]
+        return ["https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/" + n for n in dict.fromkeys(names)][:MAX_PHOTOS] or [main]
+    if "onecityproperty.com" in main:
+        return [main]  # its pages mix in photos of other homes
     if "res.cloudinary.com" in main:
         folder = main.rsplit("/", 1)[0].split("/properties/")[-1]
         names = [u.split("/upload/")[-1].split("/", 1)[1] for u in [main] + found if f"/properties/{folder}/" in u]
@@ -270,11 +281,69 @@ def settlin(url, page):
     }
 
 
+def jumbo_urls(state, since):
+    urls = [u for u in sitemap("https://jumbohomes.in/sitemap.xml", "") if "/home/" in u]
+    # Used to drop homes that were taken down; ignored when the list looks incomplete.
+    state["jumbo_live"] = urls if len(urls) > 200 else []
+    start = state.get("jumbo_next", 0) % max(len(urls), 1)
+    return urls[start:start + JUMBO_PER_DAY]
+
+
+def jumbo(url, page):
+    text = text_of(page)
+    head = re.search(r"^(\d(?:\.5)?) BHK (Flat|Apartment|Villa|House)[^|]*? for Sale in (.{3,60}?), ([^,|]{3,40}?) \|", text, re.I)
+    price = re.search(r"BHK,? ?₹([\d.]+) ?(Cr|L)", text)
+    own = find(r"(Property Overview .{0,900}?)(?: Hospitals | Legal Report|$)", text)
+    if not head or not price or not re.search(r"Khata Khata '?A\b", own):
+        return None
+    issues = find(r"Known Issues (.{3,90}?) (?:Inspection|Locality|Floor Plan|Life Score)", own)
+    later = find(r"Possession by (\d\d/\d{4})", text)
+    return {
+        "area": head.group(4), "society": head.group(3), "bhk": int(float(head.group(1))),
+        "price_lakh": round(float(price.group(1)) * (100 if price.group(2) == "Cr" else 1), 2),
+        "type": "Independent house" if head.group(2).lower() in ("villa", "house") else "Apartment",
+        "sqft": number(find(r"Area ([\d,]+) sqft", own)), "khata": "A-khata (Jumbo Homes)",
+        "age_text": f"Ready by {later}" if later else find(r"Age ((?:about |over |almost )?\d+ (?:years?|months?))", own),
+        "note": f"Jumbo Homes lists these known issues: {issues}." if issues else "",
+        "place": [head.group(4), text[:200]], "image": meta_image(page),
+    }
+
+
+def onecity_urls(state, since):
+    index = re.findall(r"<loc>\s*(\S+?)\s*</loc>", get("https://www.onecityproperty.com/sitemap.xml"))
+    urls = [u for m in index if m.endswith(".xml") for u in sitemap(m, max(since, OLDEST))]
+    return [u for u in dict.fromkeys(urls) if "/properties/" in u and re.search(r"\d-?bhk", slug(u)) and not NOT_HOME.search(slug(u))]
+
+
+def onecity(url, page):
+    text = text_of(page).split("Latest Properties")[0]
+    # Many pages explain khata in general; only a statement about this home counts.
+    if (not re.search(r"(?:Khata|Legal Status|Documents|Land Type) ?: ?(?:Clear )?(?:BDA |BBMP |GBA )?'?A[ -]?Khata|features A[ -]?Khata|secure BBMP A Khata|with A Khata and", text, re.I)
+            or re.search(r"\bB[ -]?Khata (?:property|site|flat)|Khata ?: ?B\b", text, re.I)):
+        return None
+    house = bool(HOUSE.search(slug(url)))
+    date = re.search(r"Views (\d\d)/(\d\d)/(\d{4})", text)
+    area = find(r"-in-(.+)$", slug(url)) or find(r"-at-(.+)$", slug(url))
+    area = re.split(r"-(?:bengaluru|bangalore|semi|bda|rs\d|premi|\d$)", area)[0].replace("-", " ").title().replace("Jp ", "JP ").replace("Hbr ", "HBR ")
+    return {
+        "area": area, "bhk": number(find(r"(\d)-?bhk", slug(url))), "price_lakh": number(find(r"₹ ?([\d,]{7,})", text)) / 1e5,
+        "sqft": number(find(r"(?:Built-up Area|Area|Square) ?: ?([\d,]{3,6}) ?(?:sq|ft)", text)),
+        "plot": number(find(r"\(([\d,]{3,5}) ?Sq", find(r"(Plot Size.{0,60})", text))) if house else 0,
+        "type": "Independent house" if house else "Apartment", "khata": "A-khata",
+        "oc": "Yes" if re.search(r"(?:OC\)?|OC/CC)[^.]{0,20}: ?Available|available OC", text, re.I) else "",
+        "water": "Kaveri water (listing)" if re.search(r"(?:kaveri|cauvery)", text, re.I) else "",
+        "age_text": find(r"Age(?: of Property)? ?: ?(\d+\+? years)", text), "listed": f"{date[3]}-{date[2]}-{date[1]}" if date else "",
+        "place": [area, slug(url).replace("-", " ")], "image": meta_image(page), "local": True,
+    }
+
+
 SITES = {  # name: (id prefix, URL finder, page reader, requests at once, pause in seconds)
     "eBangaloreProperty": ("eb-", ebangalore_urls, ebangalore, 3, 0.3),
     "PE Realtors": ("pe-", pe_urls, pe, 3, 0.3),
     "PPC Real Estate": ("ppc-", ppc_urls, ppc, 3, 0.3),
     "Settlin": ("st-", settlin_urls, settlin, 1, 3.0),
+    "Jumbo Homes": ("jb-", jumbo_urls, jumbo, 3, 0.3),
+    "OneCityProperty": ("oc-", onecity_urls, onecity, 3, 0.3),
 }
 
 
@@ -286,7 +355,16 @@ EXTRA_AREAS = {
     "kalkere": [13.031, 77.6684], "uttarahalli": [12.9055, 77.5455], "kadugondanahalli": [13.0207, 77.6215], "cox town": [12.9935, 77.6251],
     "kammanahalli": [13.0149, 77.6382], "banaswadi": [13.0142, 77.6519], "kalyan nagar": [13.0221, 77.6403], "thanisandra": [13.0522, 77.6316],
     "talaghattapura": [12.8698, 77.5357], "sarjapur": [12.8601, 77.7861], "hoskote": [13.073, 77.7921], "devanahalli": [13.2484, 77.7134],
-    "anjanapura": [12.8582, 77.5573], "jp nagar": [12.907, 77.585], "bagalur": [13.1331, 77.6687], "gummanahalli": [13.1331, 77.6687], "basapura": [12.8686, 77.6441], "subbayanapalya": [13.0065, 77.6396],
+    "anjanapura": [12.8582, 77.5573], "jp nagar": [12.907, 77.585], "halehalli": [12.736, 77.753], "kodathi": [12.8905, 77.7133], "kammasandra": [12.8608, 77.7415],
+    "sarjapura": [12.8601, 77.7861], "chandapura": [12.8009, 77.7115],
+    "anekal": [12.689, 77.713], "attibele": [12.7751, 77.7709], "chikkalasandra": [12.9122, 77.5476], "hirandahalli": [13.041, 77.7255],
+    "hirandahhali": [13.041, 77.7255], "rayasandra": [12.8766, 77.6821], "rayansandra": [12.8766, 77.6821], "yeshwanthpur": [13.0177, 77.5555],
+    "yeshwantpur": [13.0177, 77.5555], "bidarahalli": [13.062, 77.7146],
+    "electronic city": [12.845, 77.66], "attibelle": [12.7751, 77.7709], "harlur": [12.908, 77.664], "hopefarm": [12.984, 77.752],
+    "marathalli": [12.961, 77.703], "hennur": [13.026, 77.651], "hoodi": [12.992, 77.716], "hsr": [12.912, 77.639], "kr puram": [13.008, 77.695],
+    "jigani": [12.7808, 77.641], "bommasandra": [12.816, 77.6892], "beguru": [12.8776, 77.6245], "bagaluru": [13.1331, 77.6687],
+    "hanumantha nagar": [12.9427, 77.5584], "budigere cross": [13.0465, 77.7505], "vidhyaranyapura": [13.097, 77.546],
+    "bagalur": [13.1331, 77.6687], "gummanahalli": [13.1331, 77.6687], "basapura": [12.8686, 77.6441], "subbayanapalya": [13.0065, 77.6396],
 }
 
 
@@ -301,9 +379,11 @@ def locate(place, areas):
 
 
 def finish(url, prefix, raw, areas):
-    if not raw or not raw["sqft"]:
+    if not raw or not (raw["sqft"] or raw.get("plot")):
         return None
     house, geo = raw.get("type") == "Independent house", locate(raw["place"], areas)
+    if raw.get("local") and not geo:  # some sites also list homes far outside the city
+        return None
     if not (raw["bhk"] >= 2 if house else raw["bhk"] in (2, 3)):
         return None
     if not limits.LOW <= raw["price_lakh"] <= limits.highest(house, geo, raw["area"]):
@@ -314,10 +394,12 @@ def finish(url, prefix, raw, areas):
     warnings = []
     if oc != "Yes":
         warnings.append("Listing says there is no occupancy certificate." if oc == "No" else "Listing does not mention an occupancy certificate.")
-    if price * 1e5 / raw["sqft"] < 4500:
+    if raw["sqft"] and price * 1e5 / raw["sqft"] < 4500:
         warnings.append("Unusually cheap for its size; check why.")
     if raw.get("listed") and raw["listed"] < "2026":
         warnings.append(f"Posted in {raw['listed'][:4]}, so it may be sold.")
+    if raw.get("note"):
+        warnings.append(raw["note"])
     home = {
         "id": prefix + slug(url)[-70:], "area": raw["area"][:60], "society": (raw.get("society") or "")[:60], "bhk": int(raw["bhk"]) if raw["bhk"] <= 4 else "4+", "type": raw.get("type", "Apartment"),
         "price_lakh": int(price) if price % 1 == 0 else price, "sqft": int(raw["sqft"]), "built": raw.get("built"),
@@ -361,16 +443,23 @@ def search(name, data, state, known, areas):
                     found.append(home)
     except Refused as error:
         refused = str(error)
-    if name == "Settlin":
-        state["settlin_next"] = state.get("settlin_next", 0) + opened
+    if name in ("Settlin", "Jumbo Homes"):
+        key = {"Settlin": "settlin_next", "Jumbo Homes": "jumbo_next"}[name]
+        state[key] = state.get(key, 0) + opened
     if not refused and opened:
         state.setdefault("done", {})[name] = datetime.now(timezone.utc).isoformat()
     print(f"{name}: {opened} of {len(urls)} pages, {matched} A-khata, {len(found)} new" + (f", stopped: {refused}" if refused else ""), flush=True)
     return found
 
 
-def save(data):
-    DATA.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+def known_areas(data):
+    """Coordinates by locality name, from NoBroker homes and EXTRA_AREAS."""
+    areas = {re.sub(r"[^a-z0-9]+", " ", h["area"].lower()).strip(): h["geo"] for h in data["homes"] if h["id"].startswith("nb-") and h.get("geo")}
+    return {**areas, **EXTRA_AREAS}
+
+
+def save(data, path=DATA):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def main():
@@ -383,8 +472,7 @@ def main():
     state["attempt"] = now.isoformat()
     save(data)
     known = {h["url"].rstrip("/") for h in data["homes"]}
-    areas = {re.sub(r"[^a-z0-9]+", " ", h["area"].lower()).strip(): h["geo"] for h in data["homes"] if h["id"].startswith("nb-") and h.get("geo")}
-    areas = {**areas, **EXTRA_AREAS}
+    areas = known_areas(data)
     with ThreadPoolExecutor(len(SITES)) as pool:
         jobs = {n: pool.submit(search, n, data, state, known, areas) for n in SITES}
     for name, job in jobs.items():
@@ -392,6 +480,11 @@ def main():
             data["homes"] += job.result()
         except Exception as error:  # one broken site must not stop the others
             print(f"::warning::{name} search failed: {error!r}")
+    live = {u.rstrip("/") for u in state.pop("jumbo_live", [])}
+    if live:
+        kept = [h for h in data["homes"] if not h["id"].startswith("jb-") or h["url"].rstrip("/") in live]
+        print(f"Jumbo Homes: {len(data['homes']) - len(kept)} taken down")
+        data["homes"] = kept
     state["last"] = now.date().isoformat()
     save(data)
 

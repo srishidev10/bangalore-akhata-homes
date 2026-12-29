@@ -32,6 +32,7 @@ summary{cursor:pointer;font-weight:600;font-size:1.05rem}
 .ck p{grid-column:1/-1;margin:0}.ck[data-s=ok]{border-color:var(--ok)}.ck[data-s=bad]{border-color:var(--bad)}
 .ck input,#check textarea{min-width:0;width:100%;box-sizing:border-box;font:inherit}
 button{font:inherit;cursor:pointer}.acts{display:flex;flex-wrap:wrap;gap:8px}.chk{display:block;margin-top:10px;padding:6px 12px}
+.auc{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));margin-top:12px}.auc article{background:var(--bg)}#auctions{margin-top:12px}
 details h3{font-size:1rem;margin:14px 0 4px}
 details ul{margin:0;padding-left:20px}
 details li{margin:4px 0}
@@ -97,6 +98,12 @@ article{position:relative}
 </ul>
 <p class="mut">General guidance, not legal or tax advice. Our own list, based partly on: <a href="https://www.propnewz.com/blog/resale-flat-purchase-checklist-bengaluru-buyer-2026-06-11" target="_blank" rel="noopener noreferrer">Propnewz: resale checklist</a>, <a href="https://www.bookahome.in/blog/buying-older-resale-flat-bangalore-age-checks" target="_blank" rel="noopener noreferrer">Bookahome: older flats</a>, <a href="https://citizenmatters.in/bbmp-demolished-properties-encroaching-lakes-and-swds-and-then-what/" target="_blank" rel="noopener noreferrer">Citizen Matters: drains and demolitions</a>, <a href="https://www.taxaj.com/learn/karnataka-stamp-duty-registration-fee-2026-bengaluru/" target="_blank" rel="noopener noreferrer">Taxaj: Karnataka stamp duty</a>, <a href="https://www.incometaxindia.gov.in/w/tds-purchase-of-immovable-property" target="_blank" rel="noopener noreferrer">Income Tax Department: TDS</a>.</p>
 </details>
+<details id="auctions" hidden>
+<summary>Bank auction homes (<span id="aucn">0</span>)</summary>
+<p class="warn"><b>Higher risk, and not confirmed as A-khata.</b> Banks sell these to recover unpaid loans, “as is, where is”. The buyer can inherit unpaid tax, maintenance and power dues, a missing occupancy certificate, or people still living there. The reserve price is only the lowest bid allowed. You pay a deposit before bidding, and can lose it if you win and don't pay in time. Before paying a deposit, have a lawyer read the sale notice, ask the bank whether it has physical possession, and confirm khata and dues.</p>
+<p class="mut" id="aucmeta"></p>
+<div class="auc" id="auclist"></div>
+</details>
 <div class="bar">
 <label><input type="checkbox" id="oc"> Only with occupancy certificate</label>
 <label><input type="checkbox" id="old"> Hide listings posted before 2024</label>
@@ -135,7 +142,7 @@ function loadHome(){
   const bar=$('#homebar');bar.replaceChildren();
   if(home){
     const b=el('button','Forget home on this device');
-    b.onclick=()=>{store.set(null);home=null;loadHome();draw()};
+    b.onclick=()=>{store.set(null);home=null;loadHome();draw();drawAuctions()};
     bar.append('Distances are straight lines from your saved home, kept only on this device. ',b);
   }else bar.append('Open your family link once to see distances from home.');
 }
@@ -233,7 +240,7 @@ function draw(){
     h.updated?add('Updated',h.updated):add('Posted',h.listed||'Date not shown',old(h)?'bad':undefined);
     add('Khata',h.khata,h.khata.includes('not BBMP')?'bad':'ok');
     add('OC',h.oc,h.oc==='Yes'?'ok':'bad');
-    add('Size',`${h.sqft} sq ft built-up`);
+    add('Size',h.sqft?`${h.sqft} sq ft built-up`:'Not stated');
     if(h.plot)add('Land',`${h.plot} sq ft`);else if(isHouse(h))add('Land','Not stated');
     add('Age',h.built?`${new Date().getFullYear()-h.built} years (built ${h.built})`:`${h.age_text} (listing)`);
     if(h.rent_low)add('Rent',`${inr(h.rent_low)}${h.rent_high>h.rent_low?'–'+inr(h.rent_high):''} a month (${h.rent_basis})`);
@@ -252,6 +259,33 @@ function draw(){
   }));
   if(!rows.length)$('#list').append(el('p',$('#favonly').checked&&!fav.size?'No favourites yet. Tap the heart on a home to save it.':'No homes match these filters.'));
 }
+// Auction homes come from auctions.json. They are kept apart from the A-khata list and its filters.
+let auctions=null;
+const dayText=s=>new Date(s+'T00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+function drawAuctions(){
+  if(!auctions)return;
+  const now=new Date(),today=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+  const rows=auctions.homes.filter(h=>(h.apply_by&&h.apply_by<h.date?h.apply_by:h.date)>=today);
+  $('#auctions').hidden=!rows.length;$('#aucn').textContent=rows.length;
+  $('#aucmeta').textContent=`Flats and houses with a reserve price of ₹15–95 lakh, soonest first. The filters below do not apply here. Last searched ${dayText(auctions.last)}.`;
+  $('#auclist').replaceChildren(...rows.map(h=>{
+    const c=el('article');
+    c.append(el('h2',`${h.bhk?h.bhk+'BHK ':''}${h.kind==='Apartment'?'Apartment':'Individual house'} · from ₹${h.reserve_lakh}L · ${h.area}`));
+    const pick=pickOf(h);if(pick)c.append(el('p',`★ Rishi's area: ${pick.label}`,'pick'));
+    const d=km(h);if(d!=null)c.append(el('p',`About ${d.toFixed(1)} km from home (to the locality centre)`,'near'));
+    const dl=el('dl'),add=(k,v,cls)=>dl.append(el('dt',k),el('dd',v,cls));
+    add('Auction',`${dayText(h.date)}, ${h.time}`);
+    if(h.apply_by)h.apply_by>h.date?add('Apply by','Dates in the listing conflict; ask the bank','bad'):add('Apply by',dayText(h.apply_by));
+    if(h.deposit_lakh)add('Deposit',`₹${h.deposit_lakh}L before bidding`);
+    add('Bank',h.bank);add('Khata',h.khata,'bad');
+    add('Size',h.sqft?`${h.sqft} sq ft`:'Not stated');
+    if(h.possession)add('Possession',h.possession==='symbolic'?'Symbolic: someone may still live there':'Physical',h.possession==='symbolic'?'bad':undefined);
+    if(h.notices>1)add('Notices',`${h.notices} at this price; may be separate units`);
+    c.append(dl);
+    const a=el('a','Open auction notice');if(h.url.startsWith('https://'))a.href=h.url;a.target='_blank';a.rel='noopener noreferrer';c.append(a);
+    return c;
+  }));
+}
 </script>
 <script src="check.js"></script>
 <script>
@@ -259,11 +293,12 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;
   loadHome();
   $('#meta').textContent=(d.nobroker_search?`Last search for new homes: NoBroker ${d.nobroker_search}, other sites ${d.sites?.last||'not yet'}. `:`Compiled ${d.compiled}. `)+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
-  draw();
+  draw();drawAuctions();
 }).catch(()=>$('#meta').textContent='Could not load the data.');
+fetch('auctions.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{auctions=d;if(data)drawAuctions()}).catch(()=>{});
 $('#favclear').onclick=()=>{if(confirm('Remove all favourites on this device?')){saveFavs(new Set());draw()}};
 addEventListener('storage',e=>{if(e.key==='favs'&&data){fav=favs.read();draw()}});
-addEventListener('hashchange',()=>{if(data){loadHome();draw()}});
+addEventListener('hashchange',()=>{if(data){loadHome();draw();drawAuctions()}});
 document.querySelectorAll('input,select').forEach(e=>e.addEventListener('change',draw));
 </script>
 </body>
