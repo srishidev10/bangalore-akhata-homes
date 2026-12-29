@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": null,
+  "last_check": "2026-12-29T05:13:26.123150+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -18,7 +18,13 @@
       "rent_basis": "Nearby Vajarahalli listings",
       "flood": "No specific report found in our search",
       "warnings": "Listing also mentions E-Swathu, which is normally a panchayat record. Ask a lawyer which authority issued the khata.",
-      "url": "https://ebangaloreproperty.com/property/jp-nagar-2bhk-semifurnished-flat-for-resale/"
+      "url": "https://ebangaloreproperty.com/property/jp-nagar-2bhk-semifurnished-flat-for-resale/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 87,
+        "note": "Page tagged For Sale with no sold or removed notice. Cached page, so not confirmed live."
+      }
     },
     {
       "id": "nagavara-3bhk",
@@ -36,7 +42,13 @@
       "rent_basis": "Rough estimate, weak data",
       "flood": "No specific report found in our search",
       "warnings": "Price looks unusually low for this area. Confirm it is current and check the address before visiting.",
-      "url": "https://ebangaloreproperty.com/property/nagavara-3bhk-flat-for-resale/"
+      "url": "https://ebangaloreproperty.com/property/nagavara-3bhk-flat-for-resale/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 70,
+        "note": "Page tagged For Sale with no sold or removed notice. Page has no date, so currency unconfirmed."
+      }
     },
     {
       "id": "kengeri-3bhk-1350",
@@ -54,7 +66,13 @@
       "rent_basis": "Area renter guide, lower end",
       "flood": "No specific report found in our search",
       "warnings": "",
-      "url": "https://ebangaloreproperty.com/property/kengeri-3bhk-apartment-for-sale/"
+      "url": "https://ebangaloreproperty.com/property/kengeri-3bhk-apartment-for-sale/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 81,
+        "note": "Page tagged For Sale with no sold or removed notice. Cached page, so not confirmed live."
+      }
     },
     {
       "id": "kengeri-3bhk-1450",
@@ -72,7 +90,13 @@
       "rent_basis": "Area renter guide, lower end",
       "flood": "No specific report found in our search",
       "warnings": "Same project and price as the 1,350 sq ft flat. Confirm both are still available.",
-      "url": "https://ebangaloreproperty.com/property/kengeri-3bhk-apartment-for-resale/"
+      "url": "https://ebangaloreproperty.com/property/kengeri-3bhk-apartment-for-resale/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 81,
+        "note": "Page tagged For Sale with no sold or removed notice. Cached page, so not confirmed live."
+      }
     },
     {
       "id": "hoskote-2bhk",
@@ -90,7 +114,13 @@
       "rent_basis": "Hoskote area guides",
       "flood": "Waterlogging reported on the Whitefield-Hoskote road, May 2026",
       "warnings": "Listing headline says A-khata but details say town council e-Khata. Have a lawyer confirm it is equivalent.",
-      "url": "https://ebangaloreproperty.com/property/hoskote-2bhk-brand-apartment-for-sale/"
+      "url": "https://ebangaloreproperty.com/property/hoskote-2bhk-brand-apartment-for-sale/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 79,
+        "note": "Page tagged For Sale with no sold or removed notice. Cached page, so not confirmed live."
+      }
     },
     {
       "id": "banashankari-3bhk",
@@ -108,7 +138,13 @@
       "rent_basis": "Rough estimate, no 3BHK data",
       "flood": "No specific report found in our search",
       "warnings": "No occupancy certificate. Risk of legal and utility problems.",
-      "url": "https://ebangaloreproperty.com/property/banashankari-a-khata-3bhk-apartment-for-sale/"
+      "url": "https://ebangaloreproperty.com/property/banashankari-a-khata-3bhk-apartment-for-sale/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 89,
+        "note": "Page tagged For Sale with no sold or removed notice. Cached page, so not confirmed live."
+      }
     },
     {
       "id": "malleshwaram-2bhk",
@@ -126,7 +162,13 @@
       "rent_basis": "Area rent index (median 27,150)",
       "flood": "No specific report found in our search",
       "warnings": "No occupancy certificate.",
-      "url": "https://ebangaloreproperty.com/property/malleshwaram-a-khata-2bhk-east-facing-apartment-for-sale/"
+      "url": "https://ebangaloreproperty.com/property/malleshwaram-a-khata-2bhk-east-facing-apartment-for-sale/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 88,
+        "note": "Page tagged For Sale with no sold or removed notice. Cached page, so not confirmed live."
+      }
     },
     {
       "id": "btm-2bhk",
@@ -144,7 +186,13 @@
       "rent_basis": "Area rent reports",
       "flood": "Nearby junctions (Madiwala, Hulimavu) are on a city waterlogging list",
       "warnings": "No occupancy certificate. About 1.02 crore with duty and registration.",
-      "url": "https://ebangaloreproperty.com/property/btm-layout-2bhk-semifurnished-apartment-for-resale-2/"
+      "url": "https://ebangaloreproperty.com/property/btm-layout-2bhk-semifurnished-apartment-for-resale-2/",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "still listed",
+        "price_lakh": 95,
+        "note": "Page tagged For Sale with no sold or removed notice. Cached page, so not confirmed live."
+      }
     },
     {
       "id": "pe-btm",
@@ -163,7 +211,13 @@
       "rent_basis": "Broker estimate and area index",
       "flood": "No specific report found in our search",
       "warnings": "Listing does not mention an occupancy certificate.",
-      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-btm-bengaluru-274604"
+      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-btm-bengaluru-274604",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "could not check",
+        "price_lakh": null,
+        "note": "WebFetch permission was not granted, so the page was not fetched."
+      }
     },
     {
       "id": "pe-talaghattapura-1",
@@ -182,7 +236,13 @@
       "rent_basis": "Broker estimate",
       "flood": "No specific report found in our search",
       "warnings": "Listing does not mention an occupancy certificate. May be the same building as the other Talaghattapura listing.",
-      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-talaghattapura-069648"
+      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-talaghattapura-069648",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "could not check",
+        "price_lakh": null,
+        "note": "WebFetch permission was not granted, so the page was not fetched."
+      }
     },
     {
       "id": "pe-talaghattapura-2",
@@ -201,7 +261,13 @@
       "rent_basis": "Broker estimate",
       "flood": "No specific report found in our search",
       "warnings": "Listing does not mention an occupancy certificate. May be the same building as the other Talaghattapura listing.",
-      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-talaghattapura-611674"
+      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-talaghattapura-611674",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "could not check",
+        "price_lakh": null,
+        "note": "WebFetch permission was not granted, so the page was not fetched."
+      }
     },
     {
       "id": "pe-vijayanagar-1",
@@ -220,7 +286,13 @@
       "rent_basis": "Rough estimate, weak data",
       "flood": "No specific report found in our search",
       "warnings": "Listing does not mention an occupancy certificate.",
-      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-vijayanagar-792135"
+      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-vijayanagar-792135",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "could not check",
+        "price_lakh": null,
+        "note": "WebFetch permission was not granted, so the page was not fetched."
+      }
     },
     {
       "id": "pe-vijayanagar-2",
@@ -239,7 +311,13 @@
       "rent_basis": "Rough estimate, weak data",
       "flood": "No specific report found in our search",
       "warnings": "Listing does not mention an occupancy certificate. About 1.02 crore with duty and registration.",
-      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-mc-layout-near-648227"
+      "url": "https://www.perealtors.com/properties/2bhk-flat-for-sale-in-mc-layout-near-648227",
+      "latest": {
+        "checked": "2026-12-29T05:13:26.123150+00:00",
+        "status": "could not check",
+        "price_lakh": null,
+        "note": "WebFetch permission was not granted, so the page was not fetched."
+      }
     }
   ]
 }
