@@ -1,6 +1,6 @@
 {
-  "attempt": "2026-12-29T21:10:46.009281+00:00",
-  "last": "2026-12-30",
+  "attempt": "2026-12-30T22:51:45.610316+00:00",
+  "last": "2026-12-31",
   "homes": [
     {
       "id": "2489924",
@@ -513,6 +513,27 @@
       "notices": 1
     },
     {
+      "id": "2526865",
+      "kind": "Apartment",
+      "area": "Kote Kengeri",
+      "bank": "Edelweiss Asset Reconstruction Co. Ltd",
+      "date": "2027-01-19",
+      "time": "11:00 am",
+      "apply_by": "2027-01-18",
+      "reserve_lakh": 15.0,
+      "deposit_lakh": 1.5,
+      "geo": [
+        12.9,
+        77.483
+      ],
+      "url": "https://foreclosureindia.com/auction/bengaluru/2526865",
+      "sqft": null,
+      "bhk": null,
+      "khata": "Not stated",
+      "possession": null,
+      "notices": 1
+    },
+    {
       "id": "2508332",
       "kind": "Apartment",
       "area": "Beguru Hobli",
@@ -962,6 +983,27 @@
         77.5455
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2524551",
+      "sqft": null,
+      "bhk": null,
+      "khata": "Not stated",
+      "possession": null,
+      "notices": 1
+    },
+    {
+      "id": "2526692",
+      "kind": "Apartment",
+      "area": "Bidarahalli",
+      "bank": "Union Bank of India",
+      "date": "2027-02-12",
+      "time": "12:00 pm",
+      "apply_by": "2027-02-11",
+      "reserve_lakh": 43.0,
+      "deposit_lakh": 4.3,
+      "geo": [
+        13.062,
+        77.7146
+      ],
+      "url": "https://foreclosureindia.com/auction/bengaluru/2526692",
       "sqft": null,
       "bhk": null,
       "khata": "Not stated",
