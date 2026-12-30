@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-29",
-  "last_check": "2026-12-30T01:47:51.527998+00:00",
+  "last_check": "2026-12-30T08:44:18.459936+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -6266,7 +6266,13 @@
         77.6687
       ],
       "image": "https://jumbohomes.in/og/home.jpg",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 120,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-Shriram_WYTField_2_BHK_0_d8acd817-559a-4919-a915-10a31fde4200",
@@ -6305,7 +6311,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793424514/jumbo_media/whitefield/shriram-wytfield/1531/listing_image_balcony_1-20bbe481-8376-4b04-8f2f-514fe711a18e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793424514/jumbo_media/whitefield/shriram-wytfield/1531/listing_image_kitchen-d05b58bd-44c5-4877-aaf2-8df02bfb5a9e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793424514/jumbo_media/whitefield/shriram-wytfield/1531/listing_image_door_facing-a81b48fc-9f7f-4c3f-a29e-e926e2a75707.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 93.5,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. No last-updated date, so confirm live."
+      }
     },
     {
       "id": "jb-ul_Tree_by_Modern_Spaaces_2_BHK_3_1f088e78-30f6-4f20-b4ce-17ca4f1da636",
@@ -6343,7 +6355,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792412384/jumbo_media/sarjapur/soul-tree-by-modern-spaaces/1099/listing_image_door_facing-54a9ee81-e483-46ae-ad8a-afcb19aee985.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792412384/jumbo_media/sarjapur/soul-tree-by-modern-spaaces/1099/listing_image_kitchen-06b71e95-e3ee-464e-8546-c47d8d77d33a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792412385/jumbo_media/sarjapur/soul-tree-by-modern-spaaces/1099/listing_image_door_facing-289e5d67-bd2b-4341-8a9a-50e590a096b2.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 99,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-Provident_Capella_3_BHK_4_d2ef6138-4d1b-4bb3-b60a-f0eced25b0f4",
@@ -6378,7 +6396,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1775800383/jumbo_media/hopefarm/provident-capella/1614/listing_image_bedroom_1-6edcb3ca-3312-4461-83a9-be3d54c5ec1d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1775800383/jumbo_media/hopefarm/provident-capella/1614/listing_image_bedroom_2-d5a24396-ae4f-48b5-a8eb-55acb32b4631.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1775800383/jumbo_media/hopefarm/provident-capella/1614/building_image_amenities-f15283e8-5d68-4f89-9d75-b6cbd0e51a41.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 109,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-SNN_Raj_High_Gardens_2.5_BHK_5_0cda2458-88f9-4be5-9aee-19e136e9eedf",
@@ -6417,7 +6441,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790508324/jumbo_media/attibelle/snn-raj-high-gardens/2136/listing_image_door_facing-a6a5aff6-36d5-45ba-b391-002088b5aa33.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790508324/jumbo_media/attibelle/snn-raj-high-gardens/2136/listing_image_door_facing-0a49728a-9d0e-4ac4-87d3-eff00d145ba8.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790508324/jumbo_media/attibelle/snn-raj-high-gardens/2136/listing_image_door_facing-b0708d13-bb63-4e27-9dce-6d5c44adb3da.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 126,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-Shriram_Liberty_Square_2_BHK_7_b4eca201-d327-465b-8e31-4c5f50bd3087",
@@ -6454,7 +6484,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777265908/jumbo_media/electronic%20city/shriram-liberty-square/547/building_image_amenities-7d0a2f97-6f95-48d3-a935-2b2552289f7b.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777265909/jumbo_media/electronic%20city/shriram-liberty-square/547/building_image_amenities-66c0055b-aa46-4486-99d8-943c525e59e3.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777265908/jumbo_media/electronic%20city/shriram-liberty-square/547/building_image_amenities-d0794e7a-48a7-4040-9ca1-d9c4c4b95f0e.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 77,
+        "note": "Page shows Ready to move and active Schedule Visit and Submit Offer buttons. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-Godrej_Splendour_2_BHK_23_4aa2457e-1fb3-4221-9765-6d4499c96688",
@@ -6492,7 +6528,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786434732/jumbo_media/kadugodi/godrej-splendour/1608/listing_image_kitchen-557ae721-2919-496a-88c7-77041cf315fc.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786434733/jumbo_media/kadugodi/godrej-splendour/1608/listing_floor_plan-ffd495d4-7c5f-4c0f-9ce6-8917004133ca.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786434733/jumbo_media/kadugodi/godrej-splendour/1608/listing_image_kitchen-6498df6e-a1a3-424e-a6fb-e327465764aa.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 128,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-Godrej_Park_Retreat_2_BHK_2_d2d04d68-e77a-4e7c-a7a3-bbb6a020c2ef",
@@ -6531,7 +6573,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797600438/jumbo_media/harlur/godrej-park-retreat/1104/listing_image_balcony_1-ff36412e-bc89-426c-803e-663362eccc84.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797600439/jumbo_media/harlur/godrej-park-retreat/1104/listing_image_kitchen-a6d0e9c0-a66e-4e25-af1b-380cea24fb1d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797600439/jumbo_media/harlur/godrej-park-retreat/1104/listing_image_kitchen-10717aa7-b365-4072-8fa0-2306ad700112.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 144,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. Last updated 17 days ago."
+      }
     },
     {
       "id": "jb-GM_global_techies_town_2_BHK_19_ae39b932-0422-4eb7-9321-7e365998cb57",
@@ -6570,7 +6618,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1764850056/jumbo_media/electronic%20city/gm-global-techies-town/1602/listing_image_kitchen-82d11f92-d332-4164-8bdd-f6ee51fce068.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1764850057/jumbo_media/electronic%20city/gm-global-techies-town/1602/listing_image_bedroom_1-e7a1859a-72a6-4944-8c60-89e092b7115a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1764850056/jumbo_media/electronic%20city/gm-global-techies-town/1602/listing_image_bedroom_1-92d75b98-f60c-4ea7-ab7a-a411bb6eefd6.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 125,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold or removed notice. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-Prestige_Finsbury_2_BHK_15_32b4f86b-d237-4d47-aaa5-a70863f59d01",
@@ -6608,7 +6662,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786098042/jumbo_media/bagalur/prestige-finsbury/1894/listing_image_bathroom_2-b888b0ba-e1d3-4646-83ae-ba32d5dd6d26.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786098043/jumbo_media/bagalur/prestige-finsbury/1894/listing_image_kitchen-012ba313-87f1-4c90-a091-089d7a0be01a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786098042/jumbo_media/bagalur/prestige-finsbury/1894/listing_floor_plan-8de1a85f-e81b-4e00-a02b-abc431dd1454.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-30T08:44:18.459936+00:00",
+        "status": "still listed",
+        "price_lakh": 110,
+        "note": "Page shows Ready to move and active Schedule Visit and Submit Offer buttons. Cached page, so confirm live."
+      }
     },
     {
       "id": "jb-Pavani_Mirabilia_2_BHK_10_2ef60c05-219f-45ba-a812-1c6c8a498246",
