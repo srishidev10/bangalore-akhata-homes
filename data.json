@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-30",
-  "last_check": "2026-12-30T22:52:20.281478+00:00",
+  "last_check": "2026-12-31T03:00:00.920875+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -7591,7 +7591,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786518729/jumbo_media/whitefield/cynosure-white-spaces/2330/listing_floor_plan-97593352-b7fd-47dc-9d70-fe4b749fe5b1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786518729/jumbo_media/whitefield/cynosure-white-spaces/2330/listing_image_bedroom_2-830529d9-928a-41a7-b979-058baceb79f6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786518729/jumbo_media/whitefield/cynosure-white-spaces/2330/listing_image_balcony_1_view-9ec9b878-7439-4922-a7a2-f6126197e528.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 86.9,
+        "note": "Active Schedule Visit and Submit Offer buttons, no sold notice. Status not stated explicitly."
+      }
     },
     {
       "id": "jb-ravoos-temple-bells_21901d45-feff-4eab-be36-fd71db1a4418",
@@ -7630,7 +7636,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797237802/jumbo_media/marathalli/ravoos-temple-bells/1501/listing_image_bedroom_1-f56ad69d-debe-4d65-9091-3cfe8f54954a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797237802/jumbo_media/marathalli/ravoos-temple-bells/1501/listing_image_bedroom_2-3ddd42e9-78f7-403f-a532-18a72cb56a26.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797237802/jumbo_media/marathalli/ravoos-temple-bells/1501/listing_image_bedroom_2-e23b3073-0352-4d75-86f1-0d42403be5ec.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 82.5,
+        "note": "Active buttons, no sold notice. Page last updated 17 days ago, so may be stale."
+      }
     },
     {
       "id": "jb-sowparnika-ananda_40b429a9-f6b3-4e7e-86c0-a983db930085",
@@ -7668,7 +7680,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783759033/jumbo_media/sarjapur/sowparnika-ananda/2329/listing_image_balcony_1-a4972e40-e1b9-46f8-85c9-59139b532434.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783759034/jumbo_media/sarjapur/sowparnika-ananda/2329/listing_image_balcony_2_view-71b44256-42c8-4c3f-b740-0b9256606417.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783759035/jumbo_media/sarjapur/sowparnika-ananda/2329/listing_image_kitchen-d5fb93c1-1b9e-4768-8100-6bb4bdd7a5a5.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 60.5,
+        "note": "Active buttons, no sold notice. Availability not stated explicitly."
+      }
     },
     {
       "id": "jb-ark-oak-tree_8a5bc4b6-37d2-4b4c-8ede-98c8c99b0a4a",
@@ -7706,7 +7724,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783680613/jumbo_media/whitefield/ark-oak-tree/2326/listing_image_bathroom_2-dd578bc7-d323-4a1a-9026-5a0ca61caa6b.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783680613/jumbo_media/whitefield/ark-oak-tree/2326/listing_image_kitchen-9719b16d-2836-48b2-8035-aca066053d26.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783680613/jumbo_media/whitefield/ark-oak-tree/2326/listing_image_balcony_1-025b9220-59fe-4e67-a817-34a14edabafa.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 137,
+        "note": "Active buttons, no sold notice. Availability not stated explicitly."
+      }
     },
     {
       "id": "jb-ark-oak-tree_01ebe03d-758e-4591-a295-d2e1432bcd39",
@@ -7741,7 +7765,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783688712/jumbo_media/whitefield/ark-oak-tree/2319/listing_image_bedroom_2-088b1485-4f47-4888-ae3b-08460d750d66.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783688712/jumbo_media/whitefield/ark-oak-tree/2319/listing_image_bathroom_1-75f5b4da-b492-4d5d-b06e-3b740b4a8b8d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783688712/jumbo_media/whitefield/ark-oak-tree/2319/listing_image_balcony_1-c9940b8d-12e4-44de-a9be-bdda5e51a25b.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Active buttons, no sold notice. Availability not stated explicitly."
+      }
     },
     {
       "id": "jb-GR_Shrushti_2_BHK_4_f285386c-f885-43e9-9448-6e934d01fc77",
@@ -7780,7 +7810,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789545151/jumbo_media/harlur/gr-shrushti/782/listing_image_bedroom_2-aaa65602-1c9f-40b6-a82d-8e4327550c75.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789545151/jumbo_media/harlur/gr-shrushti/782/listing_image_bathroom_2-29d9b3a8-f0bd-4634-9766-0aa0555526e6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789545153/jumbo_media/harlur/gr-shrushti/782/listing_image_balcony_1-499bb395-9f79-4378-8c64-33be0ec03a4d.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Active buttons, no sold notice, listed ready to move. Cached page, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-sm-zinnia_6ab91a81-f6bb-479c-8a34-e8cf59314ecb",
@@ -7819,7 +7855,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795240078/jumbo_media/varthur/sm-zinnia/2300/listing_image_bedroom_2-05b30763-98db-4b44-ae82-4029a62f6dbd.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795240078/jumbo_media/varthur/sm-zinnia/2300/listing_image_balcony_1-2d8bae30-5a4a-4829-b1fd-6de851d9240a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795240078/jumbo_media/varthur/sm-zinnia/2300/listing_image_bathroom_1-7ba59f67-cb28-4f4c-87aa-152ca3bfd541.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Active buttons, no sold notice. Live status cannot be confirmed from page content."
+      }
     },
     {
       "id": "jb-godrej-ananda_321567b4-4e22-4fe1-80d2-5a6cda3a23ab",
@@ -7855,7 +7897,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786267666/jumbo_media/bagalur/godrej-ananda/2342/listing_image_bedroom_1-fb81f8c3-ff12-4293-8e75-40ec9ddad398.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786267666/jumbo_media/bagalur/godrej-ananda/2342/listing_image_living_room-22ae044b-73f3-41a1-8262-82a12987a076.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786267668/jumbo_media/bagalur/godrej-ananda/2342/listing_floor_plan-475214aa-47d2-4efb-832f-f10b277f4195.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 99,
+        "note": "Active buttons, no sold notice. Availability not stated explicitly."
+      }
     },
     {
       "id": "jb-godrej-ananda_dd35ce41-df06-4a05-a715-b56f51f75201",
@@ -7890,7 +7938,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786268915/jumbo_media/bagalur/godrej-ananda/2348/listing_image_bedroom_2-dee773a1-c3e2-4d9e-b6f0-39814ff823f8.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786268915/jumbo_media/bagalur/godrej-ananda/2348/listing_image_living_room-a861f125-4099-4b92-b033-b1d28a6c174b.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786268915/jumbo_media/bagalur/godrej-ananda/2348/listing_image_living_room-3caecbb2-56eb-4faf-ab67-7282f92de032.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 94.6,
+        "note": "Active buttons, no sold notice. No timestamp, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-svamitva-emerald-square_f73f0872-1914-44bf-b0c9-36f689203e29",
@@ -7928,7 +7982,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784033159/jumbo_media/electronic_city/svamitva-emerald-square/1746/listing_image_kitchen-b8e10d26-be5a-409d-b85b-6bbcaf9088ad.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784033160/jumbo_media/electronic_city/svamitva-emerald-square/1746/listing_image_balcony_1-9feefd29-243c-4749-aefe-87b97dc5ce4f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784033160/jumbo_media/electronic_city/svamitva-emerald-square/1746/listing_image_balcony_5-1d729056-3a89-449f-b752-e778b51741fc.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T03:00:00.920875+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Active buttons, no sold notice. Cached page, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-godrej-ananda_b940e1d4-5ae9-4f41-9908-6f4bd5c1f14f",
