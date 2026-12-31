@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-30",
-  "last_check": "2026-12-31T10:35:10.509398+00:00",
+  "last_check": "2026-12-31T18:09:16.516011+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -8439,7 +8439,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784627209/jumbo_media/hsr/srinivasa-sai-purna-heights/2268/listing_image_balcony_2-ff17b839-44b8-40b6-93b3-0d2cc8de881e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784627209/jumbo_media/hsr/srinivasa-sai-purna-heights/2268/listing_image_kitchen-5f13c870-a315-4598-af89-2e6d9a4fb2f9.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784627209/jumbo_media/hsr/srinivasa-sai-purna-heights/2268/listing_image_balcony_3-bce82500-a7bc-4221-b4ce-970cf5e9ae9f.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 104,
+        "note": "Shows ₹1.04 Cr asking price with Schedule Visit and Submit Offer buttons. No sold or removed notice."
+      }
     },
     {
       "id": "jb-provident-ecopolitan_509f537a-8cd2-440e-bdca-61665c225c1b",
@@ -8473,7 +8479,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789566590/jumbo_media/bagalur/provident-ecopolitan/2356/listing_image_bedroom_1-719e6710-1213-4ff6-aa80-ad3849793b3d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789566590/jumbo_media/bagalur/provident-ecopolitan/2356/listing_floor_plan-ad2677c2-5ce1-48ad-9644-e951efee352e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789566590/jumbo_media/bagalur/provident-ecopolitan/2356/listing_image_living_room-2b111495-a261-43b5-a40e-2a1ca4a3788b.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 139,
+        "note": "Active listing at ₹1.39 Cr with Submit Offer option. Live availability not independently verified."
+      }
     },
     {
       "id": "jb-srivathsa-mayfair-anthem_0c516f80-c1c8-439e-9948-e72da02ef632",
@@ -8512,7 +8524,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784364277/jumbo_media/sarjapur/srivathsa-mayfair-anthem/2306/listing_image_bedroom_1-f5c19ec8-3081-4b1f-af41-0461ecaa96e5.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784364277/jumbo_media/sarjapur/srivathsa-mayfair-anthem/2306/listing_image_bedroom_2-993d4655-b039-48e6-9cb3-18b071f63f5f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784364277/jumbo_media/sarjapur/srivathsa-mayfair-anthem/2306/listing_image_bathroom_1-933f46e5-1385-4cb3-b79b-ab8b83b4c4b8.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 137,
+        "note": "Active listing at ₹1.37 Cr with visit and offer options. Live status not verified."
+      }
     },
     {
       "id": "jb-shriram-wytfield_6e91491f-4b42-4db3-bac6-fa7ac378cb89",
@@ -8539,7 +8557,13 @@
         77.75
       ],
       "image": "https://jumbohomes.in/og/home.jpg",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 91.3,
+        "note": "Active listing at ₹91.30 L with Visit and Submit Offer buttons. No sold or removed notice. Live status unverified."
+      }
     },
     {
       "id": "jb-devina-fragrance_8e525364-fd9d-4491-bd86-fb534fafd10a",
@@ -8575,7 +8599,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797238041/jumbo_media/bellandur/devina-fragrance/2311/listing_image_bedroom_3-6a85d3a2-9fd3-49e1-a0a7-7e976ecbb443.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797238040/jumbo_media/bellandur/devina-fragrance/2311/listing_image_kitchen-0f55affc-c061-4c33-a926-14ebad86fe12.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797238043/jumbo_media/bellandur/devina-fragrance/2311/listing_image_kitchen-c5a2eb0a-b9bd-42ed-8dd7-f7eb4acd6f12.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Active listing with Schedule Visit and Submit Offer options. Last updated 17 days ago, so verify availability."
+      }
     },
     {
       "id": "jb-godrej-royale-woods_5a39e1c4-7a1a-4646-83a6-f30cb46376e9",
@@ -8614,7 +8644,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784375726/jumbo_media/devanahalli/godrej-royale-woods/2350/listing_image_bathroom_2-9b00b977-4191-45dc-bbfa-8724251a24a4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784375726/jumbo_media/devanahalli/godrej-royale-woods/2350/listing_image_bedroom_3-7998cb6e-c88d-423e-bac7-03c2a19dfee1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784375727/jumbo_media/devanahalli/godrej-royale-woods/2350/listing_image_bathroom_2-bf11815e-63bf-4ac1-8966-6ca1d6cb1c6c.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Active ₹1.23 Cr asking price with Schedule Visit and Submit Offer buttons. No sold or removed notice. Snapshot only."
+      }
     },
     {
       "id": "jb-godrej-splendour_ef312489-21eb-4d56-b5c8-7f100b0edf45",
@@ -8641,7 +8677,13 @@
         77.766
       ],
       "image": "https://jumbohomes.in/og/home.jpg",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 125,
+        "note": "Active listing at ₹1.25 Cr with Schedule Visit and Submit Offer buttons. Reflects page content, not a live check."
+      }
     },
     {
       "id": "jb-sipani-royal-heritage_00dcf69b-6f58-4dde-aa0f-5e6192c1ff73",
@@ -8676,7 +8718,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791369613/jumbo_media/electronic_city/sipani-royal-heritage/2305/listing_image_bedroom_2-99a9b001-a03a-4e2b-9752-0fabafd25c67.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791369613/jumbo_media/electronic_city/sipani-royal-heritage/2305/listing_image_living_room-12dfaa69-a03c-4a97-ba9b-bf257baea333.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791369613/jumbo_media/electronic_city/sipani-royal-heritage/2305/listing_image_bedroom_1-066780e7-7251-4bda-806e-96fd2857be58.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 70.4,
+        "note": "Active 2 BHK at ₹70.40 L, marked ready to move, with visit and offer buttons. Verify live status."
+      }
     },
     {
       "id": "jb-bhavisha-avighna_720f3e8d-1671-4386-b4f7-41655fbe2939",
@@ -8715,7 +8763,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788870940/jumbo_media/sarjapur/bhavisha-avighna/2304/listing_image_bedroom_3-2789bffd-4fd8-4ad2-ba7e-0ae22bcd8475.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788870940/jumbo_media/sarjapur/bhavisha-avighna/2304/listing_image_bathroom_1-88138052-ee26-4038-9fe8-76eb09d577d6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788870940/jumbo_media/sarjapur/bhavisha-avighna/2304/listing_image_bedroom_3-80f0ac1a-fbf4-41dc-95f0-32bdf1637766.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 139,
+        "note": "Active 3 BHK listing in Sarjapur with Schedule Visit and Submit Offer buttons. Snapshot only."
+      }
     },
     {
       "id": "jb-saroj-iris_d6c7e8e1-d322-420b-9d95-d3b67b13b7ab",
@@ -8753,7 +8807,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795174162/jumbo_media/varthur/saroj-iris/2295/listing_image_kitchen-320d6d31-3d58-47cb-9c6c-7d9b315e3980.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795174162/jumbo_media/varthur/saroj-iris/2295/listing_image_bedroom_2-51b68763-41be-4ea9-90f5-fdece6006dba.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795174163/jumbo_media/varthur/saroj-iris/2295/listing_image_kitchen-15610ac8-5c81-4b1a-80d5-b339373fd806.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T18:09:16.516011+00:00",
+        "status": "still listed",
+        "price_lakh": 118,
+        "note": "Active 2 BHK, 1200 sqft at ₹1.18 Cr with visit and offer buttons. No sold or removed notice."
+      }
     },
     {
       "id": "jb-godrej-splendour-phase-2_a41308d8-b61e-4357-8cd5-5a00ee5f99ec",
