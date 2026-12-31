@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-30",
-  "last_check": "2026-12-31T03:00:00.920875+00:00",
+  "last_check": "2026-12-31T10:35:10.509398+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -8015,7 +8015,13 @@
         77.6687
       ],
       "image": "https://jumbohomes.in/og/home.jpg",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 102,
+        "note": "Active Schedule Visit and Submit Offer buttons, no sold notice. Cached page, so confirm with Jumbo."
+      }
     },
     {
       "id": "jb-godrej-ananda_34cbb96b-6543-4e7f-9a95-60553daddbc4",
@@ -8051,7 +8057,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786268507/jumbo_media/bagalur/godrej-ananda/2343/listing_image_bathroom_1-1453b9ad-672b-444d-94b1-5c02765a701c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786268508/jumbo_media/bagalur/godrej-ananda/2343/listing_image_bedroom_1-2e0dc70b-6dda-4309-88fe-f0b026f7f673.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786268509/jumbo_media/bagalur/godrej-ananda/2343/listing_floor_plan-9ee2ae7c-975f-435e-8eb7-aaab614c193c.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 91.3,
+        "note": "Active buttons, no sold notice. 2 BHK, 904 sqft, 22nd floor. Cached page, confirm before relying."
+      }
     },
     {
       "id": "jb-godrej-ananda_ca3a11e2-770c-446e-b7e8-3d2f2e71da6a",
@@ -8086,7 +8098,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783857443/jumbo_media/bagalur/godrej-ananda/2322/listing_image_living_room-6bf82829-adf7-48db-a4f1-d1e714285a56.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783857443/jumbo_media/bagalur/godrej-ananda/2322/listing_image_bedroom_1-257e731e-72e9-4af9-8761-06bb83e45d82.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1783857444/jumbo_media/bagalur/godrej-ananda/2322/listing_image_kitchen-898e988c-f4cd-45d1-8967-a68524f4d9f6.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 116,
+        "note": "Active buttons, no sold notice. Cached page, so confirm with seller or Jumbo."
+      }
     },
     {
       "id": "jb-rvana-soul-tree-by-modern-spaaces_e17626d4-3b6a-4a13-b56c-97d6b709e8f3",
@@ -8123,7 +8141,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789640526/jumbo_media/sarjapur/nirvana%2C-soul-tree-by-modern-spaaces/2312/listing_image_balcony_1-6280734a-3c6d-4d19-bc0e-d1aee9631839.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789640527/jumbo_media/sarjapur/nirvana%2C-soul-tree-by-modern-spaaces/2312/listing_image_kitchen-06213a0f-2b68-40ed-89b7-51899f4d3167.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789640526/jumbo_media/sarjapur/nirvana%2C-soul-tree-by-modern-spaaces/2312/listing_image_bedroom_3-8b28eaf9-71cf-43a6-ba36-5c26b50f288e.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 86.9,
+        "note": "No sold notice, marked ready to move. Cached page, so confirm before relying."
+      }
     },
     {
       "id": "jb-provident-botanico_d1a025df-1a08-47e3-88f7-60dcc16e02ec",
@@ -8156,7 +8180,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784265896/jumbo_media/whitefield/provident-botanico/2360/listing_image_living_room-1e66090b-60b9-4fda-9737-2d7ea1c48f88.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784265896/jumbo_media/whitefield/provident-botanico/2360/listing_image_bathroom_1-d880cf34-b3e6-43ff-aadb-e30856d64bf4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784265896/jumbo_media/whitefield/provident-botanico/2360/listing_image_kitchen-ec96dbf2-c59f-435f-9efa-7266e4e6769d.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 114,
+        "note": "Active buttons, no sold notice. Cached page, so confirm with Jumbo."
+      }
     },
     {
       "id": "jb-brigade-el-darado_99fa8b61-0efd-4cee-b9b4-0ebcea3fd0a8",
@@ -8191,7 +8221,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784188040/jumbo_media/bagalur/brigade-el-darado/2354/listing_image_bathroom_1-383529bd-32c2-4ce4-bee1-257fb59261b5.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784188040/jumbo_media/bagalur/brigade-el-darado/2354/listing_image_kitchen-96439223-a68a-4e05-b054-c697d5b5c9bb.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784188040/jumbo_media/bagalur/brigade-el-darado/2354/listing_image_bedroom_1-d025da3c-aabd-4cf7-a5ff-72f699d4db0f.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 118,
+        "note": "Active buttons, no sold notice. Page undated, so confirm current status with Jumbo."
+      }
     },
     {
       "id": "jb-ahad-medows_161e4c44-6fff-4f66-84b5-19e6ca669d18",
@@ -8229,7 +8265,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784358349/jumbo_media/sarjapur/ahad-medows-/2273/listing_image_kitchen-f7217050-bfd7-49ff-97c7-5a0e3125073c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784358350/jumbo_media/sarjapur/ahad-medows-/2273/listing_image_bedroom_2-e70fb349-d465-4094-ac5a-2bf6a199d84e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784358351/jumbo_media/sarjapur/ahad-medows-/2273/listing_image_balcony_1-2cfc19f5-7df4-46cc-a03c-80968296fe25.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 109,
+        "note": "Active buttons, ready to move, no sold notice. Cached page, confirm before relying."
+      }
     },
     {
       "id": "jb-vrr-nest_3c5c1da1-df37-4124-9f73-dd5d715859aa",
@@ -8265,7 +8307,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792318427/jumbo_media/electronic_city/vrr-nest/2275/listing_image_living_room-982f3782-d359-4173-b28c-b01fd4bcbc76.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792318427/jumbo_media/electronic_city/vrr-nest/2275/listing_image_living_room-01602c3b-32bf-42ce-b643-0cec5e6d55ba.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792318429/jumbo_media/electronic_city/vrr-nest/2275/listing_floor_plan-f0b2d848-b70a-4e35-95fd-381b7bbb116d.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 99,
+        "note": "Active buttons, ready to move, no sold notice. Cached page, confirm with Jumbo."
+      }
     },
     {
       "id": "jb-suncity-gloria-apartments_240dde3a-2aaf-4431-956f-f6373044eba9",
@@ -8304,7 +8352,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784352447/jumbo_media/sarjapur/suncity-gloria-apartments/2133/listing_image_bedroom_1-a5a451fa-04ca-4713-975e-21fac18124be.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784352448/jumbo_media/sarjapur/suncity-gloria-apartments/2133/listing_image_living_room-4ccd6f84-9b39-4adb-802e-a07ec6cfbf36.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784352447/jumbo_media/sarjapur/suncity-gloria-apartments/2133/listing_image_living_room-98af0aa3-ac88-41cf-81e8-9c495cc316bd.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 139,
+        "note": "Active buttons, ready to move, no sold notice. Cached page, confirm before relying."
+      }
     },
     {
       "id": "jb-bhavisha-bently-zuri_1b9c9ac1-6a7a-4c3b-9c0c-d193c334dec0",
@@ -8341,7 +8395,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786311250/jumbo_media/sarjapur/bhavisha-bently-zuri-/2251/listing_image_living_room-e6579e75-86a6-494a-8730-6f09ffef70a1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786311253/jumbo_media/sarjapur/bhavisha-bently-zuri-/2251/listing_image_kitchen-5c096aff-447d-4399-ab2a-619f42847839.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786311253/jumbo_media/sarjapur/bhavisha-bently-zuri-/2251/listing_floor_plan-f590e96e-fb1c-4e75-8e5b-8fb0c042b52b.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2026-12-31T10:35:10.509398+00:00",
+        "status": "still listed",
+        "price_lakh": 124,
+        "note": "Active buttons, no sold notice. Cached page, so confirm with seller or Jumbo."
+      }
     },
     {
       "id": "jb-srinivasa-sai-purna-heights_a42ec1a2-b8f3-48f7-9986-a52b1d82b66a",
