@@ -18,7 +18,7 @@ The check only records whether a listing is still up and its asking price. It do
 
 ## Refreshing NoBroker homes
 
-The workflow does this about once a day. To run it by hand: `python nobroker.py` re-reads NoBroker's public search pages, adds new A-khata matches and drops expired ones. It uses no Claude quota and stops if the site refuses a request. Commit `data.json` afterwards.
+The workflow does this about once a day. To run it by hand: `python nobroker.py` re-reads NoBroker's public search pages, adds new A-khata matches and drops expired ones. It uses no Claude quota and stops if the site refuses a request. Commit `data.json` afterwards. `neighbourhoods.json` lists about 650 more searches, for smaller neighbourhoods where a wide search on 1 January 2027 found homes the main areas miss. Homes across the Tamil Nadu border or pinned over 45 km from the centre are left out (`limits.py`). The whole search can take 45 minutes or more.
 
 ## Searching the other sites
 
@@ -53,7 +53,7 @@ The eight suggested places, their centres and distances are in `PICKS` in `index
 `account.js` adds Google sign-in through Firebase's free Spark plan. It is on: visitors see a sign-in screen first, and the home list loads only after they sign in. This is a front door, not a lock: this repository and its data files are public. Setting `firebase-config.js` to `null` removes the sign-in screen. It was set up like this:
 
 1. At https://console.firebase.google.com create a project (no payment card needed; skip Analytics).
-2. **Authentication** > Sign-in method: enable **Google**. Under Settings > Authorised domains add `srishidev10.github.io`.
+2. **Authentication** > Sign-in method: enable **Google**. Under Settings > Authorised domains add `srishidev10.github.io`. Under Settings > User account linking choose **Link accounts that use the same email**; the other option leaves the email off each sign-in, and the page and rules need it.
 3. **Firestore Database**: create one in production mode, then paste `firestore.rules` into its **Rules** tab and publish.
 4. In Firestore add a collection `settings`, document `family`, with an array field `emails` holding your family's Google addresses in lower case. Never commit those addresses here.
 5. **Project settings** > Your apps: register a web app and paste its config object into `firebase-config.js` in place of `null`.

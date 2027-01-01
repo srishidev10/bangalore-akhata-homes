@@ -9,6 +9,7 @@ Stops at once if the site refuses or rate-limits a request.
   python nobroker.py            run now
   python nobroker.py --if-due   run only if not yet tried today (India time)
 """
+import http.client
 import json
 import re
 import sys
@@ -23,6 +24,8 @@ import limits
 
 DATA = Path(__file__).with_name("data.json")
 BASE = "https://www.nobroker.in"
+# [kind, area] pairs for smaller neighbourhoods where a wide search found homes the AREAS pages do not list.
+NEIGHBOURHOODS = Path(__file__).with_name("neighbourhoods.json")
 AREAS = """arekere banashankari banaswadi bannerghatta_road basavanagudi begur bellandur bommanahalli
 brookefield btm_layout carmelaram cv_raman_nagar electronic_city electronic_city_phase_1 gottigere gunjur
 harlur hebbal hennur hongasandra hoodi horamavu hosa_road hsr_layout hulimavu jakkur jayanagar j_p_nagar
@@ -37,12 +40,12 @@ jp_nagar_7th_phase jp_nagar_8th_phase kumaraswamy_layout padmanabhanagar girinag
 mysore_road magadi_road basaveshwara_nagar nagarbhavi_2nd_stage yeshwanthpur mathikere jalahalli peenya dasarahalli
 bagalur devanahalli kogilu hegde_nagar kalkere tc_palya battarahalli medahalli seegehalli kumbalgodu
 wilson_garden shanti_nagar richmond_town ejipura tavarekere madiwala bilekahalli jp_nagar_1st_phase""".split()
-PAGES, DEEP_PAGES = 8, 12  # result pages read per search
+PAGES, DEEP_PAGES, NEAR_PAGES = 8, 12, 12  # result pages read per search
 DEEP = {"jayanagar", "j_p_nagar", "banashankari", "btm_layout", "bannerghatta_road", "basavanagudi", "kasavanahalli",
         "kaikondrahalli", "bellandur", "kadubeesanahalli", "harlur", "hsr_layout", "koramangala"}
 HOUSE_PAGES = {"rajarajeshwari_nagar": "rr_nagar", "uttarahalli": "uttarahalli_hobli", "cv_raman_nagar": "c_v_raman_nagar", "malleshwaram": "malleswaram"}
 # Listings whose society field looks like a person's name.
-NO_SOCIETY = {"8a9fcf8284c759750184c7687bd40843", "8aa9b04ba240003e01a2408bfd153117"}
+NO_SOCIETY = {"8a9fcf8284c759750184c7687bd40843", "8aa9b04ba240003e01a2408bfd153117", "8a9ff58285d7a5930185d7ef45c82ff9"}
 MAX_PHOTOS = 10
 KINDS = ("2bhk-flats", "3bhk-flats", "independent-house")
 SIZES = {"BHK2": 2, "BHK3": 3, "BHK4": 4, "BHK4PLUS": "4+"}
@@ -50,6 +53,7 @@ AGE = {-1: "Under construction", 0: "Under 1 year", 1: "1-3 years", 3: "3-5 year
 WATER = {"CORP_BORE": "Corporation and borewell", "CORPORATION": "Corporation", "BOREWELL": "Borewell only"}
 IST = timezone(timedelta(hours=5, minutes=30))
 blocked = False
+seen = set()  # listing ids met so far, so neighbourhood searches stop once they only repeat them
 
 
 def fetch(path):
@@ -57,13 +61,19 @@ def fetch(path):
     if blocked:
         return None
     request = urllib.request.Request(BASE + path, headers={"User-Agent": "Mozilla/5.0 (compatible; listing-preview/1.0)"})
-    try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            page = response.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as error:
-        if error.code in (401, 403, 429):
-            blocked = True
-        return None
+    for wait in (5, 0):  # one more try after a dropped connection
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                page = response.read().decode("utf-8", "replace")
+            break
+        except urllib.error.HTTPError as error:
+            if error.code in (401, 403, 429):
+                blocked = True
+            return None
+        except (OSError, http.client.HTTPException):
+            if not wait:
+                return None
+            time.sleep(wait)
     time.sleep(0.4)
     match = re.search(r"nb\.appState\s*=\s*", page)
     if not match:
@@ -74,19 +84,21 @@ def fetch(path):
 
 def crawl(job):
     """First result page and the ones after it, until they repeat or run out."""
-    kind, area = job
-    if kind == "independent-house":
+    kind, area, near = job
+    if kind == "independent-house" and not near:
         area = HOUSE_PAGES.get(area, area)
-    path = f"/{kind}-for-sale-in-{area.replace('_', '-')}-bangalore"
+    path = f"/{kind}-for-sale-in-{area}_bangalore" if near else f"/{kind}-for-sale-in-{area.replace('_', '-')}-bangalore"
     found, pages = {}, 0
-    for page in range(1, (DEEP_PAGES if area in DEEP else PAGES) + 1):
+    for page in range(1, (NEAR_PAGES if near else DEEP_PAGES if area in DEEP else PAGES) + 1):
         listings = fetch(path + (f"-page-{page}" if page > 1 else ""))
         if listings is None:
             break
         pages += 1
         new = {e["id"]: e for e in listings if e["id"] not in found}
         found.update(new)
-        if len(new) < 5:
+        fresh = new.keys() - seen if near else new
+        seen.update(new)
+        if len(fresh) < 5:
             break
     return path, pages, found
 
@@ -113,7 +125,9 @@ def convert(e):
     if not e.get("active") or not bhk or not e.get("latitude"):
         return None
     geo = [round(float(e["latitude"]), 3), round(float(e["longitude"]), 3)]
-    area = e.get("nbLocality") or e.get("locality") or ""
+    area = next((a for a in (e.get("nbLocality"), e.get("locality")) if a and a != "NOT_FOUND"), "Area not named")
+    if limits.outside(geo, area):
+        return None
     if not limits.LOW <= price <= limits.highest(house, geo, area):
         return None
     if not house and (e.get("propType") != "AP" or bhk not in (2, 3)):
@@ -147,7 +161,7 @@ def convert(e):
     society = re.sub(r"\s+", " ", str(e.get("society") or "")).strip()
     # Owners type this field themselves and sometimes put their own name in it.
     owner = set(re.findall(r"[a-z]{4,}", str(e.get("ownerName") or "").lower()))
-    if (e["id"] in NO_SOCIETY or re.search(r"\d{7,}|^(?:independent|individual|own|private)?\s*(?:house|villa|building|home)$|confidential|stand ?alone|^n/?a$|^(?:app?art?a?ments?|apatment|flat|ap|\d ?bhk|\W*)$", society, re.I)
+    if (e["id"] in NO_SOCIETY or re.search(r"\d{7,}|^(?:independent|individual|own|private)?\s*(?:house|villa|building|home)$|confidential|stand ?alone|^n/?a$|^.{1,2}$|^(?:app?art?a?ments?|aparatment|apatment|flat|ap|\d ?bhk|\W*)$", society, re.I)
             or owner & set(re.findall(r"[a-z]{4,}", society.lower()))):
         society = ""
     return {
@@ -192,13 +206,14 @@ def main():
     # Saved before searching, so a refusal is not retried until tomorrow.
     data["nobroker_attempt"] = now.isoformat()
     save(data)
-    jobs = [(kind, area) for area in AREAS for kind in KINDS]
-    homes, seen, pages, missing = {}, set(), 0, []
+    jobs = [(kind, area, False) for area in AREAS for kind in KINDS]
+    main_jobs = len(jobs)
+    jobs += [(kind, area, True) for kind, area in json.loads(NEIGHBOURHOODS.read_text(encoding="utf-8"))]
+    homes, pages, missing = {}, 0, []
     with ThreadPoolExecutor(3) as pool:
         for path, count, found in pool.map(crawl, jobs):
             pages += count
-            seen |= found.keys()
-            if not count:
+            if not count and path.endswith("-bangalore"):
                 missing.append(path)
             homes.update((h["id"], h) for h in map(convert, found.values()) if h)
     # The same house is sometimes posted more than once; keep the newest post.
@@ -209,7 +224,7 @@ def main():
     homes = {h["id"]: h for h in newest.values()}
     print(f"{pages} pages for {len(jobs)} searches, {len(seen)} listings, {len(homes)} A-khata matches, blocked: {blocked}")
     print("No results page:", ", ".join(missing) or "none")
-    if blocked or len(missing) > len(jobs) / 2:
+    if blocked or len(missing) > main_jobs / 2:
         print("::warning::Incomplete NoBroker search; kept the existing homes.")
         return
     before = {h["id"]: h for h in data["homes"]}

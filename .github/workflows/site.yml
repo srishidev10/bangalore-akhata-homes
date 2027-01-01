@@ -39,7 +39,7 @@ jobs:
             claude --help | grep -q -- "$f" || { echo "missing $f"; exit 1; }
           done
       - run: python nobroker.py --if-due
-        timeout-minutes: 40
+        timeout-minutes: 75
         continue-on-error: true
       - run: python sites.py --if-due
         timeout-minutes: 8
