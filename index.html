@@ -45,11 +45,18 @@ article{position:relative}
 .fav{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--bad);font-size:22px;line-height:1;cursor:pointer}
 .noimg h2{padding-right:52px}
 .note{width:min(520px,92vw);box-sizing:border-box;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px}.note::backdrop{background:#0008}.note label{display:block;margin:10px 0}.note input,.note textarea{display:block;width:100%;box-sizing:border-box;font:inherit}.note h2{font-size:1.1rem;margin:0}
+#gate{max-width:420px;margin:18vh auto 0;padding:24px;text-align:center}#gatebtn{padding:12px 20px;font-size:1.05rem}
 .near{font-weight:600;margin:0}
 </style>
 </head>
 <body>
-<main>
+<section id="gate">
+<h1>Bangalore A-khata homes</h1>
+<p id="gatemsg" role="status">Checking sign-in…</p>
+<button id="gatebtn" type="button" hidden>Sign in with Google</button>
+<p class="mut">Your favourites and filters are saved to your account. Your email address is used only for sign-in.</p>
+</section>
+<main hidden>
 <h1>Bangalore A-khata homes, ₹45 lakh to ₹1.5 crore</h1>
 <p class="mut">Individual houses in or near Jayanagar and JP Nagar are shown up to ₹1.7 crore. Use the Cost filter to stay within your budget.</p>
 <p class="mut" id="meta">Loading…</p>
@@ -181,7 +188,7 @@ function unlike(h,liked){
   return Math.min(...liked.map(f=>Math.abs(cost(h)-cost(f))/10+(h.bhk!=f.bhk)*1.5+(isHouse(h)!==isHouse(f))*3+(h.sqft&&f.sqft?Math.abs(h.sqft-f.sqft)/300:2)
     +(h.geo&&f.geo?Math.hypot((h.geo[0]-f.geo[0])*111.2,(h.geo[1]-f.geo[1])*108.4)/3:4)));
 }
-function showFavs(){const n=data.homes.filter(h=>fav.has(h.id)).length;$('#favn').textContent=n;$('#favclear').hidden=!fav.size}
+function showFavs(){if(!data)return;const n=data.homes.filter(h=>fav.has(h.id)).length;$('#favn').textContent=n;$('#favclear').hidden=!fav.size}
 // Corporation supply in Bangalore is Kaveri water.
 const kaveri=h=>{const w=h.water||'';
   if(/cauvery|kaveri/i.test(w))return['Yes','ok'];
@@ -239,6 +246,7 @@ const BATCH=60;
 new IntersectionObserver(e=>{if(e[0].isIntersecting&&!$('#more').hidden)$('#more').click()},{rootMargin:'800px'}).observe($('#more'));
 const isHouse=h=>/house/i.test(h.type||'');
 function draw(){
+  if(!data)return;
   const bhk=$('#bhk').value, type=$('#type').value, place=$('#place').value, [least,most]=$('#cost').value.split('-').map(Number), [low,high]=$('#size').value.split('-'), sort=$('#sort').value;
   const price=cost;
   showFavs();
@@ -330,14 +338,19 @@ function drawAuctions(){
 <script src="check.js"></script>
 <script type="module" src="account.js"></script>
 <script>
+// Called by account.js once someone is signed in.
+let asked=false;
+function load(){
+if(asked)return;asked=true;
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;
   loadHome();
   try{const f=JSON.parse(localStorage.getItem('filters'));if(f)setFilters(f)}catch{}
   $('#meta').textContent=(d.nobroker_search?`Last search for new homes: NoBroker ${d.nobroker_search}, other sites ${d.sites?.last||'not yet'}. `:`Compiled ${d.compiled}. `)+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
   draw();drawAuctions();loaded();
-}).catch(()=>$('#meta').textContent='Could not load the data.');
+}).catch(()=>{asked=false;$('#meta').textContent='Could not load the data. Refresh the page to try again.'});
 fetch('auctions.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{auctions=d;if(data)drawAuctions()}).catch(()=>{});
+}
 $('#favclear').onclick=()=>{if(confirm('Remove all favourites?')){saveFavs(new Set());draw()}};
 addEventListener('storage',e=>{if(e.key==='favs'&&data){fav=favs.read();draw()}});
 addEventListener('hashchange',()=>{if(data){loadHome();draw();drawAuctions()}});

@@ -1,37 +1,46 @@
-// Optional Google sign-in. Keeps favourites and filters in the person's own account, and
+// Google sign-in. The page is shown only after signing in; the files behind it on GitHub Pages are
+// still public, so this is a front door and not a lock. Keeps favourites and filters in the person's own account, and
 // owner contacts and notes in a list only the family can open. See firestore.rules.
 import config from './firebase-config.js';
 const SDK='https://www.gstatic.com/firebasejs/12.0.0/';
 const box=$('#account');
+function gate(text,button){
+  $('#gate').hidden=!text;$('main').hidden=!!text;
+  if(text){$('#gatemsg').textContent=text;$('#gatebtn').hidden=!button}
+}
 
 async function start(){
   const [{initializeApp},A,F]=await Promise.all(['app','auth','firestore'].map(n=>import(`${SDK}firebase-${n}.js`)));
-  await ready;
   const app=initializeApp(config),auth=A.getAuth(app),db=F.getFirestore(app);
   // The privacy rules check the email address, and Google sends it only when asked.
   const google=new A.GoogleAuthProvider();google.addScope('email');google.setCustomParameters({prompt:'select_account'});
-  let user=null,stops=[];
-  const fail=what=>e=>{console.warn(what,e);$('#accountmsg').textContent=`${what}. Check your connection and try again.`};
+  let user=null,stops=[],noEmail=false;
+  const fail=what=>e=>{console.warn(what,e);const t=`${what}. Check your connection and try again.`;user?$('#accountmsg').textContent=t:gate(t,true)};
+  const signIn=()=>A.signInWithPopup(auth,google).catch(e=>{
+    if(/popup-blocked/.test(e.code))gate('Your browser blocked the Google window. Allow pop-ups for this page, then try again.',true);
+    else if(!/popup-closed|cancelled-popup/.test(e.code))fail('Could not sign in')(e)});
+  $('#gatebtn').onclick=signIn;
   const mine=()=>F.doc(db,'users',user.uid);
   const synced={get(){try{return localStorage.getItem('synced')}catch{return null}},set(v){try{v?localStorage.setItem('synced',v):localStorage.removeItem('synced')}catch{}}};
 
   function paint(){
     const msg=el('span',null,'mut');msg.id='accountmsg';
-    const b=el('button',user?'Sign out':'Sign in with Google');b.type='button';
-    b.onclick=()=>user?A.signOut(auth).catch(fail('Could not sign out'))
-      :A.signInWithPopup(auth,google).catch(e=>{if(!/popup-closed|cancelled-popup/.test(e.code))fail('Could not sign in')(e)});
-    box.replaceChildren(user?`Signed in as ${user.email}. Favourites and filters are saved to your account. `:'Sign in to keep your favourites and filters on all your devices. ',b,' ',msg);
+    const b=el('button','Sign out');b.type='button';
+    b.onclick=()=>A.signOut(auth).catch(fail('Could not sign out'));
+    box.replaceChildren(`Signed in as ${user.email}. Favourites and filters are saved to your account. `,b,' ',msg);
   }
 
   A.onAuthStateChanged(auth,async u=>{
     stops.forEach(f=>f());stops=[];
     const before=synced.get();user=u;window.notes=null;
+    if(u&&!u.email){noEmail=true;A.signOut(auth);return}
     if(!u){
       // The account keeps its own copy, so a shared phone is left clean.
       if(before){synced.set(null);saveFavs(new Set(),true);resetFilters(true)}
-      paint();draw();return;
+      gate(noEmail?'Google did not share your email address. Please sign in again.':'Sign in with your Google account to see the homes.',true);noEmail=false;return;
     }
-    paint();
+    paint();gate();load();await ready;
+    if(user!==u)return;
     try{
       // First sign-in on this device: add the favourites already saved here. Never add another person's.
       if(before!==u.uid){
@@ -77,4 +86,5 @@ async function start(){
     d.onclose=()=>d.remove();d.append(f);document.body.append(d);d.showModal();
   };
 }
-if(config)start().catch(e=>{console.warn(e);box.textContent='Sign-in is not available right now. Favourites still work on this device.'});
+if(config)start().catch(e=>{console.warn(e);gate('Could not reach Google sign-in. Check your connection and refresh the page.')});
+else{gate();load()}

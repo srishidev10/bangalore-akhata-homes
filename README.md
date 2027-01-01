@@ -48,9 +48,9 @@ Up to 10 photo links per home are stored, and cards show them one at a time with
 
 The eight suggested places, their centres and distances are in `PICKS` in `index.html`. They set the Place filter and the star tag on each card.
 
-## Sign-in (optional, free)
+## Sign-in (free)
 
-`account.js` adds Google sign-in through Firebase's free Spark plan. It stays hidden while `firebase-config.js` is `null`. To turn it on:
+`account.js` adds Google sign-in through Firebase's free Spark plan. It is on: visitors see a sign-in screen first, and the home list loads only after they sign in. This is a front door, not a lock: this repository and its data files are public. Setting `firebase-config.js` to `null` removes the sign-in screen. It was set up like this:
 
 1. At https://console.firebase.google.com create a project (no payment card needed; skip Analytics).
 2. **Authentication** > Sign-in method: enable **Google**. Under Settings > Authorised domains add `srishidev10.github.io`.
