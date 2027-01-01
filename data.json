@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-31",
-  "last_check": "2027-01-01T12:40:11.441584+00:00",
+  "last_check": "2027-01-01T15:13:10.941045+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -12636,7 +12636,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794915716/jumbo_media/yelahanka/ds-max-synergy/3376/listing_image_bedroom_1-6d34b6e6-613f-48e7-8ec7-7bd4e94c6d1e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794915716/jumbo_media/yelahanka/ds-max-synergy/3376/listing_image_balcony_1-2384bfd5-4a16-4868-866c-dabf3332afee.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794915719/jumbo_media/yelahanka/ds-max-synergy/3376/listing_image_kitchen-0c9bba97-fba2-4790-81c9-aea76564a34f.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 112,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons, no sold notice. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-bren-palms_cb679852-0ddb-465a-b56c-65dd1aeb93e7",
@@ -12671,7 +12677,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789211019/jumbo_media/hsr/bren-palms/2865/listing_image_bedroom_1-2188c738-aa5c-4c28-890c-d731960fe1a7.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789211019/jumbo_media/hsr/bren-palms/2865/listing_image_living_room-8e0b224e-8a2b-4eea-8386-5422ac5ec4e6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789211019/jumbo_media/hsr/bren-palms/2865/listing_image_bedroom_2-84c255bf-a328-4959-b30e-2487ce559067.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 132,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons, no sold notice. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-shriram-solitare_b051e4ce-4196-40fa-9888-9d17c36fae8d",
@@ -12708,7 +12720,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789210319/jumbo_media/yelahanka/shriram-solitare/3204/listing_image_balcony_1-dada81a0-3c8e-4a48-98c1-a25a46c930dd.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789210320/jumbo_media/yelahanka/shriram-solitare/3204/listing_image_kitchen-48a0a458-c2ef-4df2-89b6-dc8bf0b1e439.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789210320/jumbo_media/yelahanka/shriram-solitare/3204/listing_image_kitchen-030abc42-5e00-4ebc-be14-fc9e5d97f508.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 121,
+        "note": "Marked ready to move with active visit and offer buttons, no sold notice. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-oceanus-viola_fe611d0d-ace1-445c-a7d6-817c0c3dff45",
@@ -12747,7 +12765,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790232293/jumbo_media/sarjapur/-oceanus-viola/3661/listing_image_kitchen-82b41eb4-c1d1-4183-a104-31d2e4e4a37f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790232293/jumbo_media/sarjapur/-oceanus-viola/3661/listing_image_bathroom_1-8da105fa-159b-4287-86af-095b42bd878b.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790232293/jumbo_media/sarjapur/-oceanus-viola/3661/listing_image_bathroom_2-bddc2f1d-751c-4371-8980-0fa25e411fb5.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 63.8,
+        "note": "Marked ready to move with active visit and offer buttons, no sold notice. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-svamitva-emerald-square_d506840c-0765-4852-a2ec-a4f0158744f2",
@@ -12785,7 +12809,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790159195/jumbo_media/electronic_city/svamitva-emerald-square/3644/listing_image_bedroom_2-acc27d0a-4574-4515-9ec3-3c126f54e376.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790159195/jumbo_media/electronic_city/svamitva-emerald-square/3644/listing_image_living_room-1e7bee17-7cdc-4f76-9c15-a758402245ae.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790159195/jumbo_media/electronic_city/svamitva-emerald-square/3644/listing_image_living_room-c3eaaa4e-ae79-4c4d-aed3-fb7b64543e6d.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 97.9,
+        "note": "Marked ready to move, no sold or removed notice. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-sri-tirumala-sarovar-apartment_de56f01b-4735-45c5-9fb6-3a18a8f43cee",
@@ -12819,7 +12849,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790767318/jumbo_media/electronic_city/sri-tirumala-sarovar-apartment/3710/listing_image_living_room-c156965b-c8ed-413d-860f-5783be7e6b28.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790767318/jumbo_media/electronic_city/sri-tirumala-sarovar-apartment/3710/listing_image_kitchen-cec40710-31cf-4ebb-9064-a569f416d3f8.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790767323/jumbo_media/electronic_city/sri-tirumala-sarovar-apartment/3710/listing_image_bedroom_1-2b4bc45a-0b52-4b2e-b2c0-6f1b681e52ee.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Marked ready to move with active visit and offer buttons, no sold notice. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-saritha-serene_ce075759-95b6-4291-861b-9f8c51b5db86",
@@ -12856,7 +12892,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792667136/jumbo_media/gunjur/saritha-serene/3699/listing_image_bedroom_2-b9eac332-279e-42fd-ad18-8b29dc1ee4f1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792667138/jumbo_media/gunjur/saritha-serene/3699/listing_image_kitchen-c471a153-db0e-47d2-b946-68b7cbb14980.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792667138/jumbo_media/gunjur/saritha-serene/3699/listing_image_balcony_2-b677c00c-6684-42ee-b80f-461c57dfc6c9.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 140,
+        "note": "Active visit and offer buttons, no sold notice, but availability not explicitly confirmed. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-dsr-brown-creeper-apartment_e0223144-c796-4813-9b3b-3ddcf5358eb8",
@@ -12895,7 +12937,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791110860/jumbo_media/varthur/dsr-brown-creeper-apartment/3694/listing_image_bedroom_1-fb04b91c-a6d9-49de-a851-5f68286fe0c4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791110860/jumbo_media/varthur/dsr-brown-creeper-apartment/3694/listing_image_bedroom_2-d96858a8-f6e2-41c2-8ac6-8198b3b198f9.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791110861/jumbo_media/varthur/dsr-brown-creeper-apartment/3694/listing_image_bedroom_1-af75d7fe-c1d3-4f74-b12b-766999bda215.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Marked ready to move with active visit and offer buttons, no sold notice. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-grc-subhiksha_bc1cb9ad-0ca5-4610-abd7-650a7a39a165",
@@ -12934,7 +12982,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790853369/jumbo_media/harlur/grc-subhiksha/3734/listing_image_balcony_1-9e299c6b-eac2-47cc-a1aa-52436a5a7cd2.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790853368/jumbo_media/harlur/grc-subhiksha/3734/listing_image_bedroom_3-f5142fe0-9794-4ca9-993d-74839949d002.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790853369/jumbo_media/harlur/grc-subhiksha/3734/listing_image_bathroom_1-aa6306b8-1651-45d0-bf9e-581aff4281ae.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 139,
+        "note": "Active visit and offer buttons, no sold notice, but availability not explicitly confirmed. Based on a page snapshot."
+      }
     },
     {
       "id": "jb-teja-residency_81d6053f-93e6-4485-b361-29c615f4d682",
@@ -12970,7 +13024,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791375250/jumbo_media/hsr/teja-residency/3836/listing_image_bedroom_2-314242eb-15b0-45eb-9b94-2bbdbad6cdd6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791375250/jumbo_media/hsr/teja-residency/3836/listing_image_balcony_1-b571662c-31e3-4b9a-823e-f9c99f794344.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1791375253/jumbo_media/hsr/teja-residency/3836/listing_floor_plan-3a5fb1b8-45db-46dd-b1c6-2c9d7e194fce.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T15:13:10.941045+00:00",
+        "status": "still listed",
+        "price_lakh": 109,
+        "note": "Page shows Rs 1.09 Cr and an active listing. Fetch summary gave an inconsistent 10,900 lakhs; 109 used."
+      }
     },
     {
       "id": "jb-sipani-jardin_90d98931-79c9-4316-8868-c2ca74be9d6f",
