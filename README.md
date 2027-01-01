@@ -46,7 +46,7 @@ Up to 10 photo links per home are stored, and cards show them one at a time with
 
 ## Suggested places
 
-The eight suggested places, their centres and distances are in `PICKS` in `index.html`. They set the Place filter and the star tag on each card.
+The eight suggested places, their centres and distances are in `PICKS` in `index.html`. They set the Place filter and the star tag on each card. Places marked `more`, such as Whitefield, are in the filter only.
 
 ## Sign-in (free)
 

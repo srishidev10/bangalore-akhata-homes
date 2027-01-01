@@ -181,8 +181,8 @@ const FILTERS=['oc','old','kav','type','bhk','cost','size','place','sort'];
 const placeBoxes=()=>[...document.querySelectorAll('#place input[value]:not(#placeall)')];
 const getPlaces=()=>placeBoxes().filter(b=>b.checked).map(b=>b.value);
 function setPlaces(v){const on=String(v||'').split(',').flatMap(k=>GROUPS[k]||k);placeBoxes().forEach(b=>b.checked=on.includes(b.value))}
-function showPlaces(){const on=getPlaces(),n=placeBoxes().length,all=$('#placeall');all.checked=on.length===n;all.indeterminate=on.length>0&&on.length<n;
-  $('#placetext').textContent=!on.length?'Any':on.length===n?`★ All ${n} areas`:on.length>2?`${on.length} places`:on.map(k=>PICKS[k].label).join(', ')}
+function showPlaces(){const on=getPlaces(),n=GROUPS.rishi.length,mine=on.filter(k=>!PICKS[k].more).length,all=$('#placeall');all.checked=mine===n;all.indeterminate=mine>0&&mine<n;
+  $('#placetext').textContent=!on.length?'Any':mine===n?`★ All ${n} areas${on.filter(k=>PICKS[k].more).map(k=>' + '+PICKS[k].label).join('')}`:on.length>2?`${on.length} places`:on.map(k=>PICKS[k].label).join(', ')}
 const getFilters=()=>Object.fromEntries(FILTERS.map(k=>{if(k==='place')return[k,getPlaces().join()];const e=$('#'+k);return[k,e.type==='checkbox'?e.checked:e.value]}));
 function keepFilters(f){try{f?localStorage.setItem('filters',JSON.stringify(f)):localStorage.removeItem('filters')}catch{}}
 function setFilters(f){
@@ -225,17 +225,19 @@ const PICKS={
   koramangala:{label:'Koramangala',at:[12.936,77.624],km:2,name:/koramangala/i},
   p:{label:'JP Nagar',at:[12.907,77.585],km:3,name:/\bj\W*p\W*nagar\b/i},
   j:{label:'Jayanagar',at:[12.93,77.583],km:3,name:/\bjaya ?nagar\b/i},
+  // `more` places are in the Place filter only: no star, and not part of "All of Rishi's areas".
+  whitefield:{label:'Whitefield',at:[12.97,77.75],km:3,name:/whitefield/i,more:true},
 };
 const away=(h,p)=>h.geo?Math.hypot((h.geo[0]-p.at[0])*111.2,(h.geo[1]-p.at[1])*108.4):Infinity;
 const inPick=(h,k)=>away(h,PICKS[k])<=PICKS[k].km||PICKS[k].name.test(h.area);
-const GROUPS={rishi:Object.keys(PICKS),jj:['j','p']};
+const GROUPS={rishi:Object.keys(PICKS).filter(k=>!PICKS[k].more),jj:['j','p']};
 // The suggested place a home belongs to: its own name first, then the closest centre.
 function pickOf(h){
-  const keys=Object.keys(PICKS).filter(k=>inPick(h,k));
+  const keys=GROUPS.rishi.filter(k=>inPick(h,k));
   return PICKS[keys.find(k=>PICKS[k].name.test(h.area))||keys.sort((a,b)=>away(h,PICKS[a])-away(h,PICKS[b]))[0]];
 }
 for(const [k,p] of Object.entries(PICKS)){const l=el('label'),b=el('input');b.type='checkbox';b.value=k;l.append(b,' '+p.label);$('#place div').append(l)}
-$('#placeall').addEventListener('change',e=>placeBoxes().forEach(b=>b.checked=e.target.checked));
+$('#placeall').addEventListener('change',e=>placeBoxes().filter(b=>!PICKS[b.value].more).forEach(b=>b.checked=e.target.checked));
 document.addEventListener('click',e=>{if(!e.target.closest('#place'))$('#place').open=false});
 $('#place').addEventListener('keydown',e=>{if(e.key==='Escape'){$('#place').open=false;$('#place summary').focus()}});
 const cost=h=>h.latest?.price_lakh||h.price_lakh;
