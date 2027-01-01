@@ -23,6 +23,47 @@ async function start(){
   const mine=()=>F.doc(db,'users',user.uid);
   const synced={get(){try{return localStorage.getItem('synced')}catch{return null}},set(v){try{v?localStorage.setItem('synced',v):localStorage.removeItem('synced')}catch{}}};
 
+  // Family list: settings/family holds the emails, picks/{uid} a copy of each member's favourites.
+  let family=null,picks=new Map(),mineLoaded=false,others='',sent=null;
+  const nick=e=>String(e).split('@')[0];
+  function showPicks(){
+    const seen=new Map();
+    if(family)for(const [id,p] of picks)if(id!==user.uid&&family.includes(p.by))for(const h of p.favs||[])seen.set(h,[...(seen.get(h)||[]),nick(p.by)]);
+    famFavs=family?seen:null;
+    // Redraw only when someone else's favourites change, so liking a home never moves the page.
+    const now=family?JSON.stringify([...seen]):'';
+    if(now!==others){others=now;draw()}else showFavs();
+  }
+  function share(){
+    if(!family||!mineLoaded)return;
+    const was=new Set(picks.get(user.uid)?.favs);
+    if(picks.has(user.uid)&&was.size===fav.size&&[...fav].every(i=>was.has(i)))return;
+    const key=[...fav].sort().join();if(key===sent)return;sent=key;
+    F.setDoc(F.doc(db,'picks',user.uid),{by:user.email,favs:[...fav]}).catch(e=>{sent=null;fail('Could not share your favourites')(e)});
+  }
+  function showFamily(){
+    const box=$('#family');box.hidden=!family;
+    if(!family)return box.replaceChildren();
+    const open=box.open,owner=family[0]===user.email,ref=F.doc(db,'settings','family');
+    const msg=el('p',null,'mut');msg.setAttribute('role','status');
+    const change=async(v,done)=>{msg.textContent='Saving…';try{await F.setDoc(ref,{emails:v},{merge:true});$('#fammsg').textContent=done}catch(e){console.warn(e);$('#fammsg').textContent='Could not save. Check your connection and try again.'}};
+    msg.id='fammsg';
+    const list=el('ul');
+    family.forEach((e,i)=>{const li=el('li',e+(e===user.email?' (you)':'')+' ');
+      if(owner&&i){const b=el('button','Remove');b.type='button';b.setAttribute('aria-label','Remove '+e);
+        b.onclick=()=>{if(confirm(`Remove ${e}? They will no longer see family notes and favourites.`))change(F.arrayRemove(e),`${e} removed.`)};li.append(b)}
+      list.append(li)});
+    const f=el('form'),l=el('label','Add a family Google email '),inp=el('input'),b=el('button','Add');
+    inp.type='email';inp.required=true;inp.maxLength=100;inp.placeholder='name@gmail.com';inp.autocomplete='off';l.append(inp);f.append(l,b);
+    f.onsubmit=ev=>{ev.preventDefault();const e=inp.value.trim().toLowerCase();
+      if(family.includes(e))msg.textContent=`${e} is already on the list.`;
+      else if(!/^[a-z0-9._%+-]+@[a-z0-9.-]+$/.test(e))msg.textContent='That email address does not look right.';
+      else if(family.length>=20)msg.textContent='The list is full (20 people).';
+      else change(F.arrayUnion(e),`${e} added. Ask them to sign in with that address.`)};
+    box.replaceChildren(el('summary',`Family (${family.length})`),el('p',"People on this list see each other's favourites and family notes, and can add others."+(owner?'':' Only the owner can remove someone.'),'mut'),list,f,msg);
+    box.open=open;
+  }
+
   function paint(){
     const msg=el('span',null,'mut');msg.id='accountmsg';
     const b=el('button','Sign out');b.type='button';
@@ -33,6 +74,7 @@ async function start(){
   A.onAuthStateChanged(auth,async u=>{
     stops.forEach(f=>f());stops=[];
     const before=synced.get();user=u;window.notes=null;
+    family=null;picks=new Map();mineLoaded=false;others='';sent=null;famFavs=null;showFamily();draw();  // clears the last person's family details
     if(u&&!u.email){noEmail=true;A.signOut(auth);return}
     if(!u){
       // The account keeps its own copy, so a shared phone is left clean.
@@ -56,9 +98,14 @@ async function start(){
       const now=new Set(d.favs||[]);
       if(now.size!==fav.size||[...now].some(i=>!fav.has(i))){saveFavs(now,true);draw()}
       if(first&&d.filters){setFilters(d.filters);draw()}
-      first=false;
+      first=false;mineLoaded=true;share();
     },fail('Could not load your favourites')));
-    // People outside the family list are refused here, and simply see no notes.
+    // People outside the family list are refused below, and simply see no family list, favourites or notes.
+    stops.push(F.onSnapshot(F.doc(db,'settings','family'),s=>{
+      const was=String(family);family=s.data()?.emails||null;
+      if(String(family)!==was)showFamily();showPicks();share();
+    },()=>{family=null;showFamily();showPicks()}));
+    stops.push(F.onSnapshot(F.collection(db,'picks'),s=>{picks=new Map(s.docs.map(d=>[d.id,d.data()]));showPicks();if(family)share()},()=>{picks=new Map();showPicks()}));
     stops.push(F.onSnapshot(F.collection(db,'notes'),s=>{window.notes=new Map(s.docs.map(d=>[d.id,d.data()]));draw()},()=>{window.notes=null}));
   });
 

@@ -46,6 +46,7 @@ article{position:relative}
 .noimg h2{padding-right:52px}
 .note{width:min(520px,92vw);box-sizing:border-box;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px}.note::backdrop{background:#0008}.note label{display:block;margin:10px 0}.note input,.note textarea{display:block;width:100%;box-sizing:border-box;font:inherit}.note h2{font-size:1.1rem;margin:0}
 #gate{max-width:420px;margin:18vh auto 0;padding:24px;text-align:center}#gatebtn{padding:12px 20px;font-size:1.05rem}
+.famby{margin:0 0 6px;color:var(--bad);font-weight:600}#family{margin:12px 0}#family li{margin:8px 0}#family form{display:flex;flex-wrap:wrap;gap:8px;align-items:end}#family input{font:inherit;min-width:0;width:min(300px,80vw);box-sizing:border-box}
 .near{font-weight:600;margin:0}
 </style>
 </head>
@@ -54,7 +55,7 @@ article{position:relative}
 <h1>Bangalore A-khata homes</h1>
 <p id="gatemsg" role="status">Checking sign-in…</p>
 <button id="gatebtn" type="button" hidden>Sign in with Google</button>
-<p class="mut">Your favourites and filters are saved to your account. Your email address is used only for sign-in.</p>
+<p class="mut">Your favourites and filters are saved to your account. If you are on the family list, the rest of the family can see your favourites and your email address.</p>
 </section>
 <main hidden>
 <h1>Bangalore A-khata homes, ₹45 lakh to ₹1.5 crore</h1>
@@ -113,11 +114,13 @@ article{position:relative}
 <div class="auc" id="auclist"></div>
 </details>
 <p id="account"></p>
+<details id="family" hidden></details>
 <div class="bar">
 <label><input type="checkbox" id="oc"> Only with occupancy certificate</label>
 <label><input type="checkbox" id="old"> Hide listings posted before 2024</label>
 <label><input type="checkbox" id="favonly"> Only favourites (<span id="favn">0</span>)</label>
 <button id="favclear" hidden>Clear favourites</button>
+<label id="famopt" hidden><input type="checkbox" id="famonly"> Family favourites (<span id="famn">0</span>)</label>
 <label><input type="checkbox" id="kav"> Kaveri water</label>
 <label>Type <select id="type"><option value="">Any</option><option value="flat">Apartment</option><option value="house">Individual house</option></select></label>
 <label>BHK <select id="bhk"><option value="">Any</option><option>2</option><option>3</option><option value="4">4 or more</option></select></label>
@@ -168,6 +171,7 @@ let fav=favs.read();
 function saveFavs(f,remote){const was=fav;fav=f;
   if(!remote)document.dispatchEvent(new CustomEvent('favs',{detail:{add:[...f].filter(i=>!was.has(i)),del:[...was].filter(i=>!f.has(i))}}));
   if(!favs.write(f))alert('This browser is blocking storage, so favourites will be lost when you close the page.');showFavs()}
+const inFamily=h=>fav.has(h.id)||!!famFavs?.has(h.id);
 // Filters are remembered on this device, and in the account when signed in.
 const FILTERS=['oc','old','kav','type','bhk','cost','size','place','sort'];
 const getFilters=()=>Object.fromEntries(FILTERS.map(k=>{const e=$('#'+k);return[k,e.type==='checkbox'?e.checked:e.value]}));
@@ -179,7 +183,7 @@ function setFilters(f){
   keepFilters(getFilters());
 }
 function resetFilters(remote){
-  setFilters({type:'',bhk:'',cost:'',size:'',place:'',sort:home?'near':'yield'});keepFilters(null);$('#favonly').checked=false;
+  setFilters({type:'',bhk:'',cost:'',size:'',place:'',sort:home?'near':'yield'});keepFilters(null);$('#favonly').checked=$('#famonly').checked=false;
   if(!remote)document.dispatchEvent(new CustomEvent('filters',{detail:getFilters()}));
 }
 // How far a home is from the closest favourite in price, place, size and kind. Lower is closer.
@@ -188,7 +192,10 @@ function unlike(h,liked){
   return Math.min(...liked.map(f=>Math.abs(cost(h)-cost(f))/10+(h.bhk!=f.bhk)*1.5+(isHouse(h)!==isHouse(f))*3+(h.sqft&&f.sqft?Math.abs(h.sqft-f.sqft)/300:2)
     +(h.geo&&f.geo?Math.hypot((h.geo[0]-f.geo[0])*111.2,(h.geo[1]-f.geo[1])*108.4)/3:4)));
 }
-function showFavs(){if(!data)return;const n=data.homes.filter(h=>fav.has(h.id)).length;$('#favn').textContent=n;$('#favclear').hidden=!fav.size}
+// Family members' favourites: listing id -> names. Filled by account.js for people on the family list.
+let famFavs=null;
+function showFavs(){if(!data)return;$('#famopt').hidden=!famFavs;if(!famFavs)$('#famonly').checked=false;
+  $('#famn').textContent=data.homes.filter(h=>inFamily(h)).length;const n=data.homes.filter(h=>fav.has(h.id)).length;$('#favn').textContent=n;$('#favclear').hidden=!fav.size}
 // Corporation supply in Bangalore is Kaveri water.
 const kaveri=h=>{const w=h.water||'';
   if(/cauvery|kaveri/i.test(w))return['Yes','ok'];
@@ -253,7 +260,7 @@ function draw(){
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
   const liked=sort==='like'?data.homes.filter(h=>fav.has(h.id)):[],score=new Map(liked.length?data.homes.map(h=>[h,unlike(h,liked)]):[]);
-  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!least||(least===150?price(h)>150:price(h)>=least))&&(!most||price(h)<=most)&&(!low||(h.sqft>=+low&&(!high||h.sqft<=+high)))).sort((a,b)=>
+  const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#famonly').checked||inFamily(h))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!least||(least===150?price(h)>150:price(h)>=least))&&(!most||price(h)<=most)&&(!low||(h.sqft>=+low&&(!high||h.sqft<=+high)))).sort((a,b)=>
     old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='size'?b.sqft-a.sqft:sort==='built'?ageRank(a)-ageRank(b):score.size?score.get(a)-score.get(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
   $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 2–3 km of the place, or listed under its name.':''} Listings from 2022–2023 are shown last.${sort==='like'&&!liked.length?' Tap the heart on a few homes first to use “Most like my favourites”.':''}`;
@@ -262,11 +269,12 @@ function draw(){
     const pics=gallery(h);if(pics)c.append(pics);
     const f=el('button',null,'fav');f.type='button';
     const paint=()=>{const on=fav.has(h.id);f.textContent=on?'♥':'♡';f.setAttribute('aria-pressed',on);f.title=on?'Remove from favourites':'Add to favourites';f.setAttribute('aria-label',f.title)};
-    f.onclick=()=>{const s=favs.read();fav.has(h.id)?s.delete(h.id):s.add(h.id);saveFavs(s);paint();if($('#favonly').checked)draw()};
+    f.onclick=()=>{const s=favs.read();fav.has(h.id)?s.delete(h.id):s.add(h.id);saveFavs(s);paint();if($('#favonly').checked||$('#famonly').checked)draw()};
     paint();if(!h.image)c.className='noimg';
     c.append(f);
     c.append(el('h2',`${h.bhk}BHK · ${money(h)} · ${h.society?h.society+', ':''}${h.area}`));
     const pick=pickOf(h);if(pick)c.append(el('p',`★ Rishi's area: ${pick.label}`,'pick'));
+    const by=famFavs?.get(h.id);if(by)c.append(el('p',`♥ Liked by ${by.join(', ')}`,'famby'));
     const d=km(h);
     if(d!=null){
       const p=el('p',`${h.updated?'':'About '}${d.toFixed(1)} km from home${h.updated?'':' (to the locality centre)'} · `,'near');
@@ -355,7 +363,7 @@ $('#favclear').onclick=()=>{if(confirm('Remove all favourites?')){saveFavs(new S
 addEventListener('storage',e=>{if(e.key==='favs'&&data){fav=favs.read();draw()}});
 addEventListener('hashchange',()=>{if(data){loadHome();draw();drawAuctions()}});
 document.querySelectorAll('.bar input,.bar select').forEach(e=>e.addEventListener('change',()=>{
-  if(e.id!=='favonly'){const f=getFilters();keepFilters(f);document.dispatchEvent(new CustomEvent('filters',{detail:f}))}
+  if(e.id!=='favonly'&&e.id!=='famonly'){const f=getFilters();keepFilters(f);document.dispatchEvent(new CustomEvent('filters',{detail:f}))}
   draw()}));
 $('#reset').onclick=()=>{resetFilters();draw()};
 </script>

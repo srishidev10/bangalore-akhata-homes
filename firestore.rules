@@ -2,10 +2,16 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null && request.auth.token.email_verified == true; }
-    // Document settings/family has a list field named emails. Only the project owner can change it, in the console.
+    // Document settings/family has a list field named emails. The first address is the owner's.
     function family() {
       return signedIn() && exists(/databases/$(database)/documents/settings/family)
         && request.auth.token.email in get(/databases/$(database)/documents/settings/family).data.emails;
+    }
+    function familyListOk(now, was) {
+      return now.keys().hasOnly(['emails']) && now.emails is list && now.emails.size() <= 20
+        && now.emails[0] == was.emails[0]
+        && (request.auth.token.email == was.emails[0] || now.emails.hasAll(was.emails))
+        && now.emails.join(',').matches('[a-z0-9._%+-]+@[a-z0-9.-]+(,[a-z0-9._%+-]+@[a-z0-9.-]+)*');
     }
     // Each person's favourites and filters: that person only.
     match /users/{uid} {
@@ -14,6 +20,20 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(['favs', 'filters'])
         && (!('favs' in request.resource.data) || (request.resource.data.favs is list && request.resource.data.favs.size() <= 2000))
         && (!('filters' in request.resource.data) || (request.resource.data.filters is map && request.resource.data.filters.size() <= 12));
+    }
+    // The family list itself. Anyone on it can add people. Only the first address, the owner, can remove them.
+    match /settings/family {
+      allow read: if family();
+      allow update: if family() && familyListOk(request.resource.data, resource.data);
+    }
+    // A copy of each family member's favourites, which the rest of the family can see.
+    match /picks/{uid} {
+      allow read: if family();
+      allow delete: if signedIn() && request.auth.uid == uid;
+      allow create, update: if family() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['by', 'favs'])
+        && request.resource.data.by == request.auth.token.email
+        && request.resource.data.favs is list && request.resource.data.favs.size() <= 2000;
     }
     // Contacts and notes shared within the family list only.
     match /notes/{home} {
