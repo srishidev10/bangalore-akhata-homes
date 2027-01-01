@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-31",
-  "last_check": "2027-01-01T07:17:54.248236+00:00",
+  "last_check": "2027-01-01T07:38:03.105423+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -10531,7 +10531,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787204304/jumbo_media/bagalur/godrej-ananda/2520/listing_image_kitchen-0588d50f-646d-414c-af65-1bc3f0daf711.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787204304/jumbo_media/bagalur/godrej-ananda/2520/listing_image_bedroom_2-5dd4676a-405a-4689-8e5f-9f08ca9c12c6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787204304/jumbo_media/bagalur/godrej-ananda/2520/listing_image_living_room-e4c1390f-ae4c-413f-b012-00984aa689da.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 128,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold notice. Price unchanged."
+      }
     },
     {
       "id": "jb-godrej-ananda_d2006b33-48f3-4149-8f36-8db09599f43b",
@@ -10566,7 +10572,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786176179/jumbo_media/bagalur/godrej-ananda/2518/listing_image_bathroom_1-bef6f406-94f0-4af6-9f4c-37099c2788a0.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786176179/jumbo_media/bagalur/godrej-ananda/2518/listing_image_living_room-553cc689-47d8-4fc9-b868-b1580c99f5c9.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786176179/jumbo_media/bagalur/godrej-ananda/2518/listing_image_bedroom_1-7abaa869-e962-4781-862a-7bff302a1cc9.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 141,
+        "note": "Page shows Schedule Visit and Submit Offer buttons, no sold notice. Price unchanged."
+      }
     },
     {
       "id": "jb-Godrej_Splendour_2_BHK_6_d3842c67-c283-4a3a-8cc1-5d156806ac3c",
@@ -10604,7 +10616,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787643273/jumbo_media/kadugodi/godrej-splendour/393/listing_floor_plan-87b5a3c0-2328-412f-8acf-3dd578437e62.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787643274/jumbo_media/kadugodi/godrej-splendour/393/listing_image_kitchen-7503bdf8-f5ba-45aa-b676-70fae8364c58.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787643274/jumbo_media/kadugodi/godrej-splendour/393/listing_image_kitchen-abdc916d-01e5-4d7d-a82e-438e223cab96.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 121,
+        "note": "Shows as available with Schedule Visit and Submit Offer buttons. No explicit status or date. Price unchanged."
+      }
     },
     {
       "id": "jb-costa-coral-reef_d9c24b92-d7ab-4772-8511-a5581cfb14df",
@@ -10643,7 +10661,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786001035/jumbo_media/harlur/costa-coral-reef/2495/listing_image_kitchen-e580b9db-da3c-45dc-a926-6ee3b599ab79.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786001036/jumbo_media/harlur/costa-coral-reef/2495/listing_image_balcony_2-cd610b0f-c396-4591-90b5-01484e1912be.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786001036/jumbo_media/harlur/costa-coral-reef/2495/listing_image_balcony_1-93d574d4-0464-4690-8d55-b09349d09585.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 83.6,
+        "note": "Shows Schedule Visit and Submit Offer buttons, ready to move, no sold notice. Price unchanged."
+      }
     },
     {
       "id": "jb-sobha-brooklyn-towers_981d0bb7-03ed-4e85-962a-4a18bb15649c",
@@ -10682,7 +10706,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792134033/jumbo_media/attibelle/sobha-brooklyn-towers/2543/listing_image_bedroom_2-d7cd46f2-c081-437b-b9e5-e0e034dd3b1c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792134033/jumbo_media/attibelle/sobha-brooklyn-towers/2543/listing_image_bathroom_1-64979f4b-1b24-45bd-ae22-5105a62f98a2.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792134033/jumbo_media/attibelle/sobha-brooklyn-towers/2543/listing_floor_plan-5e02ac5b-c3bb-4787-86a5-fa4aa55f66f8.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Shows Schedule Visit and Submit Offer buttons, no sold notice. Price unchanged."
+      }
     },
     {
       "id": "jb-brigade-orchards_59ea3193-1409-4e25-a0a7-834c283dd7ef",
@@ -10709,7 +10739,13 @@
         77.7134
       ],
       "image": "https://res.cloudinary.com/dewcjgpc7/image/upload/c_fill,g_auto,w_1200,h_630,f_jpg,q_auto/v1786536862/jumbo_media/devanahalli/brigade-orchards/2547/listing_floor_plan-8d130e18-0613-4733-bdcd-716bfeb0ab15.webp",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Shows Schedule Visit and Submit Offer buttons, no sold notice. Price unchanged."
+      }
     },
     {
       "id": "jb-psr-temple-tree_fad9cfb4-98b8-4013-a022-03e861d8d28f",
@@ -10747,7 +10783,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792059735/jumbo_media/sarjapur/psr-temple-tree/2528/listing_image_balcony_1-dc852db7-a92f-4977-84ba-f2e7f73331f2.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792059736/jumbo_media/sarjapur/psr-temple-tree/2528/listing_image_bedroom_2-e8a50f5c-090d-43c3-899b-bd6fa92b5b06.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792059737/jumbo_media/sarjapur/psr-temple-tree/2528/listing_image_kitchen-ecdbfd0d-ff9c-4f9b-aa46-17aa33b1a7ab.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 79.2,
+        "note": "Shows Schedule Visit and Submit Offer buttons, no explicit status. Price unchanged."
+      }
     },
     {
       "id": "jb-smondoville_8247ca3d-ddc5-4cdb-8fe4-435136a5b111",
@@ -10781,7 +10823,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793800593/jumbo_media/electronic_city/smondoville/2514/listing_image_kitchen-8a04a04f-7c01-4c58-835c-eab07a8c5053.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793800593/jumbo_media/electronic_city/smondoville/2514/listing_image_kitchen-3948f389-553d-4b89-8447-237630322e92.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793800593/jumbo_media/electronic_city/smondoville/2514/listing_image_bedroom_1-9ad25fa4-4652-45e1-9fc7-30c27958c4a9.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 77,
+        "note": "Shows Schedule Visit and Submit Offer buttons, no sold notice. Price unchanged."
+      }
     },
     {
       "id": "jb-vm-serenity_9ab7e68e-2172-4b91-bac1-d095d328f157",
@@ -10816,7 +10864,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787117653/jumbo_media/hennur/vm-serenity/2473/listing_image_bedroom_1-ca7b3b6a-33b5-4e21-93ac-d38b205a0349.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787117653/jumbo_media/hennur/vm-serenity/2473/listing_image_bedroom_2-09fd76f6-0311-4863-852d-a3e490c3466a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787117653/jumbo_media/hennur/vm-serenity/2473/listing_image_living_room-5587f967-d2df-44ae-bca9-e69bc4b16efd.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 77,
+        "note": "Shows Schedule Visit and Submit Offer buttons, no sold notice. Price unchanged."
+      }
     },
     {
       "id": "jb-signature-splendor_f30eb905-06b3-43aa-a709-1ff858664b90",
@@ -10855,7 +10909,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790662667/jumbo_media/attibelle/signature-splendor/2558/listing_image_bathroom_1-1eddfab7-bddb-48e0-8b27-5cd4499abb44.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790662667/jumbo_media/attibelle/signature-splendor/2558/listing_image_balcony_1-26e19436-9b3f-46b4-9480-c0b68f10ae6c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790662667/jumbo_media/attibelle/signature-splendor/2558/listing_image_balcony_1-8d116c4f-ffb0-4636-baae-49ddda7d35e4.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:38:03.105423+00:00",
+        "status": "still listed",
+        "price_lakh": 79.2,
+        "note": "Shows Schedule Visit and Submit Offer buttons, no explicit status. Price unchanged."
+      }
     },
     {
       "id": "jb-shriram-107-southeast_d351ab0c-94f9-4a34-bd86-4200d5e39ed1",
