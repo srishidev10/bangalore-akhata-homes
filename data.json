@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-31",
-  "last_check": "2027-01-01T04:02:20.820260+00:00",
+  "last_check": "2027-01-01T07:02:17.842579+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -9701,7 +9701,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785504908/jumbo_media/bagalur/godrej-ananda/2474/listing_image_bedroom_2-6d5876f5-3e06-4cdf-a794-fa1f0edf3e9d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785504907/jumbo_media/bagalur/godrej-ananda/2474/listing_image_living_room-3492d366-8ce6-4872-af72-767cd4f0f90f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785504908/jumbo_media/bagalur/godrej-ananda/2474/listing_image_bedroom_1-54b659cf-3118-4d5f-a57c-fcf620c19087.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 134,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-sm-art-apartment_c8263ff4-285e-449b-adc0-7a86b7851a51",
@@ -9739,7 +9745,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793108759/jumbo_media/varthur/sm-art-apartment/2265/listing_image_balcony_1-3cf67071-01b7-4e52-a2dc-686b919fb55c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793108761/jumbo_media/varthur/sm-art-apartment/2265/listing_image_balcony_1-54e39ac3-0547-432b-988b-2a30cb3cf155.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793108761/jumbo_media/varthur/sm-art-apartment/2265/listing_image_kitchen-bb275416-321a-4248-a37d-afdc61c6f5db.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 135,
+        "note": "Page shows Ready to move and active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-Godrej_Splendour_2_BHK_8_e2945c3b-3e8a-4889-898b-930261acecee",
@@ -9776,7 +9788,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792575223/jumbo_media/kadugodi/godrej-splendour/1790/listing_image_bedroom_2-962b45ca-c4fb-4efd-8b6a-d34b4259cb34.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792575223/jumbo_media/kadugodi/godrej-splendour/1790/listing_image_kitchen-a7794e62-db64-4d0c-97a4-a3ec9b1d26cf.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792575224/jumbo_media/kadugodi/godrej-splendour/1790/listing_image_kitchen-e0e076cd-28c0-4098-ba8f-b098b6f00ce6.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 126,
+        "note": "Page shows active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-sattva-aeropolis_7c2c6a92-592b-4b7f-9072-ef37de4d1909",
@@ -9812,7 +9830,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785828899/jumbo_media/devanahalli/sattva-aeropolis/2404/listing_image_living_room-79519aa6-90ee-4151-9302-cb9f2893d01a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785828899/jumbo_media/devanahalli/sattva-aeropolis/2404/listing_image_living_room-05d0725b-3c4e-4d05-bce8-6a08b146ab39.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785828901/jumbo_media/devanahalli/sattva-aeropolis/2404/listing_floor_plan-cf117c48-5a2e-4170-b390-35a11eb7ae74.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 108,
+        "note": "Page shows active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-provident-ecopolitan_b3b4d807-2662-4e09-866b-4a511b1b19d3",
@@ -9843,7 +9867,13 @@
       "images": [
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785829900/jumbo_media/bagalur/provident-ecopolitan/2449/listing_floor_plan-a8b301d0-651e-4deb-bd33-dead56bd6652.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785829900/jumbo_media/bagalur/provident-ecopolitan/2449/listing_image_living_room-a2bcd076-8199-4e30-ab64-15d72a700c36.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 103,
+        "note": "Page shows active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-provident-botanico_23de39c8-0e41-44fe-a817-a1af71fd4554",
@@ -9876,7 +9906,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785826091/jumbo_media/whitefield/provident-botanico/2500/listing_image_bedroom_1-e5e6cd29-ac21-476c-88a4-600cb85560d0.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785826091/jumbo_media/whitefield/provident-botanico/2500/listing_image_living_room-ed5ae0c5-54b3-4501-87de-ca4c9c1580fa.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785826091/jumbo_media/whitefield/provident-botanico/2500/listing_image_kitchen-4d2c9beb-0e19-4d82-851d-e99e0c49fd4c.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 118,
+        "note": "Page shows active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-prestige-finsbury-park_a7d43ecb-037c-4e1e-b3ea-df93084b16b5",
@@ -9915,7 +9951,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785821132/jumbo_media/bagalur/prestige-finsbury-park/2374/listing_image_kitchen-b7813c1a-1bc0-4b10-a538-11280760a0c5.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785821132/jumbo_media/bagalur/prestige-finsbury-park/2374/listing_image_balcony_1-d6429a3b-8263-406b-bb27-cc7e221bfd8c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785821132/jumbo_media/bagalur/prestige-finsbury-park/2374/listing_floor_plan-36a65ce9-aae3-4513-a15c-5a999aac8e2b.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Page shows Ready to move and active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-t-g-ascent_801cb9a6-826c-45c8-b5eb-7372c43c3d5b",
@@ -9953,7 +9995,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785654155/jumbo_media/harlur/t-g-ascent/2427/listing_image_balcony_1-3f74131a-469f-4adc-b3c4-4b6cb2497801.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785654156/jumbo_media/harlur/t-g-ascent/2427/listing_image_balcony_2-a3117e4c-bcd1-4c21-b18d-7b95d1678b05.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785654157/jumbo_media/harlur/t-g-ascent/2427/listing_image_kitchen-3673684c-81b1-4018-b4cb-a2cc17dabcd6.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Page shows Ready to move and active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-godrej-ananda_919b5997-5f88-498d-a892-a21ba6fbb912",
@@ -9987,7 +10035,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785661347/jumbo_media/bagalur/godrej-ananda/2450/listing_image_bedroom_2-e3b1b0ed-0092-41de-b6a7-0a93e60db263.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785661347/jumbo_media/bagalur/godrej-ananda/2450/listing_image_living_room-89f0a343-3f64-41be-8df3-a1faa6f964ee.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785661347/jumbo_media/bagalur/godrej-ananda/2450/listing_image_bedroom_1-f5f03e90-63d4-43ef-99cb-547b71350cf2.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 90.2,
+        "note": "Page shows active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-godrej-ananda_b2368f56-4f75-450a-ac39-bbfb1bd5c872",
@@ -10022,7 +10076,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785825768/jumbo_media/bagalur/godrej-ananda/2479/listing_image_kitchen-7dfd54f5-9a52-4df9-9d90-ca51a1749f72.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785825768/jumbo_media/bagalur/godrej-ananda/2479/listing_image_living_room-3703073d-9f7b-45cf-bc4d-0d0bb819810d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785825769/jumbo_media/bagalur/godrej-ananda/2479/listing_image_bedroom_1-2632b3d7-e851-4008-a53e-2aa50c0e2b51.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:02:17.842579+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Page shows active buttons, no sold notice. Cached snapshot, not live."
+      }
     },
     {
       "id": "jb-godrej-ananda_bb871c4d-e1b1-4b64-bd88-b112c332433a",
