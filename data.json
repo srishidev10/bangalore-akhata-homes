@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-31",
-  "last_check": "2027-01-01T07:38:03.105423+00:00",
+  "last_check": "2027-01-01T07:49:29.177364+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -10951,7 +10951,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786802058/jumbo_media/attibelle/shriram-107-southeast/2549/listing_image_balcony_1-1602f251-0e10-439f-bb13-c71a5381bf39.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786802059/jumbo_media/attibelle/shriram-107-southeast/2549/listing_image_living_room-6dcc45a3-dcac-4420-9068-aca086ede0ca.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786802059/jumbo_media/attibelle/shriram-107-southeast/2549/listing_image_kitchen-67dba60a-3cc6-40b6-8f47-e4a62767a7a4.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 85.8,
+        "note": "Page shows Ready to move with active Schedule Visit and Submit Offer buttons. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-godrej-splendour-phase-2_034d0064-799c-415a-a01f-3020fa1f586e",
@@ -10988,7 +10994,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786878241/jumbo_media/kadugodi/godrej-splendour-phase-2/2574/listing_image_living_room-149c3619-b201-496a-a42e-fb7660e5439c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786878243/jumbo_media/kadugodi/godrej-splendour-phase-2/2574/listing_image_kitchen-33374956-310b-4f12-bed9-b4c4e0dc284f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786878244/jumbo_media/kadugodi/godrej-splendour-phase-2/2574/listing_image_kitchen-dadccb60-dfb4-4bfa-8d1e-d4878724c4cb.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-shriram-greenfield_3432bd05-8404-473f-9039-d5430343e45f",
@@ -11027,7 +11039,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787309488/jumbo_media/budigere_cross/shriram-greenfield/2589/listing_image_bathroom_2-964b1d7e-7858-433f-b63b-7e14ca26cc82.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787309489/jumbo_media/budigere_cross/shriram-greenfield/2589/listing_image_kitchen-7f8ca7a8-cbc0-442d-8100-347f21ed7ee4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787309489/jumbo_media/budigere_cross/shriram-greenfield/2589/listing_image_kitchen-00a57e39-d059-45b4-9b6c-6fa9cac7b8b4.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Page shows Ready to move with active Schedule Visit and Submit Offer buttons. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-springseas-windchimes_5387ee29-55d9-44fa-b82d-2b71e875d93e",
@@ -11054,7 +11072,13 @@
         77.74
       ],
       "image": "https://jumbohomes.in/og/home.jpg",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons, no sold notice. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-devagiri-opal_0c8fa232-5248-48d7-bda4-4de064075297",
@@ -11086,7 +11110,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787204469/jumbo_media/kr_puram/devagiri-opal-/2583/listing_image_living_room-93f1c1bd-75e5-4e97-affb-6489cf781165.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787204470/jumbo_media/kr_puram/devagiri-opal-/2583/listing_image_balcony_1-1bca3b2b-0bf0-44ae-b3b6-d3070ed6386c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787204471/jumbo_media/kr_puram/devagiri-opal-/2583/listing_floor_plan-58c17202-b41f-4493-b552-55a2a6e3148a.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 110,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-Brigade_Valencia_2_BHK_11_f500a8f0-5c50-4d50-b2bb-b92889fefbd5",
@@ -11124,7 +11154,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790685275/jumbo_media/electronic_city/brigade-valencia/1046/listing_image_balcony_1-1e8425cb-d343-4b19-bbda-54b9ecace8be.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790685276/jumbo_media/electronic_city/brigade-valencia/1046/listing_image_kitchen-e72d8919-5b37-4bb0-856c-41e25821efff.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790685276/jumbo_media/electronic_city/brigade-valencia/1046/listing_image_kitchen-f9aa97dc-8c89-4ad6-961f-3b39cf96d138.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 128,
+        "note": "Page shows active Visit and Submit Offer buttons. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-adarsh-greens_8605d7da-4f13-46b3-b019-ee70a4e34a4d",
@@ -11163,7 +11199,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788077673/jumbo_media/kogilu_cross/adarsh-greens/2523/listing_floor_plan-ad73460a-1477-4b1f-82b5-965b2ec729b2.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788077674/jumbo_media/kogilu_cross/adarsh-greens/2523/listing_image_kitchen-1afb07a3-fda9-4c44-9d35-17f752e56f69.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788077674/jumbo_media/kogilu_cross/adarsh-greens/2523/listing_image_kitchen-8c3392b4-3d29-4584-bb99-2493e9972077.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 144,
+        "note": "Page shows Ready to move with active Schedule Visit and Submit Offer buttons. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-provident-botanico_5cbd5e2a-2f88-42e7-bb03-bddbe1d889d1",
@@ -11199,7 +11241,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788243152/jumbo_media/whitefield/provident-botanico/2632/listing_image_bathroom_1-4fcd62a7-cb80-489d-bc3e-11eb14c090a8.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788243153/jumbo_media/whitefield/provident-botanico/2632/listing_floor_plan-a4ef928d-4c64-415d-bc7c-5d6b4b3ac934.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788243153/jumbo_media/whitefield/provident-botanico/2632/listing_image_bedroom_2-2e6f2793-b05a-4f2f-bed7-0582a9231007.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 123,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons, no sold notice. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-rohan-ekanta_7f95d6ed-e240-4277-b4f1-48cf502c18e5",
@@ -11235,7 +11283,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793108665/jumbo_media/varthur/rohan-ekanta/2619/listing_image_living_room-8cfe607f-c650-4d5c-8cd4-35a9ae3e68d1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793108665/jumbo_media/varthur/rohan-ekanta/2619/listing_image_bedroom_1-5faac5ba-3d38-495e-b9f9-459f53e0bcb4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1793108667/jumbo_media/varthur/rohan-ekanta/2619/listing_image_kitchen-f789b459-7760-4b60-9c60-09154f39032d.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 93.5,
+        "note": "Page shows active Schedule Visit and Submit Offer buttons, possession by 03/2027. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-ssvr-crescent_cbb683ce-eba8-4561-9935-01288b66f2f5",
@@ -11274,7 +11328,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788439852/jumbo_media/whitefield/ssvr-crescent/2655/listing_image_living_room-b0a2130f-31d0-4768-9bc9-44474328e247.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788439853/jumbo_media/whitefield/ssvr-crescent/2655/listing_image_bedroom_2-6e56f33f-ecc8-41b6-8bda-a11560190dda.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788439853/jumbo_media/whitefield/ssvr-crescent/2655/listing_image_balcony_1-fbcad6c2-2035-4200-aad9-053ef08da19d.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:49:29.177364+00:00",
+        "status": "still listed",
+        "price_lakh": 108,
+        "note": "Page shows Ready to move with active Schedule Visit and Submit Offer buttons. Cached content, so live status unconfirmed."
+      }
     },
     {
       "id": "jb-ds-max-sigma_b0febf0a-3863-4ae5-abeb-0738e655a1ab",
