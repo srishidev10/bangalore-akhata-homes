@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-31",
-  "last_check": "2027-01-01T07:02:17.842579+00:00",
+  "last_check": "2027-01-01T07:17:54.248236+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -10116,7 +10116,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785834876/jumbo_media/bagalur/godrej-ananda/2470/listing_image_kitchen-296e88d9-4c8d-439a-a720-9640e1eb3106.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785834877/jumbo_media/bagalur/godrej-ananda/2470/listing_image_living_room-6961cb2a-b098-4704-b863-861219457127.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1785834877/jumbo_media/bagalur/godrej-ananda/2470/listing_image_bedroom_1-fc4fcb4a-fef0-4351-98fa-b3d847d62e3d.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 102,
+        "note": "Marked available, possession by 06/2027. Page is a snapshot; confirm availability before acting."
+      }
     },
     {
       "id": "jb-nvg-rakshak_0c739351-e144-48fb-8cd7-ba9f0a70f27c",
@@ -10151,7 +10157,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787894513/jumbo_media/bagalur/nvg-rakshak/2464/listing_image_living_room-579be6b1-eceb-406d-936e-58d0259fac75.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787894513/jumbo_media/bagalur/nvg-rakshak/2464/listing_image_kitchen-95ccd6db-b85a-4a06-a394-529130d0e7d6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787894513/jumbo_media/bagalur/nvg-rakshak/2464/listing_image_kitchen-17594461-969d-48f0-b47b-2584ebe68fb9.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 136,
+        "note": "Active Schedule Visit and Submit Offer options, no sold or removed notice. Page is a snapshot."
+      }
     },
     {
       "id": "jb-godrej-ananda_b1e4f532-47e0-49c6-84d9-2ee2987421d8",
@@ -10185,7 +10197,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789549781/jumbo_media/bagalur/godrej-ananda/2451/listing_image_bathroom_1-910ea1e1-22fb-47c9-b0a9-48a95f6aa68a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789549781/jumbo_media/bagalur/godrej-ananda/2451/listing_image_bedroom_1-4a86fb16-52c6-45ef-8d88-63bfa6f1c56b.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789549781/jumbo_media/bagalur/godrej-ananda/2451/listing_image_living_room-65c4d863-337c-40b8-8738-1eeebeed2a16.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 118,
+        "note": "2 BHK, 1092 sqft, 1st floor, active, possession by 06/2027. Page is a snapshot."
+      }
     },
     {
       "id": "jb-paramount-sumadhura-serene_3492000e-3358-4d1c-ac5f-690186228c5a",
@@ -10223,7 +10241,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795168699/jumbo_media/begur/paramount-sumadhura-serene/2269/listing_image_bathroom_1-22ed7889-6fe1-4211-8445-7de2876766fa.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795168699/jumbo_media/begur/paramount-sumadhura-serene/2269/listing_image_bathroom_1-5252b317-5e46-4dff-af41-2a242f67eeb2.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795168700/jumbo_media/begur/paramount-sumadhura-serene/2269/listing_image_kitchen-3b8005af-317a-4be0-b661-f2061eb3dfff.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 120,
+        "note": "3 BHK marked ready to move, with visit and offer options active. Page is a snapshot."
+      }
     },
     {
       "id": "jb-brigade-el-dorado_273ce6f0-cc75-4bcd-a7de-9d10e9a9b98d",
@@ -10250,7 +10274,13 @@
         77.6687
       ],
       "image": "https://jumbohomes.in/og/home.jpg",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 107,
+        "note": "3 BHK, 1026 sqft, 4th floor, possession by 03/2028, visit and offer buttons active. Page is a snapshot."
+      }
     },
     {
       "id": "jb-confident-mayfair_f2623992-13c8-449b-a80c-73a981b81017",
@@ -10286,7 +10316,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795848097/jumbo_media/sarjapur/confident-mayfair/2441/listing_image_bathroom_1-60cdab96-f87e-4110-9899-664d1e9742c5.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795848098/jumbo_media/sarjapur/confident-mayfair/2441/listing_image_balcony_1-ab02e6b8-8043-4504-b23d-0d81ae55cf59.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795848100/jumbo_media/sarjapur/confident-mayfair/2441/listing_image_kitchen-9f2fdf9a-7d6e-4511-a219-85705a119197.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 106,
+        "note": "Ready to move, visit and offer options shown, no sold or removed notice. Page is a snapshot."
+      }
     },
     {
       "id": "jb-mithila-splendor_ada2eaf6-8f6d-4de2-b9af-71ce8d04f00c",
@@ -10325,7 +10361,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787036920/jumbo_media/varthur/mithila-splendor/2503/listing_image_bedroom_2-aa60243d-b338-4237-98fa-d2681d2ae14c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787036920/jumbo_media/varthur/mithila-splendor/2503/listing_image_bathroom_1-50dc5df5-f2b4-4142-a25a-fa72afc70348.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1787036921/jumbo_media/varthur/mithila-splendor/2503/listing_image_bathroom_2-81ae2ff2-47f2-4dac-a6d6-7cd260c8bccb.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 112,
+        "note": "Ready-to-move 3 BHK, 1575 sqft, Varthur, with a clean legal report. Page is a snapshot."
+      }
     },
     {
       "id": "jb-Godrej_Ananda_2_BHK_26_e7014a19-6b09-4128-aa93-e9b294fac838",
@@ -10361,7 +10403,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786426433/jumbo_media/bagalur/godrej-ananda/1874/listing_image_bedroom_1-f01bea70-cf63-4037-aa1b-cf30d534e81c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786426433/jumbo_media/bagalur/godrej-ananda/1874/listing_image_bathroom_1-03649500-9a41-4f19-b38b-143dda5795db.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786426436/jumbo_media/bagalur/godrej-ananda/1874/listing_floor_plan-269fae93-2f1b-4001-a774-ce06be1d6c4c.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 104,
+        "note": "2 BHK, 904 sqft, 26th floor, possession by 06/2027, visit and offer options active. Page is a snapshot."
+      }
     },
     {
       "id": "jb-godrej-ananda_575ce01a-9eae-450d-946f-135f14018c13",
@@ -10397,7 +10445,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786175450/jumbo_media/bagalur/godrej-ananda/2511/listing_image_living_room-cfd82c68-1bc8-4d8b-94ba-771f8873f04d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786175450/jumbo_media/bagalur/godrej-ananda/2511/listing_image_bedroom_2-faeafd77-63ec-4f38-b357-a5ca8c2fa758.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786175450/jumbo_media/bagalur/godrej-ananda/2511/listing_image_living_room-371cc740-07d1-4a68-ba7e-28bef7c7adda.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 139,
+        "note": "2 BHK, 1092 sqft, 5th floor, possession by 06/2027, clean legal report. Page is a snapshot."
+      }
     },
     {
       "id": "jb-ul_Tree_by_Modern_Spaaces_2_BHK_3_19a43017-ffc9-4b02-8a79-4df2898a8ce0",
@@ -10436,7 +10490,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786527377/jumbo_media/sarjapur/soul-tree-by-modern-spaaces/1633/listing_floor_plan-1c85bfb8-a496-47dd-804a-0909b69c46d7.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786527378/jumbo_media/sarjapur/soul-tree-by-modern-spaaces/1633/listing_image_balcony_1-e51c253f-1fb5-4bb6-b7c9-c7da4193e86e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786527378/jumbo_media/sarjapur/soul-tree-by-modern-spaaces/1633/listing_image_balcony_1-cbca36fe-a46d-4d40-8571-67d1b188ec79.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T07:17:54.248236+00:00",
+        "status": "still listed",
+        "price_lakh": 73.7,
+        "note": "2 BHK, 805 sqft, 3rd floor, ready to move, visit and offer options shown. Page is a snapshot."
+      }
     },
     {
       "id": "jb-godrej-ananda_6d7cac72-3e9a-4ab2-b6b0-09460fed5283",
