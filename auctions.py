@@ -23,7 +23,7 @@ KINDS = {"flat": "Apartment", "apartment": "Apartment", "house": "Individual hou
          "individual house": "Individual house", "residential flat": "Apartment"}
 # Bangalore names used by more than one locality, so no map point or distance is given.
 UNSURE = re.compile(r"medihalli|thindlu|mylasandra|kenchenahalli|channasandra|seegehalli", re.I)
-ROW = re.compile(r"([A-Z][A-Za-z ]{2,30}?) in ([^₹]{2,60}?) listing (\d{6,8}) (.{3,90}?) Auction (\d{1,2} \w{3} \d{4}), ?([\d:]+ [ap]m)"
+ROW = re.compile(r"([A-Z][A-Za-z ]{2,30}?) in ([^₹]{2,60}?) listing (\d{6,8}) (.{3,90}?) Auction (?:on )?(\d{1,2} \w{3} \d{4}), ?([\d:]+ [ap]m)"
                  r"(?: \| Apply by (\d{1,2} \w{3} \d{4}))?.{0,60}?ID \3 ₹ ([\d,]+) Reserve price(?: ₹ ([\d,]+) EMD)?")
 
 
@@ -82,7 +82,7 @@ def main():
     with ThreadPoolExecutor(3) as pool:
         for batch in pool.map(listing, range(2, min(total // 10 + 2, 130))):
             found.update((r["id"], r) for r in batch)
-    if stop or len(found) < total / 2:
+    if stop or not found or len(found) < total / 2:
         print(f"::warning::Incomplete auction search ({len(found)} of {total}, {stop}); kept the existing list.")
         return
     soonest = (today + timedelta(days=2)).isoformat()
@@ -101,6 +101,9 @@ def main():
     homes = list(groups.values())
     for h in homes:
         h["area"] = h["area"][:1].upper() + h["area"][1:]
+    if not homes and old["homes"]:
+        print(f"::warning::None of {len(found)} auctions matched; kept the existing list.")
+        return
     print(f"Auctions: {len(found)} of {total} read, {len(homes)} Bangalore flats and houses in budget")
     sites.save({"attempt": old["attempt"], "last": today.isoformat(), "homes": homes}, OUT)
 
