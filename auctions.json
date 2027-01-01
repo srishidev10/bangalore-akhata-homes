@@ -1,6 +1,6 @@
 {
-  "attempt": "2027-01-01T07:00:51.705142+00:00",
-  "last": "2027-01-01",
+  "attempt": "2027-01-01T21:06:35.417384+00:00",
+  "last": "2027-01-02",
   "homes": [
     {
       "id": "2489924",
@@ -178,8 +178,8 @@
       "reserve_lakh": 35.44,
       "deposit_lakh": 3.54,
       "geo": [
-        12.7751,
-        77.7709
+        12.789,
+        77.775
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2515189",
       "sqft": null,
@@ -278,7 +278,7 @@
       "deposit_lakh": 7.6,
       "geo": [
         12.907,
-        77.552
+        77.547
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2514375",
       "sqft": null,
@@ -298,10 +298,31 @@
       "reserve_lakh": 88.82,
       "deposit_lakh": 8.88,
       "geo": [
-        12.865,
-        77.647
+        12.883,
+        77.637
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2514376",
+      "sqft": null,
+      "bhk": null,
+      "khata": "Not stated",
+      "possession": null,
+      "notices": 1
+    },
+    {
+      "id": "2520052",
+      "kind": "Apartment",
+      "area": "Sompura",
+      "bank": "Axis Bank",
+      "date": "2027-01-12",
+      "time": "11:00 am",
+      "apply_by": "2027-01-11",
+      "reserve_lakh": 43.0,
+      "deposit_lakh": 4.3,
+      "geo": [
+        12.867,
+        77.767
+      ],
+      "url": "https://foreclosureindia.com/auction/bengaluru/2520052",
       "sqft": null,
       "bhk": null,
       "khata": "Not stated",
@@ -432,6 +453,27 @@
       "notices": 1
     },
     {
+      "id": "2529320",
+      "kind": "Apartment",
+      "area": "Shivaji Nagar",
+      "bank": "Jammu and Kashmir Bank",
+      "date": "2027-01-18",
+      "time": "2:30 pm",
+      "apply_by": "2027-01-16",
+      "reserve_lakh": 31.59,
+      "deposit_lakh": 3.16,
+      "geo": [
+        12.986,
+        77.611
+      ],
+      "url": "https://foreclosureindia.com/auction/bengaluru/2529320",
+      "sqft": null,
+      "bhk": null,
+      "khata": "Not stated",
+      "possession": null,
+      "notices": 1
+    },
+    {
       "id": "2520560",
       "kind": "Apartment",
       "area": "Thirupalya Village",
@@ -442,8 +484,8 @@
       "reserve_lakh": 37.0,
       "deposit_lakh": 3.7,
       "geo": [
-        12.818,
-        77.665
+        12.819,
+        77.664
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2520560",
       "sqft": null,
@@ -773,7 +815,7 @@
       "deposit_lakh": 6.84,
       "geo": [
         12.907,
-        77.552
+        77.547
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2508592",
       "sqft": null,
@@ -815,9 +857,51 @@
       "deposit_lakh": 3.84,
       "geo": [
         12.907,
-        77.552
+        77.547
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2514436",
+      "sqft": null,
+      "bhk": null,
+      "khata": "Not stated",
+      "possession": null,
+      "notices": 1
+    },
+    {
+      "id": "2529046",
+      "kind": "Apartment",
+      "area": "Doddathoguru",
+      "bank": "Canara Bank",
+      "date": "2027-01-21",
+      "time": "1:00 pm",
+      "apply_by": "2027-01-20",
+      "reserve_lakh": 85.37,
+      "deposit_lakh": 8.54,
+      "geo": [
+        12.84,
+        77.647
+      ],
+      "url": "https://foreclosureindia.com/auction/bengaluru/2529046",
+      "sqft": null,
+      "bhk": null,
+      "khata": "Not stated",
+      "possession": null,
+      "notices": 1
+    },
+    {
+      "id": "2529055",
+      "kind": "Apartment",
+      "area": "Doddathoguru",
+      "bank": "Canara Bank",
+      "date": "2027-01-21",
+      "time": "1:00 pm",
+      "apply_by": "2027-01-20",
+      "reserve_lakh": 66.76,
+      "deposit_lakh": 6.68,
+      "geo": [
+        12.84,
+        77.647
+      ],
+      "url": "https://foreclosureindia.com/auction/bengaluru/2529055",
       "sqft": null,
       "bhk": null,
       "khata": "Not stated",
@@ -877,7 +961,7 @@
       "reserve_lakh": 60.0,
       "deposit_lakh": 6.0,
       "geo": [
-        12.839,
+        12.84,
         77.647
       ],
       "url": "https://foreclosureindia.com/auction/bengaluru/2521948",
