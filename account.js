@@ -8,6 +8,8 @@ async function start(){
   const [{initializeApp},A,F]=await Promise.all(['app','auth','firestore'].map(n=>import(`${SDK}firebase-${n}.js`)));
   await ready;
   const app=initializeApp(config),auth=A.getAuth(app),db=F.getFirestore(app);
+  // The privacy rules check the email address, and Google sends it only when asked.
+  const google=new A.GoogleAuthProvider();google.addScope('email');google.setCustomParameters({prompt:'select_account'});
   let user=null,stops=[];
   const fail=what=>e=>{console.warn(what,e);$('#accountmsg').textContent=`${what}. Check your connection and try again.`};
   const mine=()=>F.doc(db,'users',user.uid);
@@ -17,7 +19,7 @@ async function start(){
     const msg=el('span',null,'mut');msg.id='accountmsg';
     const b=el('button',user?'Sign out':'Sign in with Google');b.type='button';
     b.onclick=()=>user?A.signOut(auth).catch(fail('Could not sign out'))
-      :A.signInWithPopup(auth,new A.GoogleAuthProvider()).catch(e=>{if(!/popup-closed|cancelled-popup/.test(e.code))fail('Could not sign in')(e)});
+      :A.signInWithPopup(auth,google).catch(e=>{if(!/popup-closed|cancelled-popup/.test(e.code))fail('Could not sign in')(e)});
     box.replaceChildren(user?`Signed in as ${user.email}. Favourites and filters are saved to your account. `:'Sign in to keep your favourites and filters on all your devices. ',b,' ',msg);
   }
 
