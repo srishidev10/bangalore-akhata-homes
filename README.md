@@ -47,3 +47,15 @@ Up to 10 photo links per home are stored, and cards show them one at a time with
 ## Suggested places
 
 The eight suggested places, their centres and distances are in `PICKS` in `index.html`. They set the Place filter and the star tag on each card.
+
+## Sign-in (optional, free)
+
+`account.js` adds Google sign-in through Firebase's free Spark plan. It stays hidden while `firebase-config.js` is `null`. To turn it on:
+
+1. At https://console.firebase.google.com create a project (no payment card needed; skip Analytics).
+2. **Authentication** > Sign-in method: enable **Google**. Under Settings > Authorised domains add `srishidev10.github.io`.
+3. **Firestore Database**: create one in production mode, then paste `firestore.rules` into its **Rules** tab and publish.
+4. In Firestore add a collection `settings`, document `family`, with an array field `emails` holding your family's Google addresses in lower case. Never commit those addresses here.
+5. **Project settings** > Your apps: register a web app and paste its config object into `firebase-config.js` in place of `null`.
+
+Anyone can sign in, and each person's favourites and filters are readable only by them. Family notes, where a number given by an owner can be kept, are readable only by the `emails` list. The home location, "Check this home" answers and papers are not uploaded.

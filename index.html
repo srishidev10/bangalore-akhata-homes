@@ -44,6 +44,7 @@ article{position:relative}
 .pics span{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#000a;color:#fff;border-radius:10px;padding:2px 10px;font-size:.85rem}
 .fav{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--bad);font-size:22px;line-height:1;cursor:pointer}
 .noimg h2{padding-right:52px}
+.note{width:min(520px,92vw);box-sizing:border-box;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px}.note::backdrop{background:#0008}.note label{display:block;margin:10px 0}.note input,.note textarea{display:block;width:100%;box-sizing:border-box;font:inherit}.note h2{font-size:1.1rem;margin:0}
 .near{font-weight:600;margin:0}
 </style>
 </head>
@@ -104,6 +105,7 @@ article{position:relative}
 <p class="mut" id="aucmeta"></p>
 <div class="auc" id="auclist"></div>
 </details>
+<p id="account"></p>
 <div class="bar">
 <label><input type="checkbox" id="oc"> Only with occupancy certificate</label>
 <label><input type="checkbox" id="old"> Hide listings posted before 2024</label>
@@ -115,7 +117,8 @@ article{position:relative}
 <label>Cost <select id="cost"><option value="">Any</option><optgroup label="Up to"><option value="0-60">Up to ₹60 lakh</option><option value="0-75">Up to ₹75 lakh</option><option value="0-90">Up to ₹90 lakh</option><option value="0-95">Up to ₹95 lakh</option><option value="0-120">Up to ₹1.2 crore</option></optgroup><optgroup label="Between"><option value="60-75">₹60–75 lakh</option><option value="75-90">₹75–90 lakh</option><option value="90-100">₹90 lakh–₹1 crore</option><option value="100-120">₹1–1.2 crore</option><option value="120-150">₹1.2–1.5 crore</option></optgroup><option value="150-">Over ₹1.5 crore (houses)</option></select></label>
 <label>Size <select id="size"><option value="">Any</option><option value="0-799">Under 800 sq ft</option><option value="800-999">800–999 sq ft</option><option value="1000-1199">1,000–1,199 sq ft</option><option value="1200-1499">1,200–1,499 sq ft</option><option value="1500-">1,500 sq ft or more</option></select></label>
 <label>Place <select id="place"><option value="">Any</option><option value="rishi">★ Rishi's suggested areas (all 8)</option><option value="jj">Jayanagar or JP Nagar</option></select></label>
-<label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="size">Largest size</option><option value="built">Newest building</option></select></label>
+<label>Sort <select id="sort"><option value="near" id="nearopt" hidden disabled>Closest to home</option><option value="yield">Highest rent yield</option><option value="price">Lowest price</option><option value="size">Largest size</option><option value="built">Newest building</option><option value="like">Most like my favourites</option></select></label>
+<button id="reset" type="button">Reset filters</button>
 </div>
 <p class="mut" id="homebar"></p>
 <p class="mut" id="count"></p>
@@ -128,7 +131,8 @@ const $=s=>document.querySelector(s);
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
 const inr=n=>'₹'+Number(n).toLocaleString('en-IN');
 const yld=(r,p)=>(r*12/(p*1e5)*100);
-let data;
+let data,loaded;
+const ready=new Promise(r=>loaded=r);
 // The home location never leaves this browser. It arrives in the part of the link after #,
 // which browsers do not send to the server, and is then kept in localStorage.
 let home=null;
@@ -153,7 +157,30 @@ const favs={
   write(f){try{localStorage.setItem('favs',JSON.stringify([...f]));return true}catch{return false}},
 };
 let fav=favs.read();
-function saveFavs(f){fav=f;if(!favs.write(f))alert('This browser is blocking storage, so favourites will be lost when you close the page.');showFavs()}
+// `remote` means the change came from the account, so it is not sent back.
+function saveFavs(f,remote){const was=fav;fav=f;
+  if(!remote)document.dispatchEvent(new CustomEvent('favs',{detail:{add:[...f].filter(i=>!was.has(i)),del:[...was].filter(i=>!f.has(i))}}));
+  if(!favs.write(f))alert('This browser is blocking storage, so favourites will be lost when you close the page.');showFavs()}
+// Filters are remembered on this device, and in the account when signed in.
+const FILTERS=['oc','old','kav','type','bhk','cost','size','place','sort'];
+const getFilters=()=>Object.fromEntries(FILTERS.map(k=>{const e=$('#'+k);return[k,e.type==='checkbox'?e.checked:e.value]}));
+function keepFilters(f){try{f?localStorage.setItem('filters',JSON.stringify(f)):localStorage.removeItem('filters')}catch{}}
+function setFilters(f){
+  for(const k of FILTERS){const e=$('#'+k),v=f?.[k];
+    if(e.type==='checkbox')e.checked=v===true;
+    else if([...e.options].some(o=>o.value===v&&!o.disabled))e.value=v}
+  keepFilters(getFilters());
+}
+function resetFilters(remote){
+  setFilters({type:'',bhk:'',cost:'',size:'',place:'',sort:home?'near':'yield'});keepFilters(null);$('#favonly').checked=false;
+  if(!remote)document.dispatchEvent(new CustomEvent('filters',{detail:getFilters()}));
+}
+// How far a home is from the closest favourite in price, place, size and kind. Lower is closer.
+function unlike(h,liked){
+  if(fav.has(h.id))return 1e6;
+  return Math.min(...liked.map(f=>Math.abs(cost(h)-cost(f))/10+(h.bhk!=f.bhk)*1.5+(isHouse(h)!==isHouse(f))*3+(h.sqft&&f.sqft?Math.abs(h.sqft-f.sqft)/300:2)
+    +(h.geo&&f.geo?Math.hypot((h.geo[0]-f.geo[0])*111.2,(h.geo[1]-f.geo[1])*108.4)/3:4)));
+}
 function showFavs(){const n=data.homes.filter(h=>fav.has(h.id)).length;$('#favn').textContent=n;$('#favclear').hidden=!fav.size}
 // Corporation supply in Bangalore is Kaveri water.
 const kaveri=h=>{const w=h.water||'';
@@ -217,10 +244,11 @@ function draw(){
   showFavs();
   const old=h=>(h.listed||'9')<'2024';
   const mid=h=>h.rent_low?yld((h.rent_low+h.rent_high)/2,price(h)):0;
+  const liked=sort==='like'?data.homes.filter(h=>fav.has(h.id)):[],score=new Map(liked.length?data.homes.map(h=>[h,unlike(h,liked)]):[]);
   const rows=data.homes.filter(h=>(!$('#favonly').checked||fav.has(h.id))&&(!$('#kav').checked||kaveri(h)[0].startsWith('Yes'))&&(!$('#oc').checked||h.oc==='Yes')&&(!$('#old').checked||!old(h))&&(!bhk||(bhk==='4'?parseInt(h.bhk)>=4:h.bhk==bhk))&&(!type||isHouse(h)===(type==='house'))&&(!place||inPlace(h,place))&&(!least||(least===150?price(h)>150:price(h)>=least))&&(!most||price(h)<=most)&&(!low||(h.sqft>=+low&&(!high||h.sqft<=+high)))).sort((a,b)=>
-    old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='size'?b.sqft-a.sqft:sort==='built'?ageRank(a)-ageRank(b):sort==='near'?(km(a)??999)-(km(b)??999):
+    old(a)-old(b)||(sort==='price'?price(a)-price(b):sort==='size'?b.sqft-a.sqft:sort==='built'?ageRank(a)-ageRank(b):score.size?score.get(a)-score.get(b):sort==='near'?(km(a)??999)-(km(b)??999):
     mid(b)-mid(a)));
-  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 2–3 km of the place, or listed under its name.':''} Listings from 2022–2023 are shown last.`;
+  $('#count').textContent=`Showing ${rows.length} of ${data.homes.length} homes.${place?' Within 2–3 km of the place, or listed under its name.':''} Listings from 2022–2023 are shown last.${sort==='like'&&!liked.length?' Tap the heart on a few homes first to use “Most like my favourites”.':''}`;
   const card=h=>{
     const c=el('article');
     const pics=gallery(h);if(pics)c.append(pics);
@@ -258,6 +286,11 @@ function draw(){
     a.target='_blank';a.rel='noopener';
     c.append(a);
     const k=el('button','Check this home'+checkProgress(h.id),'chk');k.type='button';k.onclick=()=>openCheck(h);c.append(k);
+    if(window.notes){
+      const n=notes.get(h.id);
+      if(n?.contact)c.append(el('p',`Contact: ${n.contact}`,'near'));
+      const b=el('button',n?'Family notes ✓':'Add family notes','chk');b.type='button';b.onclick=()=>openNote(h);c.append(b);
+    }
     return c;
   };
   // Cards are added in batches as you scroll, so a long list stays quick on a phone.
@@ -295,18 +328,23 @@ function drawAuctions(){
 }
 </script>
 <script src="check.js"></script>
+<script type="module" src="account.js"></script>
 <script>
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;
   loadHome();
+  try{const f=JSON.parse(localStorage.getItem('filters'));if(f)setFilters(f)}catch{}
   $('#meta').textContent=(d.nobroker_search?`Last search for new homes: NoBroker ${d.nobroker_search}, other sites ${d.sites?.last||'not yet'}. `:`Compiled ${d.compiled}. `)+(d.last_check?`Last automatic check ${new Date(d.last_check).toLocaleString()}.`:'Automatic checks have not run yet.');
-  draw();drawAuctions();
+  draw();drawAuctions();loaded();
 }).catch(()=>$('#meta').textContent='Could not load the data.');
 fetch('auctions.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{auctions=d;if(data)drawAuctions()}).catch(()=>{});
-$('#favclear').onclick=()=>{if(confirm('Remove all favourites on this device?')){saveFavs(new Set());draw()}};
+$('#favclear').onclick=()=>{if(confirm('Remove all favourites?')){saveFavs(new Set());draw()}};
 addEventListener('storage',e=>{if(e.key==='favs'&&data){fav=favs.read();draw()}});
 addEventListener('hashchange',()=>{if(data){loadHome();draw();drawAuctions()}});
-document.querySelectorAll('input,select').forEach(e=>e.addEventListener('change',draw));
+document.querySelectorAll('.bar input,.bar select').forEach(e=>e.addEventListener('change',()=>{
+  if(e.id!=='favonly'){const f=getFilters();keepFilters(f);document.dispatchEvent(new CustomEvent('filters',{detail:f}))}
+  draw()}));
+$('#reset').onclick=()=>{resetFilters();draw()};
 </script>
 </body>
 </html>

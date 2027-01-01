@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null && request.auth.token.email_verified == true; }
+    // Document settings/family has a list field named emails. Only the project owner can change it, in the console.
+    function family() {
+      return signedIn() && exists(/databases/$(database)/documents/settings/family)
+        && request.auth.token.email in get(/databases/$(database)/documents/settings/family).data.emails;
+    }
+    // Each person's favourites and filters: that person only.
+    match /users/{uid} {
+      allow read, delete: if signedIn() && request.auth.uid == uid;
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['favs', 'filters'])
+        && (!('favs' in request.resource.data) || (request.resource.data.favs is list && request.resource.data.favs.size() <= 2000))
+        && (!('filters' in request.resource.data) || (request.resource.data.filters is map && request.resource.data.filters.size() <= 12));
+    }
+    // Contacts and notes shared within the family list only.
+    match /notes/{home} {
+      allow read, delete: if family();
+      allow create, update: if family()
+        && request.resource.data.keys().hasOnly(['contact', 'text', 'by', 'at'])
+        && request.resource.data.contact is string && request.resource.data.contact.size() <= 200
+        && request.resource.data.text is string && request.resource.data.text.size() <= 2000
+        && request.resource.data.by == request.auth.token.email
+        && request.resource.data.at == request.time;
+    }
+  }
+}
