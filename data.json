@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-31",
-  "last_check": "2026-12-31T23:56:05.022836+00:00",
+  "last_check": "2027-01-01T04:02:20.820260+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -9279,7 +9279,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795687454/jumbo_media/kadugodi/godrej-splendour-phase-2/2247/listing_image_kitchen-83bdae4e-df85-4e15-b280-34f42685f0f1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795687452/jumbo_media/kadugodi/godrej-splendour-phase-2/2247/listing_image_bedroom_2-32207d32-2d94-433a-a560-80d8b2f0c2d2.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795687456/jumbo_media/kadugodi/godrej-splendour-phase-2/2247/listing_image_bathroom_1-15d1fcf5-23ec-4529-92bc-dafe59b984a1.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 139,
+        "note": "Shows Schedule Visit and Submit Offer buttons, no sold marker. Possession 01/2027. Price unchanged."
+      }
     },
     {
       "id": "jb-snn-raj-serenity_085d38ba-a076-4f21-9d4a-ca478622edb9",
@@ -9318,7 +9324,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795252828/jumbo_media/begur/snn-raj-serenity/2371/listing_image_bathroom_1-cacacab5-438d-481c-b835-85c2fd820f8d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795252828/jumbo_media/begur/snn-raj-serenity/2371/listing_floor_plan-9fd0d171-5a43-4b6a-b817-1f994371b4fb.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795252828/jumbo_media/begur/snn-raj-serenity/2371/listing_image_bedroom_2-6eb16993-c49d-4288-83dd-9c66e22e5bc9.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 124,
+        "note": "Active visit and offer buttons, no sold marker, marked ready to move. Price unchanged."
+      }
     },
     {
       "id": "jb-godrej-ananda_796e0bf7-b874-471f-86c4-9c42c6a08ec5",
@@ -9352,7 +9364,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784742049/jumbo_media/bagalur/godrej-ananda/2278/listing_image_living_room-8c5c125d-4b25-495e-96a3-d77afe1896de.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784742049/jumbo_media/bagalur/godrej-ananda/2278/listing_image_kitchen-e7398c34-6f8c-4774-afdf-1d748f2ee0bb.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784742050/jumbo_media/bagalur/godrej-ananda/2278/listing_image_bedroom_1-97da339f-0d63-467a-b854-8e73a5ee132e.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Active visit and offer buttons, no sold marker. Price unchanged."
+      }
     },
     {
       "id": "jb-brigade-el-darado_ab02a4d1-10f1-41c1-9bea-1b16c806fd2a",
@@ -9391,7 +9409,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784742716/jumbo_media/bagalur/brigade-el-darado/2267/listing_image_bathroom_2-490cad8a-cc4d-4080-b234-21bd28f0e148.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784742716/jumbo_media/bagalur/brigade-el-darado/2267/listing_image_bathroom_1-7543398b-9e57-42c1-947f-2d39b0ebe835.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784742716/jumbo_media/bagalur/brigade-el-darado/2267/listing_image_balcony_1-55211e61-9ae9-4950-9b67-ddc132032394.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 82.5,
+        "note": "Active visit and offer buttons, no sold marker. Price unchanged."
+      }
     },
     {
       "id": "jb-gr-sitara_f779488c-8be7-47cf-b330-539119157c80",
@@ -9430,7 +9454,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1796801994/jumbo_media/harlur/gr-sitara/2388/listing_image_bathroom_1-882e4090-05d4-4e35-a6e1-456a56ab4e49.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1796801993/jumbo_media/harlur/gr-sitara/2388/listing_image_balcony_1-c7ad579e-9be1-4780-b189-3ddf310c4a0d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1796801994/jumbo_media/harlur/gr-sitara/2388/listing_image_kitchen-b36a1c92-d93f-418d-9c82-e89d03781686.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 149,
+        "note": "Active visit and offer buttons, no sold marker, updated 17 days ago. Price unchanged."
+      }
     },
     {
       "id": "jb-pyramid-mihika_5d91c2f2-0df4-4fbe-b328-b420d1a7d0d7",
@@ -9457,7 +9487,13 @@
         77.609
       ],
       "image": "https://res.cloudinary.com/dewcjgpc7/image/upload/c_fill,g_auto,w_1200,h_630,f_jpg,q_auto/v1788846256/jumbo_media/yelahanka/pyramid-mahika/2383/listing_image_living_room-6fc41601-0bdd-45bc-8c0b-396be844cf83.webp",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Active visit and offer buttons, no sold marker, marked ready to move. Price unchanged."
+      }
     },
     {
       "id": "jb-signature-pristine_c0ab0146-8052-4155-8ac7-4fa3f98fb772",
@@ -9491,7 +9527,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784879297/jumbo_media/sarjapur/signature-pristine/2384/listing_image_bedroom_1-4ce8409c-8625-4323-8413-bdc8c0b4eaee.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784879297/jumbo_media/sarjapur/signature-pristine/2384/listing_image_living_room-924070a4-d535-46ae-88d4-f8cb552ae5ab.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1784879297/jumbo_media/sarjapur/signature-pristine/2384/listing_image_balcony_1-d8a39a1c-537c-44fa-b0d1-a070dd40e299.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 85.8,
+        "note": "Active visit and offer buttons, no sold marker, marked ready to move. Price unchanged."
+      }
     },
     {
       "id": "jb-malibu-rosita_d3ca0542-d729-42bc-b53f-7a559831d473",
@@ -9530,7 +9572,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786603023/jumbo_media/varthur/malibu-rosita-/2405/listing_image_kitchen-528a4b7c-80d1-4989-84d6-4888326b6192.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786603023/jumbo_media/varthur/malibu-rosita-/2405/listing_image_bedroom_2-44359934-85fc-4b87-8d68-c27c2f0f97d5.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1786603023/jumbo_media/varthur/malibu-rosita-/2405/listing_image_bathroom_2-b65a1e82-5afc-4ba9-9c8c-d36f69f61bd3.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 77,
+        "note": "Visit and offer options shown, no sold marker. Price unchanged."
+      }
     },
     {
       "id": "jb-casa-gopalan_6e4fa97e-9935-4bec-adf9-5098f68dc670",
@@ -9569,7 +9617,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797486564/jumbo_media/whitefield/casa-gopalan/2472/listing_image_kitchen-3de3c55d-5262-4b20-8f48-7574480c82cf.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797486563/jumbo_media/whitefield/casa-gopalan/2472/listing_image_kitchen-fb8c637a-ab5d-4f0f-ab0c-26c861a91eb6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797486563/jumbo_media/whitefield/casa-gopalan/2472/listing_floor_plan-090d1b92-7005-47d0-8b6e-05980f877c2f.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 130,
+        "note": "Active visit and offer buttons, no sold marker, updated 17 days ago. Price unchanged."
+      }
     },
     {
       "id": "jb-sri-tirumala-sarovar-apartment_6d237c03-79a3-47ed-912f-6bf42870e213",
@@ -9606,7 +9660,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792673628/jumbo_media/electronic_city/sri-tirumala-sarovar-apartment/2453/listing_image_living_room-545eaec2-32dd-4d07-81b2-961abdc28415.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792673630/jumbo_media/electronic_city/sri-tirumala-sarovar-apartment/2453/listing_image_kitchen-6f24f94a-31d3-4984-8171-04e7e561fd2b.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792673630/jumbo_media/electronic_city/sri-tirumala-sarovar-apartment/2453/listing_image_bathroom_1-6b571e65-0893-4cf0-9f5b-d5a016d16ca3.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T04:02:20.820260+00:00",
+        "status": "still listed",
+        "price_lakh": 131,
+        "note": "Active visit and offer buttons, no sold marker, marked ready to move. Price unchanged."
+      }
     },
     {
       "id": "jb-godrej-ananda_764e0447-0e8e-4457-861e-09f5cfafcf1a",
