@@ -1,6 +1,6 @@
 {
   "compiled": "2026-12-31",
-  "last_check": "2027-01-01T07:49:29.177364+00:00",
+  "last_check": "2027-01-01T08:07:25.080783+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -11370,7 +11370,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795158450/jumbo_media/electronic_city/ds-max-sigma/2704/listing_image_living_room-002182cd-e65d-42f1-bae6-0f8b201a08e3.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795158450/jumbo_media/electronic_city/ds-max-sigma/2704/listing_image_bedroom_2-eff576a8-fd02-4708-81a8-3c28f43217ae.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795158450/jumbo_media/electronic_city/ds-max-sigma/2704/listing_floor_plan-9a6c6b79-f901-4a7b-8c62-4e8c24e801e3.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 88,
+        "note": "Visit and offer buttons active; no sold or removed notice on page."
+      }
     },
     {
       "id": "jb-shriram-liberty-square_0861416c-ba7a-4b80-8565-bb389fdf70b4",
@@ -11409,7 +11415,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797056064/jumbo_media/electronic_city/shriram-liberty-square/2638/listing_image_bedroom_3-c9986ee0-1b50-4559-9dd7-8473dc062fb4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797056064/jumbo_media/electronic_city/shriram-liberty-square/2638/listing_image_balcony_1-3d7c4792-7516-44fa-88c4-e3d9d81bc692.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797056064/jumbo_media/electronic_city/shriram-liberty-square/2638/listing_image_balcony_1-d174e9fe-3310-4957-a189-ede36ac6442b.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 82,
+        "note": "Buttons active; page last updated 17 days ago, so availability may have changed."
+      }
     },
     {
       "id": "jb-smondo-2_86e59ed9-f26a-4127-a16d-0cbadc1e300a",
@@ -11446,7 +11458,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788430572/jumbo_media/electronic_city/smondo-2/2645/listing_image_bedroom_2-d3a54520-8394-4143-8054-0bbcdf958062.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788430574/jumbo_media/electronic_city/smondo-2/2645/listing_image_kitchen-eac183bb-a5ee-40e4-84e7-125af141a8e0.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788430575/jumbo_media/electronic_city/smondo-2/2645/listing_image_balcony_1_view-771bc8f2-f25b-4ccb-bd10-e850c62a9137.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 93.5,
+        "note": "Visit and offer buttons active; no sold or removed notice on page."
+      }
     },
     {
       "id": "jb-confident-meadows_81ebacf8-4f49-497e-a980-ec02235bb606",
@@ -11485,7 +11503,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788431047/jumbo_media/sarjapur/confident-meadows/2703/listing_image_bedroom_2-aa415e15-381a-471d-b672-4110bd8d2d35.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788431047/jumbo_media/sarjapur/confident-meadows/2703/listing_image_bedroom_3-80bb2626-8c39-4c90-892a-1e45c3318327.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788431048/jumbo_media/sarjapur/confident-meadows/2703/listing_image_bedroom_3-c978e64e-d983-4717-9562-a85bc762aa0e.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 139,
+        "note": "Active listing with visit and offer options; no sold notice."
+      }
     },
     {
       "id": "jb-navanaami-lavender_af8ddc99-b323-4f33-addd-84bf3ac04c93",
@@ -11524,7 +11548,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788518188/jumbo_media/hennur/navanaami-lavender/2489/listing_image_bedroom_2-a5cbf33f-6fa2-4087-9f35-e23981f36e12.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788518189/jumbo_media/hennur/navanaami-lavender/2489/listing_image_bedroom_1-250e928b-fa0a-4694-a7e6-1a66e165cd8c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788518189/jumbo_media/hennur/navanaami-lavender/2489/listing_image_bathroom_1-e50e06c7-e275-417c-ae51-41747ec76f9c.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 135,
+        "note": "Visit and offer buttons active; no sold or removed notice on page."
+      }
     },
     {
       "id": "jb-shriram-serenity_9d615433-957a-46c4-a477-a08befbe8d3c",
@@ -11557,7 +11587,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788514475/jumbo_media/yelahanka/shriram-serenity/2481/listing_image_living_room-e00e7706-239a-4f62-8007-c9230b1a55f1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788514476/jumbo_media/yelahanka/shriram-serenity/2481/listing_image_balcony_1-afcee1bd-612d-4d55-890e-93f5ed8e3ba3.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788514476/jumbo_media/yelahanka/shriram-serenity/2481/listing_image_bedroom_1-6421a261-ace7-4736-8640-1b9293310cd0.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 113,
+        "note": "Buttons active; no sold notice, but cached page may be outdated."
+      }
     },
     {
       "id": "jb-shriram-saphire_8b810e6f-55cf-46fc-b04c-812f19cffa87",
@@ -11592,7 +11628,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788434581/jumbo_media/attibelle/shriram-saphire/2649/listing_image_bathroom_1-49d9e44a-e91b-4b41-bb21-3bf19bba470e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788434581/jumbo_media/attibelle/shriram-saphire/2649/listing_image_living_room-75542f9d-a236-4690-80bd-7446514db05e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788434582/jumbo_media/attibelle/shriram-saphire/2649/listing_image_bedroom_3-247aef1c-36e4-4b61-a308-06ffb1b1b675.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 147,
+        "note": "Visit and offer buttons active; no sold or removed notice on page."
+      }
     },
     {
       "id": "jb-signature-classic_94d78896-1ffd-4539-9699-cf8a3c30184a",
@@ -11628,7 +11670,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788868995/jumbo_media/sarjapur/signature-classic/2643/listing_image_living_room-187fdf76-cf34-4dc8-89bc-77a4317b6d1f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788868995/jumbo_media/sarjapur/signature-classic/2643/listing_image_bedroom_1-bf404ec0-cbde-4d13-9476-585a7bcbb82c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788868997/jumbo_media/sarjapur/signature-classic/2643/listing_image_kitchen-7a711f6d-6fab-4d81-a95d-954d89f55aee.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 74.8,
+        "note": "Visit and offer buttons active; no sold or removed notice on page."
+      }
     },
     {
       "id": "jb-brigade-orchards_db27ce2e-42d0-4594-9c47-b5ea390e8e7e",
@@ -11661,7 +11709,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788617292/jumbo_media/devanahalli/brigade-orchards/2617/listing_image_living_room-22dce387-f1c3-4bd8-ae0b-4159d48f4b96.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788617292/jumbo_media/devanahalli/brigade-orchards/2617/listing_image_kitchen-8420b706-faef-4b31-b3dc-03cf9a3f6eda.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788617293/jumbo_media/devanahalli/brigade-orchards/2617/listing_image_bedroom_2-d5c741e9-d806-4db2-9e34-b98786a5c641.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 88,
+        "note": "Buttons active; no sold or removed notice on page."
+      }
     },
     {
       "id": "jb-sobha-dream-acres_8491343c-9ee5-419e-b184-47baf1a1fcd7",
@@ -11697,7 +11751,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788608937/jumbo_media/varthur/sobha-dream-acres/2684/listing_image_kitchen-11a3f163-8e6a-4b6a-8540-6a84711e9962.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788608937/jumbo_media/varthur/sobha-dream-acres/2684/listing_image_balcony_1-20798df4-0483-44f8-b715-56a3fb5fd39a.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1788608938/jumbo_media/varthur/sobha-dream-acres/2684/listing_image_kitchen-dafbe9de-0e51-4ff3-b1a1-ffc53706a8c7.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-01T08:07:25.080783+00:00",
+        "status": "still listed",
+        "price_lakh": 148,
+        "note": "Visit and offer options active; no sold or removed notice."
+      }
     },
     {
       "id": "jb-brigade-el-dorado_22799c7e-a190-4421-b509-ca67a35cea23",
