@@ -1,6 +1,6 @@
 {
   "compiled": "2027-01-01",
-  "last_check": "2027-01-02T14:30:35.540472+00:00",
+  "last_check": "2027-01-02T15:45:05.039147+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -15122,7 +15122,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797507984/jumbo_media/electronic_city/sipani-viveza/3999/listing_image_balcony_1-ffebe396-067b-43e2-8281-ecf7ab3ab070.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797507984/jumbo_media/electronic_city/sipani-viveza/3999/listing_image_kitchen-d0b0fe91-2f84-409b-9da6-85eb58cc7784.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1797507986/jumbo_media/electronic_city/sipani-viveza/3999/listing_floor_plan-157be9ae-0516-46fd-8c27-60a468e34eb9.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 105,
+        "note": "Shows active Schedule Visit and Submit Offer buttons, no sold notice. Last updated 17 days ago."
+      }
     },
     {
       "id": "jb-GM_global_techies_town_2_BHK_17_e7265b3c-b870-43d3-a041-7faf29a604a5",
@@ -15161,7 +15167,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1776508195/jumbo_media/electronic%20city/gm-global-techies-town/2021/listing_floor_plan-bd17e85f-b390-404a-91c0-10e5637cbbe1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1776508196/jumbo_media/electronic%20city/gm-global-techies-town/2021/listing_image_bedroom_1-487baa15-c1d1-48a3-aaa9-c23e783c6b61.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1776508196/jumbo_media/electronic%20city/gm-global-techies-town/2021/listing_image_bedroom_1-e79b0c07-fc4e-42b8-8ef1-72eba37bdac6.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 108,
+        "note": "Shows Ready to move with active Schedule Visit and Submit Offer buttons, no sold notice."
+      }
     },
     {
       "id": "jb-bollineni-silas_85afaa4f-5fbd-4577-b1c2-5cf296b8ceda",
@@ -15196,7 +15208,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789549410/jumbo_media/kadugodi/bollineni-silas/3607/listing_image_bedroom_2-bfe4e45b-6893-48eb-a162-6b8b905e5bd4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789549411/jumbo_media/kadugodi/bollineni-silas/3607/listing_image_bedroom_1-6674066e-d363-4b51-a435-e59a2e9011a0.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1789549411/jumbo_media/kadugodi/bollineni-silas/3607/listing_image_balcony_1-6fec7d6a-1f6b-4262-9248-b96638058e14.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 120,
+        "note": "Shows active Schedule Visit and Submit Offer buttons, no sold or removed notice."
+      }
     },
     {
       "id": "jb-slv-paradise_ffc4c7bf-2bae-45e8-9b4e-a63a58867f9d",
@@ -15232,7 +15250,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790143168/jumbo_media/sarjapur/slv-paradise/3624/listing_image_kitchen-1cefb311-e25f-47ae-892c-15b3ef2085a4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790143173/jumbo_media/sarjapur/slv-paradise/3624/listing_image_bathroom_1-a122764f-ef7d-4ed3-a886-36ff3d00dd7e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1790143174/jumbo_media/sarjapur/slv-paradise/3624/listing_image_bedroom_1-cb9bf430-334b-40f5-9675-deda2cef2c56.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 82,
+        "note": "Shows active Schedule Visit and Submit Offer buttons, no sold or removed notice."
+      }
     },
     {
       "id": "jb-Abhee_Nandana_2_BHK_0_afd8bee8-b265-4f12-ab52-b5049184689a",
@@ -15271,7 +15295,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1750153472/jumbo_media/harlur/abhee-nandana/376/listing_image_bathroom_1-67512244-cd2d-4076-b1a4-d3b4c8e436eb.jpg",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1750153472/jumbo_media/harlur/abhee-nandana/376/listing_image_bathroom_2-358a34a6-81ff-4ba0-bfa2-dd58c5369ed8.jpg",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1750153472/jumbo_media/harlur/abhee-nandana/376/listing_image_balcony-d820c476-a6ac-4f03-9ebf-832f1547b866.jpg"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 128,
+        "note": "Shows Ready to move with active Schedule Visit and Submit Offer buttons, no sold notice."
+      }
     },
     {
       "id": "jb-ajmera-annex_985eb763-a578-4b12-87a7-69461b18f7fd",
@@ -15308,7 +15338,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794903998/jumbo_media/electronic_city/ajmera-annex/4002/listing_image_living_room-127a5541-cf99-4d0d-b8de-fe1755e71a7c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794903999/jumbo_media/electronic_city/ajmera-annex/4002/listing_image_kitchen-1bcb6d06-4f23-471f-a908-e528dfc24781.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794904000/jumbo_media/electronic_city/ajmera-annex/4002/listing_image_kitchen-25f37c6f-bf36-4fa6-87fb-5396cde3513a.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 130,
+        "note": "Shows active Schedule Visit and Submit Offer buttons, no sold or removed notice."
+      }
     },
     {
       "id": "jb-GM_global_techies_town_2_BHK_21_f953b749-54fa-4ac4-bcfb-64e4fa07e776",
@@ -15347,7 +15383,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777268214/jumbo_media/electronic%20city/gm-global-techies-town/514/listing_image_kitchen-30b4a4a4-b02d-4b1b-8e64-ec2025e88f9c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777268214/jumbo_media/electronic%20city/gm-global-techies-town/514/listing_image_bedroom_1-2403e9b5-968d-489c-9b2d-6db2a38a1a70.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777268214/jumbo_media/electronic%20city/gm-global-techies-town/514/listing_image_bedroom_1-5aefb65e-5e56-487e-a1fd-7ee2110aa5ca.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 110,
+        "note": "Shows Ready to move with active Schedule Visit and Submit Offer buttons, no sold notice."
+      }
     },
     {
       "id": "jb-Ahad_Meadows_2_BHK_4_0b08ee65-145d-49df-b240-87ca18f77b60",
@@ -15386,7 +15428,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1776597674/jumbo_media/harlur/ahad-meadows/1302/listing_image_bedroom_2-a2b74fb3-5afa-41bb-92ea-b32958ecbc0f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1776597674/jumbo_media/harlur/ahad-meadows/1302/building_image_facade-a3fb4e43-8dc1-4974-82f4-1da8178c59bc.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1776597674/jumbo_media/harlur/ahad-meadows/1302/building_image_amenities-0b377f99-1a36-4b85-be82-6a151e94a463.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 110,
+        "note": "Shows active Schedule Visit and Submit Offer buttons, no sold or removed notice."
+      }
     },
     {
       "id": "jb-Bren_Northern_Lights_2_BHK_9_19181ac5-c738-4771-9771-10e1d372e373",
@@ -15420,7 +15468,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777101120/jumbo_media/kogilu%20cross/bren-northern-lights/1358/building_image_facade-54575c87-fa1f-4d9c-a251-1feced9a6acb.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777101120/jumbo_media/kogilu%20cross/bren-northern-lights/1358/building_image_amenities-800c6f41-02a1-4fe7-9e03-dc3dcf57bd28.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777101120/jumbo_media/kogilu%20cross/bren-northern-lights/1358/building_image_amenities-c289e5e6-9351-4321-979b-bf04c0e88c16.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 107,
+        "note": "Shows active Schedule Visit and Submit Offer buttons, no sold or removed notice."
+      }
     },
     {
       "id": "jb-Signature_Classic_2_BHK_1_4f3eb78b-c948-488d-8399-d3548a00e0b0",
@@ -15459,7 +15513,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1770368475/jumbo_media/sarjapur/signature-classic/1386/listing_image_kitchen-239b5235-b8ec-4c70-b78c-498a8c780e82.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1770368476/jumbo_media/sarjapur/signature-classic/1386/listing_image_kitchen-8ed861a1-40ab-4eeb-ae7c-36f1cce66d8e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1770368476/jumbo_media/sarjapur/signature-classic/1386/listing_image_bedroom_1-a831f272-55fa-4e29-9cec-bd733bd15ca2.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T15:45:05.039147+00:00",
+        "status": "still listed",
+        "price_lakh": 82.5,
+        "note": "Shows Ready to move with active Schedule Visit and Submit Offer buttons, no sold notice."
+      }
     },
     {
       "id": "jb-Aratt_Alchemy_Elixir_2_BHK_7_8d7c0e6f-b51c-4890-8691-dca5fc4f2630",
