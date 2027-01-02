@@ -1,6 +1,6 @@
 {
   "compiled": "2027-01-01",
-  "last_check": "2027-01-02T01:36:22.499265+00:00",
+  "last_check": "2027-01-02T08:29:35.942499+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -14313,7 +14313,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794478621/jumbo_media/electronic_city/sjr-parkway-homes/4113/listing_floor_plan-8e077a7e-e377-4ccf-9cd9-9bd206a050fe.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794478621/jumbo_media/electronic_city/sjr-parkway-homes/4113/listing_image_balcony_1-bb81a3d0-909a-4923-b2ad-1f76baceaeb4.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794478621/jumbo_media/electronic_city/sjr-parkway-homes/4113/listing_image_bedroom_1-dcaf4962-95b1-4078-98cb-f0fcfe13f739.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 126,
+        "note": "No sold or removed notice; Schedule Visit and Submit Offer active. Cached page, so not real-time."
+      }
     },
     {
       "id": "jb-kolte-patil-raaga_923c200a-fb85-4ab0-af2c-495daf7a0d16",
@@ -14346,7 +14352,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794487161/jumbo_media/bagalur/kolte-patil-raaga/4117/listing_image_living_room-f7538e24-c2e2-4ba2-a794-d79849c3578f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794487161/jumbo_media/bagalur/kolte-patil-raaga/4117/listing_image_bedroom_1-dffacee3-2e89-4aaf-aa14-33ea72458ad6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794487161/jumbo_media/bagalur/kolte-patil-raaga/4117/listing_floor_plan-8c242ec5-cb10-4522-b13e-0f29e4949f2f.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 100,
+        "note": "Shows Ready to move with active visit and offer buttons. Cannot confirm real-time status."
+      }
     },
     {
       "id": "jb-candeur-rise_5e4e0d69-ae91-4f72-8f7f-667bebc261e1",
@@ -14373,7 +14385,13 @@
         77.74
       ],
       "image": "https://res.cloudinary.com/dewcjgpc7/image/upload/c_fill,g_auto,w_1200,h_630,f_jpg,q_auto/v1794511904/jumbo_media/varthur/candeur-rise/4115/listing_image_living_room-aac0cdc9-c3b3-4eb4-90a0-84097555fab1.webp",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 118,
+        "note": "Ready to move, no sold or removed marker. Page may be cached; confirm with platform."
+      }
     },
     {
       "id": "jb-shriram-greenfield_2c9ecb57-7a0c-4db3-98d6-d40d8c2c9e8e",
@@ -14406,7 +14424,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794480407/jumbo_media/budigere_cross/shriram-greenfield/4114/listing_image_balcony_1_view-f897d6c1-407d-4be8-ae7d-0b1479a1deb5.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794480407/jumbo_media/budigere_cross/shriram-greenfield/4114/listing_image_bedroom_1-32e3198b-9dab-420a-829e-27a6384c3fbe.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794480407/jumbo_media/budigere_cross/shriram-greenfield/4114/listing_image_living_room-a2cc28bf-7fc5-416b-986f-7eff010f4cf1.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 124,
+        "note": "Ready to move with active visit and offer options. Cannot confirm live status."
+      }
     },
     {
       "id": "jb-sjr-parkway-homes_7e563250-0bb6-48f2-a069-66db8db2792a",
@@ -14440,7 +14464,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794056178/jumbo_media/electronic_city/sjr-parkway-homes/4096/listing_image_bedroom_1-ce64a7f1-5d3a-425f-8462-300d6f5afd56.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794056179/jumbo_media/electronic_city/sjr-parkway-homes/4096/listing_image_balcony_1_view-279032d4-f8d7-4d9e-870b-d4e67e59fa83.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794056179/jumbo_media/electronic_city/sjr-parkway-homes/4096/listing_image_kitchen-dd514514-91b4-475a-a020-c62f0db28cd2.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 127,
+        "note": "Ready to move with active visit and offer options. Page may be outdated."
+      }
     },
     {
       "id": "jb-dsr-waterscape_e91c43f2-a167-4aca-807c-dc0375c61d0a",
@@ -14467,7 +14497,13 @@
         77.6316
       ],
       "image": "https://res.cloudinary.com/dewcjgpc7/image/upload/c_fill,g_auto,w_1200,h_630,f_jpg,q_auto/v1794056978/jumbo_media/thanissandra/dsr-waterscape/4093/listing_image_living_room-b01051a6-8c7f-4b60-afe4-b53d29723ccb.webp",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 126,
+        "note": "Ready to move with active visit and offer options. Cannot confirm live status."
+      }
     },
     {
       "id": "jb-dsr-waterscape_a9910170-c423-4fb5-807f-1562cb42b7c5",
@@ -14494,7 +14530,13 @@
         77.6316
       ],
       "image": "https://res.cloudinary.com/dewcjgpc7/image/upload/c_fill,g_auto,w_1200,h_630,f_jpg,q_auto/v1794054828/jumbo_media/thanissandra/dsr-waterscape/4090/listing_image_bedroom_1-17d00af7-6616-48f2-b4ce-87843e79a037.webp",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 128,
+        "note": "Page shows Rs 1.28 Cr with active visit and offer options. Live status unconfirmed."
+      }
     },
     {
       "id": "jb-ozone-evergreens_8f77a158-7622-4442-836b-7e2c211f7c0a",
@@ -14533,7 +14575,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794055223/jumbo_media/harlur/ozone-evergreens/4089/listing_image_balcony_2-ba4c0842-dac1-4b63-a55d-51f03662287e.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794055223/jumbo_media/harlur/ozone-evergreens/4089/listing_floor_plan-844ff7fc-4aa6-446d-ab80-09ecabc94392.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794055224/jumbo_media/harlur/ozone-evergreens/4089/listing_image_kitchen-dfabe075-e57a-4527-abd0-6eea5c357d96.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 144,
+        "note": "Active visit and offer buttons, no sold notice. May be a cached snapshot."
+      }
     },
     {
       "id": "jb-myhna-maple_b21e3ec7-1166-485a-8743-81739864a5f0",
@@ -14567,7 +14615,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794047591/jumbo_media/varthur/myhna-maple/4078/listing_image_balcony_1-fd2195a4-5d07-44ec-b048-9203a8a3cfa0.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794047592/jumbo_media/varthur/myhna-maple/4078/listing_floor_plan-3c694afa-e634-4220-a9f0-a905dda0c093.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794047591/jumbo_media/varthur/myhna-maple/4078/listing_image_bedroom_2-9f85096e-88b1-4e2e-b954-a918453f65c9.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 141,
+        "note": "Active visit and offer buttons, no sold notice. Page may be outdated."
+      }
     },
     {
       "id": "jb-mana-candela_899f8ba2-a248-465f-abaf-9c86bb8adfe2",
@@ -14600,7 +14654,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794489572/jumbo_media/sarjapur/mana-candela/4119/listing_image_bedroom_1-62a47c0c-d4fa-4fce-882c-6bb404c4426c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794489572/jumbo_media/sarjapur/mana-candela/4119/listing_image_bedroom_2-a2ca573e-d011-43c5-b407-7fdde9797c45.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794489572/jumbo_media/sarjapur/mana-candela/4119/listing_floor_plan-5c5e1a38-0f9c-4556-b13c-267fc18cee86.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T08:29:35.942499+00:00",
+        "status": "still listed",
+        "price_lakh": 90.2,
+        "note": "No sold or removed notice; visit and offer buttons active. Live status unconfirmed."
+      }
     },
     {
       "id": "jb-bhartiya-city-nikoo-homes-1_9e01bbe4-bcbb-462f-8045-bea85fc9a7d7",
