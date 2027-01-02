@@ -1,6 +1,6 @@
 {
   "compiled": "2027-01-01",
-  "last_check": "2027-01-02T08:29:35.942499+00:00",
+  "last_check": "2027-01-02T14:30:35.540472+00:00",
   "homes": [
     {
       "id": "jp-nagar-2bhk",
@@ -14699,7 +14699,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794899340/jumbo_media/yelahanka/bhartiya-city-nikoo-homes-1/4083/listing_image_kitchen-cbec5fb0-2516-46c2-a978-24464b905b4f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794899340/jumbo_media/yelahanka/bhartiya-city-nikoo-homes-1/4083/listing_image_balcony_1-358af908-d74c-470c-bfbb-0a00977cef36.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794899340/jumbo_media/yelahanka/bhartiya-city-nikoo-homes-1/4083/listing_floor_plan-bd64e19f-d27f-4072-99e9-d70fac5db02b.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 127,
+        "note": "Page shows active with Schedule Visit and Submit Offer buttons; no sold or removed notice. Cached snapshot, no listing date."
+      }
     },
     {
       "id": "jb-onfident_Sarjapur_Oxygen_3_BHK_10_78dc58f8-6152-4a07-a6a3-723bd0df051e",
@@ -14736,7 +14742,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792060402/jumbo_media/sarjapur/confident-sarjapur-oxygen/2089/listing_image_bedroom_1-b14b9f5c-6ac8-48c6-9494-e6939bdc9291.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792060405/jumbo_media/sarjapur/confident-sarjapur-oxygen/2089/listing_image_door_facing-79bdd44d-d340-4a0b-b039-7eff6c157031.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1792060405/jumbo_media/sarjapur/confident-sarjapur-oxygen/2089/listing_image_kitchen-fc9d86e1-e41a-4b30-b784-8c6527ab8285.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 124,
+        "note": "Page shows active with Schedule Visit and Submit Offer buttons; no sold or removed notice. Cached snapshot."
+      }
     },
     {
       "id": "jb-gm-global-techies-town_82a6c7f4-d33f-4fcb-9211-172822bdd655",
@@ -14774,7 +14786,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795268248/jumbo_media/electronic_city/gm-global-techies-town/4125/listing_image_balcony_1-4a30eaf0-ed4e-4777-b303-acbe4683a80d.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795268249/jumbo_media/electronic_city/gm-global-techies-town/4125/listing_image_kitchen-6eb0323c-140f-4e4e-b369-63e4d2102b09.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795268251/jumbo_media/electronic_city/gm-global-techies-town/4125/listing_floor_plan-2e3f4ad9-7424-4137-ba55-4461a547be01.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 104,
+        "note": "Page shows active with Schedule Visit and Submit Offer buttons; no sold or removed notice. Cached snapshot."
+      }
     },
     {
       "id": "jb-brigade-orchards_9960d161-2e1c-4882-b3b9-15ff9af9245e",
@@ -14806,7 +14824,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795261742/jumbo_media/devanahalli/brigade-orchards/4037/listing_image_living_room-49faa021-7165-4ea8-b9c9-786ac01e5936.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795261743/jumbo_media/devanahalli/brigade-orchards/4037/listing_image_kitchen-9384dc2a-dba7-4dde-a96f-c82f4635f410.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1795261743/jumbo_media/devanahalli/brigade-orchards/4037/listing_image_living_room-b1c9e8fd-1043-437a-9e0f-9ca06c0de1c6.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 109,
+        "note": "Page shows active with Schedule Visit and Submit Offer buttons; no sold or removed notice. No last-updated date."
+      }
     },
     {
       "id": "jb-engrace-4-by-modern-spaaces_85c30424-760f-4957-9551-1566242958dd",
@@ -14844,7 +14868,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794655950/jumbo_media/sarjapur/engrace-4-by-modern-spaaces/4108/listing_floor_plan-d53b30bc-43b4-4ee1-b4dc-be69f356bd22.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794655952/jumbo_media/sarjapur/engrace-4-by-modern-spaaces/4108/listing_image_kitchen-6f8c0d0d-559f-42e0-bd26-7ce54e609031.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794655953/jumbo_media/sarjapur/engrace-4-by-modern-spaaces/4108/listing_image_kitchen-0f60d8f4-d8a8-4d37-875e-9eaa59be26c0.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 150,
+        "note": "Page shows active with Schedule Visit and Submit Offer buttons; no sold or removed notice. Cached snapshot."
+      }
     },
     {
       "id": "jb-signature-classic_d2f193f1-e1e5-4f4e-89d6-40c6a6ec7427",
@@ -14877,7 +14907,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794490761/jumbo_media/sarjapur/signature-classic/4120/listing_image_kitchen-610e56eb-54f7-489c-9e0b-41a4b708eab6.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794490761/jumbo_media/sarjapur/signature-classic/4120/listing_image_bedroom_1-5c8b8724-8253-426c-bcca-af21fdeee21c.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794490761/jumbo_media/sarjapur/signature-classic/4120/listing_floor_plan-d8cf847e-42dc-4f6e-8a9b-a33db3043d77.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 88,
+        "note": "Page shows active, marked ready to move, with Schedule Visit and Submit Offer buttons; no sold or removed notice."
+      }
     },
     {
       "id": "jb-ashish-a-n-reddy-apartment_2443269e-ad8a-4125-b585-56d3f03f3066",
@@ -14915,7 +14951,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794992548/jumbo_media/whitefield/ashish-a-n-reddy-apartment/4132/listing_image_living_room-025abdbe-3968-4c30-aa04-ebebaa2b024f.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794992548/jumbo_media/whitefield/ashish-a-n-reddy-apartment/4132/listing_image_bedroom_2-78a73558-681a-42ce-9303-acb42abdd2c2.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1794992548/jumbo_media/whitefield/ashish-a-n-reddy-apartment/4132/listing_image_kitchen-ddcd6bdb-d12b-4039-b591-940f87a59ba5.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 137,
+        "note": "Page shows active with Schedule Visit and Submit Offer buttons; no sold or removed notice. Cached snapshot."
+      }
     },
     {
       "id": "jb-Sowparnika_Columns_2_BHK_1_6c5fb8b0-d798-4c57-9ea0-d6025dd20caa",
@@ -14954,7 +14996,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777288701/jumbo_media/hopefarm/sowparnika-columns/996/listing_image_bedroom_2-4579b871-8380-4e13-997e-8084fcb5af23.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777288701/jumbo_media/hopefarm/sowparnika-columns/996/listing_image_bathroom_1-b0c1a29e-71f5-44d6-86ea-02f4646fb3cd.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777288701/jumbo_media/hopefarm/sowparnika-columns/996/listing_image_bathroom_1-fb90f0f5-975f-4311-9691-1b0dab9b35bb.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 144,
+        "note": "Page shows active with Schedule Visit and Submit Offer buttons; no sold or removed notice. Cached snapshot."
+      }
     },
     {
       "id": "jb-Mantri_Webcity_2_BHK_6_11acbf48-1ade-4519-b605-02552777d064",
@@ -14987,7 +15035,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777099802/jumbo_media/hennur/mantri-webcity/1351/building_image_amenities-408ccbaf-dca3-4708-b695-cb06f021f325.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777099802/jumbo_media/hennur/mantri-webcity/1351/building_image_facade-85f2fb5e-8fd3-4d17-8a4c-7eef41b57dac.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777099802/jumbo_media/hennur/mantri-webcity/1351/building_image_amenities-8db9e8ac-1984-4f32-9971-ade62e01ddc5.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 127,
+        "note": "Page shows active, marked ready to move, with Schedule Visit and Submit Offer buttons; no sold or removed notice."
+      }
     },
     {
       "id": "jb-SMONDOVILLE__2_BHK_8_aea4d33f-154c-40fa-a68d-a57056cbced9",
@@ -15026,7 +15080,13 @@
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777033020/jumbo_media/electronic%20city/smondoville-/1147/building_image_amenities-fc712e21-abf2-4a25-8c6c-d13159335be8.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777033020/jumbo_media/electronic%20city/smondoville-/1147/building_image_facade-bb078bfb-a747-4447-b74d-9cc9ed0c7dd1.webp",
         "https://res.cloudinary.com/dewcjgpc7/image/upload/w_768,q_auto,f_auto,c_limit/v1777033020/jumbo_media/electronic%20city/smondoville-/1147/building_image_amenities-22919d98-b140-454c-a5ea-d845d458b648.webp"
-      ]
+      ],
+      "latest": {
+        "checked": "2027-01-02T14:30:35.540472+00:00",
+        "status": "still listed",
+        "price_lakh": 88,
+        "note": "Page shows active, marked ready to move, with Schedule Visit and Submit Offer buttons; no sold or removed notice."
+      }
     },
     {
       "id": "jb-sipani-viveza_905fff49-f96b-4ab9-af88-236febe3109f",
